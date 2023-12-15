@@ -240,9 +240,9 @@ $$
 - 如果FLAGS_cal_time：
 	- 使用lcm发布状态估计线程的耗时
 ### #StateEstimation类
-#### UpdatePhase
+#### #UpdatePhase
 处理了`相位更新`的逻辑。**【但是为什么只处理了P_jump的逻辑？】**
-#### UpdateQV
+#### #UpdateQV
 > 先将IMU中的数据进行从imu device到base frame的变换。再融合关节角度和IMU角度数据，结合接触点绝对位置，获得机器人浮动基状态估计。
 
 流程：
@@ -303,6 +303,26 @@ $$
 		- 如果目标是左接触：同理
 	- 基于$^Wp^b$更新qv
 - 发布`state/est/base_in_foot`：在世界坐标系下的躯体到左右脚点的位置向量：$[^{b}p^{if}]_{W},\ i=\{l,r\}$
+#### #UpdateStateWithQV
+> 将估计状态的qv给plant，然后从plant获取其余运动学、动力学状态变量
+- $qv\gets[_{e}q,_{e}v]^T$
+- plant $\gets qv$
+- state $\gets$ plant
+#### #Update
+> 状态估计 通过预期值和传感器值，根据上一次状态估计值输出当前状态估计值
+- 根据关节电流进行足端接触力估计
+- 臀部Roll电机滤波【TODO：后面有用到吗】
+- 更新相位 #UpdatePhase
+- 获取浮动基状态估计 #UpdateQV
+- 打印突变更新
+- 如果是从腾空到触地的一帧，filter->setBaseState_(qv);
+- 获取**解耦状态**`decoup_states`
+- 调用 #UpdateStateWithQV  ，根据state_est_中qpos和qvel，借助drake utilities进行动力学计算，计算state_est_中其余部分
+- 在腾空态直接使用 imu-acc作为质心加速度的估计
+- 根据足端接触状态计算`p_st`
+- 调用滤波器的 #comFiltering 方法，对质心的位置速度$q_{com}=[p,v]^T$进行滤波，某次测试z轴位置和速度滤波结果如下图所示，主要是速度差异相对较大（达到了0.08m/s）
+- ![|350](bias_between_x_and_filtered_pz.png)!![|250](bias_between_x_and_filtered_vz.png)
+- lcm发布
 ### Q&A
 - 为什么要用两种plant？："g_plant" and "g_plant_with_arm"
 	- arm是为了可视化
@@ -310,3 +330,4 @@ $$
 - `uint32_t n_ep = end_frames_name.size();`中n_ep代表什么?
 	- 躯干+左右足的数量（3）
 - kV和kQdot的区别是什么？
+- 大部分代码似乎都没有使用常量引用，既不安全，也不便于理解？
