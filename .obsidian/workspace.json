@@ -1,0 +1,226 @@
+{
+  "main": {
+    "id": "3a5e9e859dc328d1",
+    "type": "split",
+    "children": [
+      {
+        "id": "537ec4afebd1e929",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "78ef60988566f31c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "人形机器人/仿真&调试/人形机器人库安装.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "140b416a341297e5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "人形机器人/工具/动作捕捉设备.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "7c431dd643a1b49e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "人形机器人/工具/Drake.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "091929597867244b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "人形机器人/源码阅读/kuavo_opensource等源码阅读⭐⭐⭐.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "a8515fb545f1acee",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Tricks/Some Scripts.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "1096bca02475e2ee",
+    "type": "split",
+    "children": [
+      {
+        "id": "81649c30b592e3ad",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f916d0a759a2bda0",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "18a2952f279fa77d",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "tag:#WBC控制器",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "d47c9e2dc5673c3a",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {}
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "03645bbdc17c1679",
+    "type": "split",
+    "children": [
+      {
+        "id": "c47f9d7ba19a981d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6578f02550fbe3d6",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "人形机器人/源码阅读/kuavo_opensource等源码阅读⭐⭐⭐.md",
+                "collapseAll": true,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "f151b9df302ba9f0",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "人形机器人/源码阅读/kuavo_opensource等源码阅读⭐⭐⭐.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "2676b2a2bbec22aa",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              }
+            }
+          },
+          {
+            "id": "36121a980ea335fc",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "人形机器人/源码阅读/kuavo_opensource等源码阅读⭐⭐⭐.md"
+              }
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false
+    }
+  },
+  "active": "091929597867244b",
+  "lastOpenFiles": [
+    "人形机器人/工具/Drake.md",
+    "人形机器人/源码阅读/kuavo_opensource等源码阅读⭐⭐⭐.md",
+    "Tricks/docker相关.md",
+    "人形机器人/工具/动作捕捉设备.md",
+    "人形机器人/仿真&调试/人形机器人库安装.md",
+    "Tricks/Some Scripts.md",
+    "Tricks/未确认 103395.crdownload",
+    "Tricks/未确认 881554.crdownload",
+    "理论学习/机器人学中的优化.md",
+    "人形机器人/pic/mc_r.png",
+    "人形机器人/pic/mc_rdd.png",
+    "人形机器人/pic",
+    "行为树的结点类型.png.md",
+    "理论学习",
+    "人形机器人/工具",
+    "人形机器人/源码阅读",
+    "人形机器人/文献阅读/ocs2_Crocoddyl原理调研.md",
+    "人形机器人/文献阅读/ocs2_Crocoddyl 代码调研.md",
+    "人形机器人/文献阅读/A Unified MPC Framework wujiayang.md",
+    "人形机器人/文献阅读/A Unified MPC Framework.md",
+    "人形机器人/文献阅读/【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation.md",
+    "源码阅读⭐⭐⭐.md",
+    "行为树学习.md",
+    "Ceres.md",
+    "主要功能及技术特点.md"
+  ]
+}
