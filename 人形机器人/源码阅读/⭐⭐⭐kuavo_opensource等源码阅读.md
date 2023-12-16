@@ -320,7 +320,8 @@ $$
 - 调用 #UpdateStateWithQV  ，根据state_est_中qpos和qvel，借助drake utilities进行动力学计算，计算state_est_中其余部分
 - 在腾空态直接使用 imu-acc作为质心加速度的估计
 - 根据足端接触状态计算`p_st`
-- 调用滤波器的 #comFiltering 方法，对质心的位置速度$q_{com}=[p,v]^T$进行滤波，某次测试z轴位置和速度滤波结果如下图所示，主要是速度差异相对较大（达到了0.08m/s）
+- 调用滤波器的 #comFiltering 方法，对质心的位置速度$q_{com}=[p,v]^T$进行滤波，某次测试z轴位置和速度滤波结果如下图所示，主要是速度差异相对
+- 较大（达到了0.08m/s）
 - ![|350](bias_between_x_and_filtered_pz.png)!![|250](bias_between_x_and_filtered_vz.png)
 - lcm发布
 ### Q&A
