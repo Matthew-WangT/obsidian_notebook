@@ -325,6 +325,9 @@ $$
 - lcm发布
 ### KalmanEstimate类
 > 基于论文“Decoupled State Estimation for Humanoid Using Full-Body Dynamics”
+
+- Q&A：
+	- 成员函数getBaseF和getBaseF2内容一致，只是在四元数是用Vec4d还是Quaterniond来表示的区别，可以简化：一是统一输入，二是进行函数重载，在内部调用另一个函数。
 ### Q&A
 - 为什么要用两种plant？："g_plant" and "g_plant_with_arm"
 	- arm是为了可视化
