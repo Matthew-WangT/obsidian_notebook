@@ -1,0 +1,3 @@
+- 智元机器人双足机器人 发布会的feasible planningn IQP(1KHZ)->CMPC(500~1KHZ)->NMPC(100HZ)Q求论文连接:
+	- [Nonlinear MPC for Quadrupedal Locomotion Using Second-Order Sensitivity Analysis - Presentation - YouTube](https://www.youtube.com/watch?v=CGtzHkMmNuY)
+- 
