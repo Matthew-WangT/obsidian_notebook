@@ -25,7 +25,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
+                "file": "基础知识/chap12-类.md",
                 "mode": "source",
                 "source": false
               }
@@ -102,8 +102,7 @@
               "state": {}
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -123,7 +122,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
+                "file": "基础知识/chap12-类.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -140,7 +139,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
+                "file": "基础知识/chap12-类.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -163,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md"
+                "file": "基础知识/chap12-类.md"
               }
             }
           }
@@ -184,29 +183,41 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "18a2952f279fa77d",
+  "active": "140b416a341297e5",
   "lastOpenFiles": [
+    "基础知识/chap16-其它的工具与技术.md",
+    "基础知识/chap15-模板.md",
+    "基础知识/chap13-类进阶.md",
+    "行为树学习.md",
+    "Tricks/linux&ROS.md",
+    "pic/行为树的结点类型.png",
+    "Tricks/docker相关.md",
+    "pic/Trajectory Generation Formulation.png",
+    "pic/像素误差.png",
+    "pic/误差概率分布.png",
+    "pic/spdplan_vs_mpc.png",
+    "pic/sequence_types.png",
+    "pic/rqt_graph.png",
+    "pic/rbf.png",
+    "pic/location_precision.png",
+    "pic/location_accuracy.png",
+    "基础知识/chap12-类.md",
+    "基础知识/chap11-泛型算法与Lambda表达式.md",
+    "基础知识/Chap10-序列与关联容器.md",
+    "基础知识/C++11：代码优化与工程级应用.md",
+    "基础知识/pic",
+    "首次打开虚拟机必读操作步骤.md",
+    "Tricks/Some Scripts.md",
+    "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
     "人形机器人/工具/Drake.md",
     "人形机器人/工具/动作捕捉设备.md",
-    "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
     "人形机器人/仿真&调试/人形机器人库安装.md",
     "人形机器人/文献阅读/ToLearn List.md",
-    "Tricks/Some Scripts.md",
     "人形机器人/仿真&调试/状态估计调试.md",
-    "人形机器人/pic/Pasted image 20231216182558.png",
     "人形机器人/源码阅读/新库编写注意事项.md",
-    "人形机器人/pic/bias_between_x_and_filtered_vz.png",
-    "人形机器人/pic/bias_between_x_and_filtered_pz.png",
-    "人形机器人/pic/e_by_motioncaption.png",
-    "Pasted image 20231215153138.png",
-    "人形机器人/pic/d&e_in_robot.png",
-    "pic/状态估计.png",
-    "Tricks/docker相关.md",
     "Tricks/未确认 103395.crdownload",
     "Tricks/未确认 881554.crdownload",
     "理论学习/机器人学中的优化.md",
-    "人形机器人/pic/mc_r.png",
-    "人形机器人/pic/mc_rdd.png",
     "人形机器人/pic",
     "行为树的结点类型.png.md",
     "理论学习",
@@ -215,11 +226,6 @@
     "人形机器人/文献阅读/ocs2_Crocoddyl原理调研.md",
     "人形机器人/文献阅读/ocs2_Crocoddyl 代码调研.md",
     "人形机器人/文献阅读/A Unified MPC Framework wujiayang.md",
-    "人形机器人/文献阅读/A Unified MPC Framework.md",
-    "人形机器人/文献阅读/【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation.md",
-    "源码阅读⭐⭐⭐.md",
-    "行为树学习.md",
-    "Ceres.md",
-    "主要功能及技术特点.md"
+    "人形机器人/文献阅读/A Unified MPC Framework.md"
   ]
 }
