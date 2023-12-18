@@ -25,7 +25,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "基础知识/chap12-类.md",
+                "file": "人形机器人/源码阅读/状态估计.md",
                 "mode": "source",
                 "source": false
               }
@@ -122,7 +122,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "基础知识/chap12-类.md",
+                "file": "人形机器人/源码阅读/状态估计.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -139,7 +139,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "基础知识/chap12-类.md",
+                "file": "人形机器人/源码阅读/状态估计.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -162,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "基础知识/chap12-类.md"
+                "file": "人形机器人/源码阅读/状态估计.md"
               }
             }
           }
@@ -185,6 +185,11 @@
   },
   "active": "140b416a341297e5",
   "lastOpenFiles": [
+    "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
+    "人形机器人/源码阅读/状态估计.md",
+    "人形机器人/文献阅读/ToLearn List.md",
+    "人形机器人/文献阅读/ocs2_Crocoddyl原理调研.md",
+    "基础知识/chap12-类.md",
     "基础知识/chap16-其它的工具与技术.md",
     "基础知识/chap15-模板.md",
     "基础知识/chap13-类进阶.md",
@@ -201,18 +206,15 @@
     "pic/rbf.png",
     "pic/location_precision.png",
     "pic/location_accuracy.png",
-    "基础知识/chap12-类.md",
     "基础知识/chap11-泛型算法与Lambda表达式.md",
     "基础知识/Chap10-序列与关联容器.md",
     "基础知识/C++11：代码优化与工程级应用.md",
     "基础知识/pic",
     "首次打开虚拟机必读操作步骤.md",
     "Tricks/Some Scripts.md",
-    "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
     "人形机器人/工具/Drake.md",
     "人形机器人/工具/动作捕捉设备.md",
     "人形机器人/仿真&调试/人形机器人库安装.md",
-    "人形机器人/文献阅读/ToLearn List.md",
     "人形机器人/仿真&调试/状态估计调试.md",
     "人形机器人/源码阅读/新库编写注意事项.md",
     "Tricks/未确认 103395.crdownload",
@@ -223,7 +225,6 @@
     "理论学习",
     "人形机器人/工具",
     "人形机器人/源码阅读",
-    "人形机器人/文献阅读/ocs2_Crocoddyl原理调研.md",
     "人形机器人/文献阅读/ocs2_Crocoddyl 代码调研.md",
     "人形机器人/文献阅读/A Unified MPC Framework wujiayang.md",
     "人形机器人/文献阅读/A Unified MPC Framework.md"
