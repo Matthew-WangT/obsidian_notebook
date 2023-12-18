@@ -37,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/工具/Drake.md",
+                "file": "人形机器人/仿真&调试/状态估计调试.md",
                 "mode": "source",
                 "source": false
               }
@@ -122,7 +122,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "人形机器人/工具/Drake.md",
+                "file": "人形机器人/仿真&调试/状态估计调试.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -139,7 +139,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "人形机器人/工具/Drake.md",
+                "file": "人形机器人/仿真&调试/状态估计调试.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -162,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/工具/Drake.md"
+                "file": "人形机器人/仿真&调试/状态估计调试.md"
               }
             }
           }
@@ -185,10 +185,12 @@
   },
   "active": "7c431dd643a1b49e",
   "lastOpenFiles": [
+    "人形机器人/仿真&调试/人形机器人库安装.md",
+    "人形机器人/工具/动作捕捉设备.md",
+    "人形机器人/工具/Drake.md",
     "人形机器人/仿真&调试/状态估计调试.md",
     "人形机器人/pic/Pasted image 20231216182558.png",
     "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
-    "人形机器人/工具/Drake.md",
     "人形机器人/源码阅读/新库编写注意事项.md",
     "人形机器人/pic/bias_between_x_and_filtered_vz.png",
     "人形机器人/pic/bias_between_x_and_filtered_pz.png",
@@ -197,8 +199,6 @@
     "人形机器人/pic/d&e_in_robot.png",
     "pic/状态估计.png",
     "Tricks/docker相关.md",
-    "人形机器人/工具/动作捕捉设备.md",
-    "人形机器人/仿真&调试/人形机器人库安装.md",
     "Tricks/Some Scripts.md",
     "Tricks/未确认 103395.crdownload",
     "Tricks/未确认 881554.crdownload",
