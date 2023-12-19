@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Tricks/linux&ROS.md",
+                "file": "运动规划学习/FastPlanner.md",
                 "mode": "source",
                 "source": false
               }
@@ -121,7 +121,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Tricks/linux&ROS.md",
+                "file": "运动规划学习/FastPlanner.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -138,7 +138,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Tricks/linux&ROS.md",
+                "file": "运动规划学习/FastPlanner.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Tricks/linux&ROS.md"
+                "file": "运动规划学习/FastPlanner.md"
               }
             }
           }
@@ -184,6 +184,26 @@
   },
   "active": "78ef60988566f31c",
   "lastOpenFiles": [
+    "L6-基于软约束和硬约束的轨迹优化.md",
+    "运动规划学习/FastPlanner.md",
+    "L6-基于软约束和硬约束的轨迹优化⭐⭐.md",
+    "运动规划学习/L6-基于软约束和硬约束的轨迹优化⭐⭐.md",
+    "运动规划学习/Btraj.md",
+    "运动规划学习/优化方法.md",
+    "运动规划学习/数学概念.md",
+    "运动规划学习/L5-Minimum Snap.md",
+    "运动规划学习/FastPlanner代码核心公式推导.md",
+    "运动规划学习/优化器.md",
+    "运动规划学习/四足规控.md",
+    "Tricks/linux&ROS.md",
+    "运动规划学习/pic/双射.png",
+    "运动规划学习/pic/flow_vel.png",
+    "运动规划学习/pic/平滑项成本推导.jpg",
+    "运动规划学习/pic/fastplanner_rqt_graph.png",
+    "运动规划学习/pic/Btraj_rqt_graph.png",
+    "运动规划学习/pic",
+    "运动规划学习/MPC.md",
+    "运动规划学习/L4-KinoDynamics.md",
     "其他/安装matlab.md",
     "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
     "人形机器人/源码阅读/状态估计.md",
@@ -194,38 +214,19 @@
     "基础知识/chap15-模板.md",
     "基础知识/chap13-类进阶.md",
     "行为树学习.md",
-    "Tricks/linux&ROS.md",
     "pic/行为树的结点类型.png",
     "Tricks/docker相关.md",
     "pic/Trajectory Generation Formulation.png",
     "pic/像素误差.png",
     "pic/误差概率分布.png",
     "pic/spdplan_vs_mpc.png",
-    "pic/sequence_types.png",
-    "pic/rqt_graph.png",
-    "pic/rbf.png",
-    "pic/location_precision.png",
-    "pic/location_accuracy.png",
     "基础知识/chap11-泛型算法与Lambda表达式.md",
-    "基础知识/Chap10-序列与关联容器.md",
-    "基础知识/C++11：代码优化与工程级应用.md",
     "基础知识/pic",
-    "首次打开虚拟机必读操作步骤.md",
-    "Tricks/Some Scripts.md",
-    "人形机器人/工具/Drake.md",
-    "人形机器人/工具/动作捕捉设备.md",
-    "人形机器人/仿真&调试/人形机器人库安装.md",
-    "人形机器人/仿真&调试/状态估计调试.md",
-    "人形机器人/源码阅读/新库编写注意事项.md",
     "Tricks/未确认 103395.crdownload",
     "Tricks/未确认 881554.crdownload",
-    "理论学习/机器人学中的优化.md",
     "人形机器人/pic",
-    "行为树的结点类型.png.md",
     "理论学习",
     "人形机器人/工具",
-    "人形机器人/源码阅读",
-    "人形机器人/文献阅读/ocs2_Crocoddyl 代码调研.md",
-    "人形机器人/文献阅读/A Unified MPC Framework wujiayang.md"
+    "人形机器人/源码阅读"
   ]
 }
