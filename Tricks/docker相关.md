@@ -9,8 +9,12 @@ docker run --privileged -it -e DISPLAY=$DISPLAY
 
 ```
 然后，您需要安装一个X11服务器，例如VNC服务器，以便从主机上连接到容器。
+在~/.bashrc文件末尾加入：
+```shell
+export DISPLAY=:0
+```
 
-# dwsl里的ocker挂掉了？
+# wsl里的docker挂掉了？
 在wsl里面执行：
 ```bash
 sudo service docker start
