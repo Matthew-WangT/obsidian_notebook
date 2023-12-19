@@ -38,3 +38,4 @@ https://ghproxy.com/
 # linux梯子
 
 参见这篇[文章](https://www.sky350.com/1210.html)
+# Stress命令

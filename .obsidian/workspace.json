@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "其他/安装matlab.md",
+                "file": "Tricks/linux&ROS.md",
                 "mode": "source",
                 "source": false
               }
@@ -121,7 +121,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "其他/安装matlab.md",
+                "file": "Tricks/linux&ROS.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -138,7 +138,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "其他/安装matlab.md",
+                "file": "Tricks/linux&ROS.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "其他/安装matlab.md"
+                "file": "Tricks/linux&ROS.md"
               }
             }
           }
@@ -184,8 +184,8 @@
   },
   "active": "78ef60988566f31c",
   "lastOpenFiles": [
-    "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
     "其他/安装matlab.md",
+    "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
     "人形机器人/源码阅读/状态估计.md",
     "人形机器人/文献阅读/ToLearn List.md",
     "人形机器人/文献阅读/ocs2_Crocoddyl原理调研.md",
