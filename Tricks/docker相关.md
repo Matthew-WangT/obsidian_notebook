@@ -2,7 +2,10 @@
 要在容器中运行GUI程序并在主机中显示，您需要将X11套接字映射到容器中。这可以通过在运行容器时使用“-v”标志来完成。例如，您可以使用以下命令将X11套接字映射到容器中：
 ```bash
 xhost +
-docker run --privileged -it -e DISPLAY=$DISPLAY -v /tmp/.X11-unix:/tmp/.X11-unix --name kalman_ros_work <image_name>
+docker run --privileged -it -e DISPLAY=$DISPLAY 
+-v /tmp/.X11-unix:/tmp/.X11-unix
+-v :/home/EstimationUser/estimation_ws/src/Cerberus
+--name kalman_ros_work <image_name>
 
 ```
 然后，您需要安装一个X11服务器，例如VNC服务器，以便从主机上连接到容器。
