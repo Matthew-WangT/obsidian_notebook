@@ -20,24 +20,12 @@
             }
           },
           {
-            "id": "140b416a341297e5",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "人形机器人/源码阅读/状态估计.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
             "id": "7c431dd643a1b49e",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
+                "file": "人形机器人/仿真&调试/状态估计调试.md",
                 "mode": "source",
                 "source": false
               }
@@ -122,7 +110,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "人形机器人/源码阅读/状态估计.md",
+                "file": "人形机器人/仿真&调试/状态估计调试.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -139,7 +127,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "人形机器人/源码阅读/状态估计.md",
+                "file": "人形机器人/仿真&调试/状态估计调试.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -162,7 +150,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/源码阅读/状态估计.md"
+                "file": "人形机器人/仿真&调试/状态估计调试.md"
               }
             }
           }
@@ -183,12 +171,14 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "140b416a341297e5",
+  "active": "7c431dd643a1b49e",
   "lastOpenFiles": [
     "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
+    "人形机器人/pic/跳跃到触地.png",
+    "人形机器人/仿真&调试/状态估计调试.md",
+    "人形机器人/源码阅读/状态估计.md",
     "人形机器人/文献阅读/ToLearn List.md",
     "Tricks/Some Scripts.md",
-    "人形机器人/源码阅读/状态估计.md",
     "Tricks/docker相关.md",
     "运动规划学习/FastPlanner.md",
     "L6-基于软约束和硬约束的轨迹优化.md",
@@ -215,13 +205,10 @@
     "基础知识/chap12-类.md",
     "基础知识/chap16-其它的工具与技术.md",
     "基础知识/chap15-模板.md",
-    "基础知识/chap13-类进阶.md",
-    "行为树学习.md",
     "pic/行为树的结点类型.png",
     "pic/Trajectory Generation Formulation.png",
     "pic/像素误差.png",
     "pic/误差概率分布.png",
-    "pic/spdplan_vs_mpc.png",
     "基础知识/pic",
     "Tricks/未确认 103395.crdownload",
     "Tricks/未确认 881554.crdownload",
