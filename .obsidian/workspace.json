@@ -25,7 +25,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
+                "file": "人形机器人/源码阅读/状态估计.md",
                 "mode": "source",
                 "source": false
               }
@@ -37,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/文献阅读/ToLearn List.md",
+                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
                 "mode": "source",
                 "source": false
               }
@@ -56,7 +56,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -183,8 +183,10 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "140b416a341297e5",
+  "active": "7c431dd643a1b49e",
   "lastOpenFiles": [
+    "人形机器人/文献阅读/ToLearn List.md",
+    "Tricks/Some Scripts.md",
     "人形机器人/源码阅读/状态估计.md",
     "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
     "Tricks/docker相关.md",
@@ -209,7 +211,6 @@
     "运动规划学习/MPC.md",
     "运动规划学习/L4-KinoDynamics.md",
     "其他/安装matlab.md",
-    "人形机器人/文献阅读/ToLearn List.md",
     "人形机器人/文献阅读/ocs2_Crocoddyl原理调研.md",
     "基础知识/chap12-类.md",
     "基础知识/chap16-其它的工具与技术.md",
@@ -221,7 +222,6 @@
     "pic/像素误差.png",
     "pic/误差概率分布.png",
     "pic/spdplan_vs_mpc.png",
-    "基础知识/chap11-泛型算法与Lambda表达式.md",
     "基础知识/pic",
     "Tricks/未确认 103395.crdownload",
     "Tricks/未确认 881554.crdownload",
