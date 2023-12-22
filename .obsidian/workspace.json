@@ -25,7 +25,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Tricks/linux&ROS.md",
+                "file": "人形机器人/仿真&调试/状态估计调试寄录.md",
                 "mode": "source",
                 "source": false
               }
@@ -110,7 +110,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Tricks/linux&ROS.md",
+                "file": "人形机器人/仿真&调试/状态估计调试寄录.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -127,7 +127,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Tricks/linux&ROS.md",
+                "file": "人形机器人/仿真&调试/状态估计调试寄录.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -150,7 +150,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Tricks/linux&ROS.md"
+                "file": "人形机器人/仿真&调试/状态估计调试寄录.md"
               }
             }
           }
@@ -173,7 +173,9 @@
   },
   "active": "7c431dd643a1b49e",
   "lastOpenFiles": [
-    "人形机器人/仿真&调试/状态估计调试.md",
+    "人形机器人/pic/mit-cmu-motoncap.png",
+    "人形机器人/仿真&调试/状态估计调试寄录.md",
+    "Tricks/linux&ROS.md",
     "人形机器人/pic/触地的时间延迟.png",
     "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
     "人形机器人/pic/触地时的接触力.png",
@@ -193,7 +195,6 @@
     "运动规划学习/FastPlanner代码核心公式推导.md",
     "运动规划学习/优化器.md",
     "运动规划学习/四足规控.md",
-    "Tricks/linux&ROS.md",
     "运动规划学习/pic/双射.png",
     "运动规划学习/pic/flow_vel.png",
     "运动规划学习/pic/平滑项成本推导.jpg",
@@ -208,7 +209,6 @@
     "基础知识/chap16-其它的工具与技术.md",
     "基础知识/chap15-模板.md",
     "pic/行为树的结点类型.png",
-    "pic/Trajectory Generation Formulation.png",
     "基础知识/pic",
     "Tricks/未确认 103395.crdownload",
     "Tricks/未确认 881554.crdownload",
