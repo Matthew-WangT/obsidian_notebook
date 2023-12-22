@@ -37,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Tricks/Some Scripts.md",
+                "file": "人形机器人/源码阅读/状态估计.md",
                 "mode": "source",
                 "source": false
               }
@@ -173,17 +173,17 @@
   },
   "active": "7c431dd643a1b49e",
   "lastOpenFiles": [
-    "人形机器人/pic/mit-cmu-motoncap.png",
+    "人形机器人/源码阅读/状态估计.md",
+    "Tricks/Some Scripts.md",
     "人形机器人/仿真&调试/状态估计调试寄录.md",
+    "人形机器人/pic/mit-cmu-motoncap.png",
     "Tricks/linux&ROS.md",
     "人形机器人/pic/触地的时间延迟.png",
     "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
     "人形机器人/pic/触地时的接触力.png",
     "Tricks/docker相关.md",
     "人形机器人/pic/跳跃到触地.png",
-    "人形机器人/源码阅读/状态估计.md",
     "人形机器人/文献阅读/ToLearn List.md",
-    "Tricks/Some Scripts.md",
     "运动规划学习/FastPlanner.md",
     "L6-基于软约束和硬约束的轨迹优化.md",
     "L6-基于软约束和硬约束的轨迹优化⭐⭐.md",
