@@ -41,6 +41,7 @@ https://ghproxy.com/
 # Stress命令
 
 # FileZilla
+在ubuntu上安装
 ```shell
 sudo apt install vsftpd
 ```
