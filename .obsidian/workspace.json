@@ -37,14 +37,14 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/源码阅读/状态估计.md",
+                "file": "人形机器人/仿真&调试/状态估计调试寄录.md",
                 "mode": "source",
                 "source": false
               }
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -110,7 +110,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Tricks/git相关.md",
+                "file": "人形机器人/仿真&调试/状态估计调试寄录.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -127,7 +127,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Tricks/git相关.md",
+                "file": "人形机器人/仿真&调试/状态估计调试寄录.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -150,7 +150,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Tricks/git相关.md"
+                "file": "人形机器人/仿真&调试/状态估计调试寄录.md"
               }
             }
           }
@@ -171,14 +171,15 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "7c431dd643a1b49e",
+  "active": "a8515fb545f1acee",
   "lastOpenFiles": [
-    "人形机器人/源码阅读/新库编写注意事项.md",
-    "Tricks/git相关.md",
+    "人形机器人/仿真&调试/人形机器人库安装.md",
     "人形机器人/仿真&调试/状态估计调试寄录.md",
+    "人形机器人/源码阅读/状态估计.md",
+    "Tricks/git相关.md",
+    "人形机器人/源码阅读/新库编写注意事项.md",
     "人形机器人/pic/torso_R.png",
     "人形机器人/仿真&调试/调试.md",
-    "人形机器人/源码阅读/状态估计.md",
     "Tricks/Some Scripts.md",
     "人形机器人/pic/mit-cmu-motoncap.png",
     "Tricks/linux&ROS.md",
@@ -209,7 +210,6 @@
     "运动规划学习/L4-KinoDynamics.md",
     "其他/安装matlab.md",
     "人形机器人/文献阅读/ocs2_Crocoddyl原理调研.md",
-    "基础知识/chap12-类.md",
     "基础知识/pic",
     "Tricks/未确认 103395.crdownload",
     "Tricks/未确认 881554.crdownload",
