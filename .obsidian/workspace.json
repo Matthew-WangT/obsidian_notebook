@@ -94,8 +94,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "03645bbdc17c1679",
@@ -174,9 +173,10 @@
   },
   "active": "7c431dd643a1b49e",
   "lastOpenFiles": [
+    "人形机器人/pic/torso_R.png",
+    "人形机器人/仿真&调试/状态估计调试寄录.md",
     "人形机器人/仿真&调试/调试.md",
     "人形机器人/源码阅读/状态估计.md",
-    "人形机器人/仿真&调试/状态估计调试寄录.md",
     "Tricks/Some Scripts.md",
     "人形机器人/pic/mit-cmu-motoncap.png",
     "Tricks/linux&ROS.md",
@@ -209,8 +209,6 @@
     "人形机器人/文献阅读/ocs2_Crocoddyl原理调研.md",
     "基础知识/chap12-类.md",
     "基础知识/chap16-其它的工具与技术.md",
-    "基础知识/chap15-模板.md",
-    "pic/行为树的结点类型.png",
     "基础知识/pic",
     "Tricks/未确认 103395.crdownload",
     "Tricks/未确认 881554.crdownload",
