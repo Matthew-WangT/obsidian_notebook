@@ -94,7 +94,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "03645bbdc17c1679",
@@ -173,6 +174,7 @@
   },
   "active": "7c431dd643a1b49e",
   "lastOpenFiles": [
+    "人形机器人/仿真&调试/调试.md",
     "人形机器人/源码阅读/状态估计.md",
     "人形机器人/仿真&调试/状态估计调试寄录.md",
     "Tricks/Some Scripts.md",
