@@ -44,7 +44,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -110,7 +110,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "人形机器人/仿真&调试/状态估计调试寄录.md",
+                "file": "人形机器人/源码阅读/状态估计.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -127,7 +127,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "人形机器人/仿真&调试/状态估计调试寄录.md",
+                "file": "人形机器人/源码阅读/状态估计.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -150,7 +150,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/仿真&调试/状态估计调试寄录.md"
+                "file": "人形机器人/源码阅读/状态估计.md"
               }
             }
           }
@@ -171,11 +171,11 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "7c431dd643a1b49e",
+  "active": "a8515fb545f1acee",
   "lastOpenFiles": [
+    "人形机器人/仿真&调试/状态估计调试寄录.md",
     "人形机器人/源码阅读/状态估计.md",
     "Tricks/Some Scripts.md",
-    "人形机器人/仿真&调试/状态估计调试寄录.md",
     "人形机器人/pic/mit-cmu-motoncap.png",
     "Tricks/linux&ROS.md",
     "人形机器人/pic/触地的时间延迟.png",
