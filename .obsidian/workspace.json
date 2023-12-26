@@ -42,9 +42,19 @@
                 "source": false
               }
             }
+          },
+          {
+            "id": "9dd9180b21847372",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.5.3"
+              }
+            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -73,7 +83,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#UpdateTau方法",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -95,7 +105,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "03645bbdc17c1679",
@@ -172,7 +183,7 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "18a2952f279fa77d",
+  "active": "9dd9180b21847372",
   "lastOpenFiles": [
     "人形机器人/仿真&调试/状态估计调试寄录.md",
     "人形机器人/仿真&调试/人形机器人库安装.md",
