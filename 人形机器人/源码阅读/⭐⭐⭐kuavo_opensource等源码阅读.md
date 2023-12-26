@@ -150,6 +150,11 @@ opensource主要是一堆初始化和四（五）个线程相关的处理，核�
 	- `current_fsm_ptr_`调用onCalTau方法（本质上是调用了wbc的 #UpdateTau方法 ）
 	- 将计算得到的$\tau$复制给手臂的`actuation_`
 	- lcm发布
+### WBC构造函数
+- 设置Q、R矩阵：
+	- 构造$Q=diag(2000,100,40,30,10,40)\in\mathbb{R}^{6\times 6}$，对应的$x=[q_{x}, q_{y}, ?,\dot{q_{x}}, \dot{q_{y}}, ?]^T$。
+	- $R=I_{3\times 3}$
+- 调用drake的方法构造LQR，获得矩阵S和K
 ### 关于wbc的 #onCalTau方法 
 - 单独计算手的力矩, only for sim
 - 如果是实机，将手臂力矩设为0

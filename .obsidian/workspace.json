@@ -73,7 +73,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#StateEstimation类",
+                "query": "tag:#UpdateTau方法",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -90,7 +90,8 @@
               "state": {}
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -171,7 +172,7 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "a8515fb545f1acee",
+  "active": "18a2952f279fa77d",
   "lastOpenFiles": [
     "人形机器人/仿真&调试/状态估计调试寄录.md",
     "人形机器人/仿真&调试/人形机器人库安装.md",
