@@ -37,24 +37,14 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
+                "file": "Tricks/git相关.md",
                 "mode": "source",
                 "source": false
               }
             }
-          },
-          {
-            "id": "9dd9180b21847372",
-            "type": "leaf",
-            "state": {
-              "type": "release-notes",
-              "state": {
-                "currentVersion": "1.5.3"
-              }
-            }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -100,13 +90,11 @@
               "state": {}
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "03645bbdc17c1679",
@@ -122,7 +110,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
+                "file": "Tricks/git相关.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -139,7 +127,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
+                "file": "Tricks/git相关.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -162,7 +150,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md"
+                "file": "Tricks/git相关.md"
               }
             }
           }
@@ -183,8 +171,9 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "9dd9180b21847372",
+  "active": "a8515fb545f1acee",
   "lastOpenFiles": [
+    "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
     "人形机器人/仿真&调试/状态估计调试寄录.md",
     "人形机器人/仿真&调试/人形机器人库安装.md",
     "人形机器人/源码阅读/状态估计.md",
@@ -196,7 +185,6 @@
     "人形机器人/pic/mit-cmu-motoncap.png",
     "Tricks/linux&ROS.md",
     "人形机器人/pic/触地的时间延迟.png",
-    "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
     "人形机器人/pic/触地时的接触力.png",
     "Tricks/docker相关.md",
     "人形机器人/pic/跳跃到触地.png",
