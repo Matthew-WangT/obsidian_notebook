@@ -37,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/仿真&调试/状态估计调试寄录.md",
+                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
                 "mode": "source",
                 "source": false
               }
@@ -110,7 +110,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "人形机器人/仿真&调试/状态估计调试寄录.md",
+                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -127,7 +127,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "人形机器人/仿真&调试/状态估计调试寄录.md",
+                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -150,7 +150,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/仿真&调试/状态估计调试寄录.md"
+                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md"
               }
             }
           }
@@ -173,8 +173,8 @@
   },
   "active": "a8515fb545f1acee",
   "lastOpenFiles": [
-    "人形机器人/仿真&调试/人形机器人库安装.md",
     "人形机器人/仿真&调试/状态估计调试寄录.md",
+    "人形机器人/仿真&调试/人形机器人库安装.md",
     "人形机器人/源码阅读/状态估计.md",
     "Tricks/git相关.md",
     "人形机器人/源码阅读/新库编写注意事项.md",
