@@ -1,7 +1,7 @@
-# 🤖0.概述
+# 0.🤖概述
 opensource主要是一堆初始化和四（五）个线程相关的处理，核心的是规划、控制、状态估计三个模块（另外两个是MPC和键盘控制的）。
 在`PBCWALK3`中，这几个线程函数都可以override（在opensource库中为非virtual函数，应该不能重载？）。
-# 1.代码框架
+# 1.🏗代码框架
 - CMakeLists.txt
 - docs：存img
 - lcm：lcm通信的数据结构
@@ -21,7 +21,7 @@ opensource主要是一堆初始化和四（五）个线程相关的处理，核�
 	- opensource：开源的部分，也是`仿真的可执行文件的源码`（实际上只开放了键盘控制部分的cpp）
 - tools：lcm、urdf相关
 
-# 2.Dig in!
+# 2.⛏Dig in!
 ## WholeBodyController(in controller.h) #WBC控制器
 - WholeBodyController
 - calArmsTau(state_est, state_des, tau)**//TODO: 为什么都不是常量引用？**
@@ -59,10 +59,10 @@ opensource主要是一堆初始化和四（五）个线程相关的处理，核�
 	- 启动状态估计线程
 	- 启动控制线程
 	- 启动键盘控制线程
-### Q&A
+### ⁉Q&A
 - 为什么要维护带arm和不带arm的两个plant？
 - total_mass_计算之后并没有使用，为什么要计算呢？
-## 规划线程
+## 📑规划线程
 - 初始化目标状态$x_{d}$和估计状态$x_{e}$以及 FSM
 - 进入循环（线程）：
 	- 读取当前的FSM
@@ -144,7 +144,7 @@ opensource主要是一堆初始化和四（五）个线程相关的处理，核�
 		- 将tau_max赋值为max_current？分别代表什么
 - 如果不是`squat_quick`，需进行安全检查
 - lcm发布目标状态$x_{d}$
-## 控制线程
+## 🚄控制线程
 - 初始化
 - 主循环：
 	- `current_fsm_ptr_`调用onCalTau方法（本质上是调用了wbc的 #UpdateTau方法 ）
@@ -176,7 +176,7 @@ opensource主要是一堆初始化和四（五）个线程相关的处理，核�
 	- 将state_des_.tau赋值给tau_sol_
 - `tau << tau_sol_, tau_arm;`
 - lcm pub扭矩
-### 关于 #CreateQP方法 
+### 🐕‍🦺关于 #CreateQP方法 
 > Ref：“Optimization Based Full Body Control for the Arlas Robot”
 
 主要就是根据上述论文，构建一个统一的QP问题来实现“WBC”，对于不同的任务
@@ -221,7 +221,7 @@ $$
 5. phi_T_a_相关：待补充
 6. 摩擦锥约束：待补充
 7. 根据是否为腾空项，限制beta值
-## 状态估计线程 
+## ⏱状态估计线程 
 - 状态为$x=[q,\dot{q}]^T$和带arm的$x_{with\_arm}=[q_{with\_arm},\dot{q}_{with\_arm}]^T$
 - 初始化sensor_data_joint, sensor_data_motor **【二者有何区别？】**
 - 读取传感器信息， #StateEstimation类 初始化
@@ -333,7 +333,7 @@ $$
 
 - Q&A：
 	- 成员函数getBaseF和getBaseF2内容一致，只是在四元数是用Vec4d还是Quaterniond来表示的区别，可以简化：一是统一输入，二是进行函数重载，在内部调用另一个函数。
-### Q&A
+### ⁉Q&A
 - 为什么要用两种plant？："g_plant" and "g_plant_with_arm"
 	- arm是为了可视化
 - 状态估计的类的数据成员的命名似乎不规范或者与其他代码风格不一致（下划线）

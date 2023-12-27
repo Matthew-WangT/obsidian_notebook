@@ -43,8 +43,7 @@
               }
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -73,7 +72,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "tag:#StateEstimation类",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -90,7 +89,8 @@
               "state": {}
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -110,7 +110,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Tricks/docker相关.md",
+                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -127,7 +127,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Tricks/docker相关.md",
+                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -150,7 +150,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Tricks/docker相关.md"
+                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md"
               }
             }
           }
@@ -171,9 +171,10 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "a8515fb545f1acee",
+  "active": "78ef60988566f31c",
   "lastOpenFiles": [
     "Tricks/git相关.md",
+    "Tricks/docker相关.md",
     "Tricks/IROS.2018.8593885.pdf",
     "Tricks/未确认 409910.crdownload",
     "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
@@ -188,7 +189,6 @@
     "Tricks/linux&ROS.md",
     "人形机器人/pic/触地的时间延迟.png",
     "人形机器人/pic/触地时的接触力.png",
-    "Tricks/docker相关.md",
     "人形机器人/pic/跳跃到触地.png",
     "人形机器人/文献阅读/ToLearn List.md",
     "运动规划学习/FastPlanner.md",
