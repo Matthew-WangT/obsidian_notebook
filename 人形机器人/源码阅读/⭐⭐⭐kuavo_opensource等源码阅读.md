@@ -20,7 +20,10 @@ opensource主要是一堆初始化和四（五）个线程相关的处理，核�
 	- common：actuatorsInterface、读取csv、有限状态机、kalman滤波、lcm、传感器数据、状态估计等
 	- opensource：开源的部分，也是`仿真的可执行文件的源码`（实际上只开放了键盘控制部分的cpp）
 - tools：lcm、urdf相关
-
+## 🎼Control Diagram
+![[control_structure.png]]
+lambda：足底的力
+获得了lambda、tau、关节加速度中其中两个，可以求得剩下一个
 # 2.⛏Dig in!
 ## WholeBodyController(in controller.h) #WBC控制器
 - WholeBodyController

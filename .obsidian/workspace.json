@@ -89,8 +89,7 @@
               "state": {}
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -173,11 +172,12 @@
   },
   "active": "78ef60988566f31c",
   "lastOpenFiles": [
+    "人形机器人/pic/control_structure.png",
+    "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
     "Tricks/git相关.md",
     "Tricks/docker相关.md",
     "Tricks/IROS.2018.8593885.pdf",
     "Tricks/未确认 409910.crdownload",
-    "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
     "人形机器人/仿真&调试/状态估计调试寄录.md",
     "人形机器人/仿真&调试/人形机器人库安装.md",
     "人形机器人/源码阅读/状态估计.md",
@@ -206,7 +206,6 @@
     "运动规划学习/pic/flow_vel.png",
     "运动规划学习/pic/平滑项成本推导.jpg",
     "运动规划学习/pic/fastplanner_rqt_graph.png",
-    "运动规划学习/pic/Btraj_rqt_graph.png",
     "运动规划学习/pic",
     "运动规划学习/MPC.md",
     "运动规划学习/L4-KinoDynamics.md",
