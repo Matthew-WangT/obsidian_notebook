@@ -22,7 +22,7 @@ opensource主要是一堆初始化和四（五）个线程相关的处理，核�
 - tools：lcm、urdf相关
 ## 🎼Control Diagram
 ![[control_structure.png]]
-lambda：足底的力
+lambda：足端力
 获得了lambda、tau、关节加速度中其中两个，可以求得剩下一个
 # 2.⛏Dig in!
 ## WholeBodyController(in controller.h) #WBC控制器
