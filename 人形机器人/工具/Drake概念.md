@@ -89,6 +89,7 @@ Systems store their state in the `Context`, and work with state in a very simila
 	在这句代码中，使用了`set_discrete_contact_solver`函数来设置离散接触求解器的类型。`drake::multibody::DiscreteContactSolver::kSap`是指定离散接触求解器类型的一种选择。`kSap`代表"Sum-of-Absolute-Pressures"方法，这是一种常用的离散接触求解方法。
 - AddBallConstraint():
 	[BallSocketConstraint 类型的约束是一种限制两个附件（Attachments）在同一位置的约束](https://create.roblox.com/docs/reference/engine/classes/BallSocketConstraint)[1](https://create.roblox.com/docs/reference/engine/classes/BallSocketConstraint)[。它可以让两个附件在所有轴上自由旋转，也可以设置限制条件，让两个附件只能在一个有限的锥形范围内旋转](https://create.roblox.com/docs/reference/engine/classes/BallSocketConstraint)[1](https://create.roblox.com/docs/reference/engine/classes/BallSocketConstraint)。
+# 七、一些api
 
 # Ref
 [To get started - Drake Tutorial (guzhaoyuan.com)](https://drake.guzhaoyuan.com/to-get-started)
