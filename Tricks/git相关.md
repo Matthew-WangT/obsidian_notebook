@@ -15,3 +15,4 @@ git checkout feature/A # 切换到目标分支
 git checkout feature/B -- utils.js # 复制文件
 ```
 ref:[Git Checkout——如何从另一个分支获取文件](https://www.freecodecamp.org/chinese/news/git-checkout-file-from-another-branch/)
+# cherry-pick
