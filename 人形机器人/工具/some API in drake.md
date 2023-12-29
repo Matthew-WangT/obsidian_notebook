@@ -4,7 +4,18 @@
 $$
 [^{B_{o}}p^{B_{cm}}]_{W} = ^WR^B [^{B_{o}}p^{B_{cm}}]_{B}
 $$
-
+```cpp
+// Form frame_B's spatial velocity in the world frame W, expressed in W.
+const SpatialVelocity<T>& V_WBo_W =
+	body_B.EvalSpatialVelocityInWorld(context);
+// Form v_WBcm_W, Bcm's translational velocity in frame W, expressed in W.
+const Vector3<T> p_BoBcm_B = CalcCenterOfMassInBodyFrame(context);
+const math::RotationMatrix<T> R_WB =
+	frame_B.CalcRotationMatrixInWorld(context);
+const Vector3<T> p_BoBcm_W = R_WB * p_BoBcm_B;
+const Vector3<T> v_WBcm_W = V_WBo_W.Shift(p_BoBcm_W).translational();
+return v_WBcm_W;
+```
 ## (By NB)
 `CalcCenterOfMassTranslationalVelocityInWorld`是Drake中的一个函数，它用于计算一个刚体系统在世界坐标系中的质心平移速度。它的数学实现是基于角动量守恒定律，即：
 [CalcCenterOfMassTranslationalVelocityInWorld是Drake中的一个函数，它用于计算一个刚体系统在世界坐标系中的质心平移速度](https://www.khanacademy.org/science/physics/torque-angular-momentum/torque-tutorial/v/angular-momentum)[3](https://www.khanacademy.org/science/physics/torque-angular-momentum/torque-tutorial/v/angular-momentum)。它的数学实现是基于角动量守恒定律，即：
