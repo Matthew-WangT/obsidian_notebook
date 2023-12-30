@@ -25,7 +25,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Tricks/linux&ROS.md",
+                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
                 "mode": "source",
                 "source": false
               }
@@ -110,7 +110,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Tricks/linux&ROS.md",
+                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -127,7 +127,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Tricks/linux&ROS.md",
+                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -150,7 +150,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Tricks/linux&ROS.md"
+                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md"
               }
             }
           }
@@ -173,8 +173,9 @@
   },
   "active": "7c431dd643a1b49e",
   "lastOpenFiles": [
-    "Tricks/Some Scripts.md",
+    "人形机器人/工具/动作捕捉设备.md",
     "Tricks/linux&ROS.md",
+    "Tricks/Some Scripts.md",
     "Tricks/docker相关.md",
     "人形机器人/仿真&调试/人形机器人库安装.md",
     "人形机器人/仿真&调试/状态估计调试寄录.md",
@@ -211,7 +212,6 @@
     "运动规划学习/pic/fastplanner_rqt_graph.png",
     "运动规划学习/pic",
     "运动规划学习/MPC.md",
-    "运动规划学习/L4-KinoDynamics.md",
     "基础知识/pic",
     "Tricks/未确认 103395.crdownload",
     "Tricks/未确认 881554.crdownload",
