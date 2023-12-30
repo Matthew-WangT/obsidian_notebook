@@ -1,7 +1,8 @@
 # 0.🤖概述
 opensource主要是一堆初始化和四（五）个线程相关的处理，核心的是规划、控制、状态估计三个模块（另外两个是MPC和键盘控制的）。
 在`PBCWALK3`中，这几个线程函数都可以override（在opensource库中为非virtual函数，应该不能重载？）。
-# 1.🏗代码框架
+# 1.🏗框架
+## 代码框架
 - CMakeLists.txt
 - docs：存img
 - lcm：lcm通信的数据结构
@@ -24,6 +25,10 @@ opensource主要是一堆初始化和四（五）个线程相关的处理，核�
 ![[control_structure.png]]
 lambda：足端力
 获得了lambda、tau、关节加速度中其中两个，可以求得剩下一个
+
+## 机械结构
+### 足端关节
+![足端关节|400](l_foot_joint.png)
 # 2.⛏Dig in!
 ## WholeBodyController(in controller.h) #WBC控制器
 - WholeBodyController
