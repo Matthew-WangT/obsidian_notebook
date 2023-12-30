@@ -45,3 +45,7 @@ https://ghproxy.com/
 ```shell
 sudo apt install vsftpd
 ```
+# apt查找某个软件存在哪些版本
+```bash
+apt-cache policy <package-name>
+```
