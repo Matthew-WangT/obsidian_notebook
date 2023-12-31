@@ -1,1 +1,4 @@
 .obsidian/
+*.json
+*.js
+*.css
