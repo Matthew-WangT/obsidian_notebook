@@ -29,6 +29,8 @@ lambda：足端力
 ## 机械结构
 ### 足端关节
 ![足端关节|400](l_foot_joint.png)
+### 手臂并联结构（v3.3）
+![[arm_joint.png]]
 # 2.⛏Dig in!
 ## WholeBodyController(in controller.h) #WBC控制器
 - WholeBodyController
