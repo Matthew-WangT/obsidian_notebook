@@ -31,6 +31,7 @@ lambda：足端力
 ![足端关节|400](l_foot_joint.png)
 ### 手臂并联结构（v3.3）
 ![[arm_joint.png]]
+- Note：pitch和roll不在一个点。
 # 2.⛏Dig in!
 ## WholeBodyController(in controller.h) #WBC控制器
 - WholeBodyController
