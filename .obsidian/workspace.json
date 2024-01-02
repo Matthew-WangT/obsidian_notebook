@@ -37,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
+                "file": "Tricks/Some Scripts.md",
                 "mode": "source",
                 "source": false
               }
@@ -122,7 +122,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
+                "file": "Tricks/Some Scripts.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -139,7 +139,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
+                "file": "Tricks/Some Scripts.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -162,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md"
+                "file": "Tricks/Some Scripts.md"
               }
             }
           }
@@ -185,15 +185,16 @@
   },
   "active": "dcbbd18d4ad62c31",
   "lastOpenFiles": [
+    "Tricks/linux&ROS.md",
+    "Tricks/Some Scripts.md",
+    "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
     "Tricks/git相关.md",
     "人形机器人/工具/some API in drake.md",
     "人形机器人/工具/动作捕捉设备.md",
     "人形机器人/工具/Drake概念.md",
     "人形机器人/源码阅读/状态估计.md",
     "人形机器人/源码阅读/新库编写注意事项.md",
-    "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
     "conflict-files-obsidian-git.md",
-    "Tricks/linux&ROS.md",
     "运动规划学习/optimal-control-lecture-notes/figs/rot.png",
     "运动规划学习/optimal-control-lecture-notes/figs/jump.png",
     "运动规划学习/optimal-control-lecture-notes/figs/iterativeLearningControl.png",
@@ -222,7 +223,6 @@
     "运动规划学习/optimal-control-lecture-notes/01dynamics.md",
     "运动规划学习/optimal-control-lecture-notes",
     "人形机器人/pic/l_foot_joint.png",
-    "Tricks/Some Scripts.md",
     "Tricks/docker相关.md",
     "Tricks/IROS.2018.8593885.pdf",
     "Tricks/未确认 409910.crdownload",
