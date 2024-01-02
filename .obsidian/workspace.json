@@ -25,7 +25,19 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "源码阅读⭐⭐⭐.md",
+                "file": "Tricks/linux&ROS.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "dcbbd18d4ad62c31",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "人形机器人/工具/Drake概念.md",
                 "mode": "source",
                 "source": false
               }
@@ -44,7 +56,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -110,7 +122,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "源码阅读⭐⭐⭐.md",
+                "file": "人形机器人/工具/Drake概念.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -127,7 +139,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "源码阅读⭐⭐⭐.md",
+                "file": "人形机器人/工具/Drake概念.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -150,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "源码阅读⭐⭐⭐.md"
+                "file": "人形机器人/工具/Drake概念.md"
               }
             }
           }
@@ -171,16 +183,10 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "7032b42f921397be",
+  "active": "dcbbd18d4ad62c31",
   "lastOpenFiles": [
-    "Ceres.md",
     "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
-    "行为树的结点类型.png.md",
-    "人形机器人/源码阅读/新库编写注意事项.md",
-    "人形机器人/工具/some API in drake.md",
-    "人形机器人/工具/Drake概念.md",
-    "人形机器人/工具/动作捕捉设备.md",
-    "运动规划学习/optimal-control-lecture-notes/02discretization.md",
+    "conflict-files-obsidian-git.md",
     "Tricks/linux&ROS.md",
     "运动规划学习/optimal-control-lecture-notes/figs/rot.png",
     "运动规划学习/optimal-control-lecture-notes/figs/jump.png",
@@ -213,6 +219,11 @@
     "Tricks/Some Scripts.md",
     "Tricks/docker相关.md",
     "人形机器人/仿真&调试/人形机器人库安装.md",
+    "人形机器人/仿真&调试/状态估计调试寄录.md",
+    "人形机器人/仿真&调试/调试.md",
+    "人形机器人/工具/Drake概念.md",
+    "人形机器人/源码阅读/新库编写注意事项.md",
+    "Tricks/git相关.md",
     "Tricks/IROS.2018.8593885.pdf",
     "Tricks/未确认 409910.crdownload",
     "运动规划学习/pic",
