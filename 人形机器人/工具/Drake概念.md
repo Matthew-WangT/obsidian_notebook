@@ -89,6 +89,10 @@ Systems store their state in the `Context`, and work with state in a very simila
 	在这句代码中，使用了`set_discrete_contact_solver`函数来设置离散接触求解器的类型。`drake::multibody::DiscreteContactSolver::kSap`是指定离散接触求解器类型的一种选择。`kSap`代表"Sum-of-Absolute-Pressures"方法，这是一种常用的离散接触求解方法。
 - AddBallConstraint():
 	[BallSocketConstraint 类型的约束是一种限制两个附件（Attachments）在同一位置的约束](https://create.roblox.com/docs/reference/engine/classes/BallSocketConstraint)[1](https://create.roblox.com/docs/reference/engine/classes/BallSocketConstraint)[。它可以让两个附件在所有轴上自由旋转，也可以设置限制条件，让两个附件只能在一个有限的锥形范围内旋转](https://create.roblox.com/docs/reference/engine/classes/BallSocketConstraint)[1](https://create.roblox.com/docs/reference/engine/classes/BallSocketConstraint)。
+
+- 关于 #qv的顺序
+> 在drake中，qv的顺序是由plant从urdf文件中读取的机械臂的模型决定的。urdf文件是一种用于描述机器人结构和属性的XML格式。urdf文件中定义了机器人的关节和连杆，以及它们之间的拓扑关系。plant根据urdf文件中的关节和连杆的顺序，按照深度优先搜索的方式，确定qv的顺序。plant中q中每个元素代表一个关节的位置，v中每个元素代表一个关节的速度。(By NB)
+
 # 七、一些api
 [[some API in drake]]
 # Ref

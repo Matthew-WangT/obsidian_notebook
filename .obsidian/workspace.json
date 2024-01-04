@@ -25,7 +25,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/仿真&调试/调试.md",
+                "file": "人形机器人/工具/Drake概念.md",
                 "mode": "source",
                 "source": false
               }
@@ -122,7 +122,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "人形机器人/仿真&调试/调试.md",
+                "file": "人形机器人/工具/Drake概念.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -139,7 +139,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "人形机器人/仿真&调试/调试.md",
+                "file": "人形机器人/工具/Drake概念.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -162,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/仿真&调试/调试.md"
+                "file": "人形机器人/工具/Drake概念.md"
               }
             }
           }
@@ -185,15 +185,15 @@
   },
   "active": "7c431dd643a1b49e",
   "lastOpenFiles": [
+    "人形机器人/工具/动作捕捉设备.md",
+    "人形机器人/仿真&调试/调试.md",
     "Tricks/linux&ROS.md",
     "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
-    "人形机器人/仿真&调试/调试.md",
     "人形机器人/仿真&调试/人形机器人库安装.md",
     "Tricks/Some Scripts.md",
     "人形机器人/pic/arm_joint.png",
     "Tricks/git相关.md",
     "人形机器人/工具/some API in drake.md",
-    "人形机器人/工具/动作捕捉设备.md",
     "人形机器人/工具/Drake概念.md",
     "人形机器人/源码阅读/状态估计.md",
     "人形机器人/源码阅读/新库编写注意事项.md",
