@@ -30,6 +30,8 @@ lambda：足端力
 ### 足端关节
 ![足端关节|400](l_foot_joint.png)
 ### 手臂并联结构（v3.3）
+- Note: 原tf树为先pitch后roll，1月3日已修改tf树顺序为先roll后pitch
+- `l_hand_pitch`的joint的轴从“-1 0 0”改为“0 1 0”
 ![[arm_joint.png]]
 - Note：pitch和roll不在一个点。
 # 2.⛏Dig in!
