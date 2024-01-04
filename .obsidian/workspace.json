@@ -25,7 +25,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Tricks/linux&ROS.md",
+                "file": "人形机器人/仿真&调试/调试.md",
                 "mode": "source",
                 "source": false
               }
@@ -56,7 +56,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -122,7 +122,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
+                "file": "人形机器人/仿真&调试/调试.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -139,7 +139,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
+                "file": "人形机器人/仿真&调试/调试.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -162,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md"
+                "file": "人形机器人/仿真&调试/调试.md"
               }
             }
           }
@@ -183,13 +183,13 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "dcbbd18d4ad62c31",
+  "active": "7c431dd643a1b49e",
   "lastOpenFiles": [
+    "Tricks/linux&ROS.md",
+    "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
     "人形机器人/仿真&调试/调试.md",
     "人形机器人/仿真&调试/人形机器人库安装.md",
     "Tricks/Some Scripts.md",
-    "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
-    "Tricks/linux&ROS.md",
     "人形机器人/pic/arm_joint.png",
     "Tricks/git相关.md",
     "人形机器人/工具/some API in drake.md",
