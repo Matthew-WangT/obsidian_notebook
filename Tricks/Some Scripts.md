@@ -86,8 +86,7 @@ export ROS_IP=${ros_ip}
 # 如果是在docker容器内，可以去除sudo
 sudo apt-get install wget git zsh -y
 wget https://gitee.com/matthew1757405148/my_scripts/raw/master/install_zsh/install.sh
-chmod +x install.sh
-./install.sh
+bash ./install.sh
 
 # 进入
 export ZSH_CUSTOM=$ZSH_CUSTOM
