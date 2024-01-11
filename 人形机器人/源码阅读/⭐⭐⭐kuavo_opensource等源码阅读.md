@@ -66,19 +66,24 @@ lambda：足端力
 	- 轨迹初始化
 - 初始化仿真器（设置了目标实时率）并启动4个线程
 	- 规划线程：
-	- 状态估计线程：
+	- 状态估计线程：**（下发指令+读取状态+状态估计）**
+		- 从robot_state_storge中读取目标值和控制输入值（扭矩）
 		- 仿真：
 			- 调用simStep
-				- joint空间变换到motor空间，再下发指令给g_plant_with_arm的输入
+				- joint空间变换到motor空间，再**下发扭矩指令**给g_plant_with_arm的输入
 				- 仿真器仿真一个step
 			- 基于sim_sensors_ptr获取传感器信息
+			- 调用状态估计器
 		- 实机上：
 			- 调用hw_ptr的Update方法：
 				- joint空间变换到motor空间
-				- 根据不同的控制模式（位置、速度、扭矩）解析cmd，再下发指令
+				- 根据不同的控制模式（位置、速度、扭矩）解析cmd，再**下发扭矩指令**
 			- 基于hw_ptr获取传感器信息
+			- 调用状态估计器
 	- 控制线程：
-		- 调用robot_state_storge的update_actuation方法更新扭矩
+		- 初始化：调用robot_state_storge的update_actuation方法更新扭矩
+		- 调用FSM的onCalTau函数，本质是调用WBC的UpdateTau方法，**获得扭矩**
+		- 调用robot_state_storge的update_actuation方法更新计算得到的扭矩
 ### ⁉Q&A
 - actuation_带有下划线，分别别作为了局部变量以及形参，却不是成员变量
 - initialFSM()中new了一个静态指针，但是没有在析构函数中delete，存在内存泄露风险
