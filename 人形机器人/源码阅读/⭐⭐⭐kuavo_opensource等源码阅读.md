@@ -44,7 +44,27 @@ lambda：足端力
 - V(x_com, u_com, r_des, rd_des, rdd_des)
 - CreateQP(qv, r, rd, q_des, v_des, vd_des, r_des, rd_des, rdd_des, qdd, lambda, beta, u_com, mprog)
 - IsTracking(qv, qv_des, threshold)
-
+## HighlyDynamicRobot.cc（kuavo）
+- 解析gflag传入的参数
+- 构建和初始化系统图
+- 实例化硬件模块、状态估计模块、规划、控制模块
+- 初始化机器人状态
+	- 根据初始化时脚的pos初始化躯干位置
+	- 初始化各个关节的角度
+	- 根据FLAGS_traj进行处理：...
+	- 获取g_plant的`qv`(joint空间)->转换到motor空间的`qv`->设置g_plant_with_arm的`qv`
+	- 给g_plant、g_plant_with_arm一个零输入（**Why?**）
+	- 
+- 初始化各个模块
+	- 如果是实机
+		- 硬件初始化
+	- 否则
+		- 读取传感器数据：涉及并连杆motor数据读取，规定了电机顺序
+	- 如果是playback模式：估计线程初始化
+	- 轨迹初始化
+- 初始化仿真器（设置了目标实时率）并启动4个线程
+### ⁉Q&A
+- actuation_带有下划线，分别别作为了局部变量以及形参，却不是成员变量
 ## main.cc（in PBC）
 - doMain -> doMainAsync：
 	- some prepare/check/set
@@ -52,6 +72,7 @@ lambda：足端力
 	- adds visual and collision geometries for the ground to the "g_plant_with_arm" system. 
 	- sets the discrete contact solver for the "g_plant_with_arm" system. 
 	- adds `ball constraints` to the "g_plant_with_arm" system. 
+		- 目的是构建并连杆的约束
 	- finalizes the "g_plant" and "g_plant_with_arm" systems. 
 	- retrieves the number of actuated dofs, positions, and velocities for both systems and stores them in variables. 
 	- builds the diagram using the builder. 
@@ -74,7 +95,10 @@ lambda：足端力
 	- 启动键盘控制线程
 ### ⁉Q&A
 - 为什么要维护带arm和不带arm的两个plant？
+	- 不带arm的plant用于运动控制
+	- 带arm的plant用于可视化
 - total_mass_计算之后并没有使用，为什么要计算呢？
+	- 用户查看之后，将两个urdf的mass差值加到`不带arm的urdf`的躯干mass上
 ## 📑规划线程
 - 初始化目标状态$x_{d}$和估计状态$x_{e}$以及 FSM
 - 进入循环（线程）：
