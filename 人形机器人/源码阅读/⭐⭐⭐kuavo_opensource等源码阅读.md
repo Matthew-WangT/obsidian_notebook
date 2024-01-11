@@ -54,7 +54,9 @@ lambda：足端力
 	- 根据FLAGS_traj进行处理：...
 	- 获取g_plant的`qv`(joint空间)->转换到motor空间的`qv`->设置g_plant_with_arm的`qv`
 	- 给g_plant、g_plant_with_arm一个零输入（**Why?**）
-	- 
+	- 如果是仿真模式，设置sim_sensors_ptr的context
+	- 打印两个plant的质量
+	- 初始化FSM
 - 初始化各个模块
 	- 如果是实机
 		- 硬件初始化
@@ -63,8 +65,23 @@ lambda：足端力
 	- 如果是playback模式：估计线程初始化
 	- 轨迹初始化
 - 初始化仿真器（设置了目标实时率）并启动4个线程
+	- 规划线程：
+	- 状态估计线程：
+		- 仿真：
+			- 调用simStep
+				- joint空间变换到motor空间，再下发指令给g_plant_with_arm的输入
+				- 仿真器仿真一个step
+			- 基于sim_sensors_ptr获取传感器信息
+		- 实机上：
+			- 调用hw_ptr的Update方法：
+				- joint空间变换到motor空间
+				- 根据不同的控制模式（位置、速度、扭矩）解析cmd，再下发指令
+			- 基于hw_ptr获取传感器信息
+	- 控制线程：
+		- 调用robot_state_storge的update_actuation方法更新扭矩
 ### ⁉Q&A
 - actuation_带有下划线，分别别作为了局部变量以及形参，却不是成员变量
+- initialFSM()中new了一个静态指针，但是没有在析构函数中delete，存在内存泄露风险
 ## main.cc（in PBC）
 - doMain -> doMainAsync：
 	- some prepare/check/set
