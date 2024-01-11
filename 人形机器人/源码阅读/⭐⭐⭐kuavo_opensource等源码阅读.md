@@ -34,6 +34,11 @@ lambda：足端力
 - `l_hand_pitch`的joint的轴从“-1 0 0”改为“0 1 0”
 ![[arm_joint.png]]
 - Note：pitch和roll不在一个点。
+### 机身q、v、a的顺序
+#### 下肢控制urdf（左半身）
+![[下肢控制urdf.jpg]]
+#### 可视化urdf（左半身）
+![可视化urdf|](可视化urdf-左半.jpg)
 # 2.⛏Dig in!
 ## WholeBodyController(in controller.h) #WBC控制器
 - WholeBodyController
@@ -70,7 +75,7 @@ lambda：足端力
 		- 从robot_state_storge中读取目标值和控制输入值（扭矩）
 		- 仿真：
 			- 调用simStep
-				- joint空间变换到motor空间，再**下发扭矩指令**给g_plant_with_arm的输入
+				- joint空间变换到motor空间（ #并连杆变换 ），再**下发扭矩指令**给g_plant_with_arm的输入
 				- 仿真器仿真一个step
 			- 基于sim_sensors_ptr获取传感器信息
 			- 调用状态估计器
