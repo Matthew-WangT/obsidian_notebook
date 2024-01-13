@@ -25,7 +25,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Tricks/linux&ROS.md",
+                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
                 "mode": "source",
                 "source": false
               }
@@ -110,7 +110,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Tricks/linux&ROS.md",
+                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -127,7 +127,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Tricks/linux&ROS.md",
+                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -150,7 +150,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Tricks/linux&ROS.md"
+                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md"
               }
             }
           }
@@ -173,6 +173,8 @@
   },
   "active": "7c431dd643a1b49e",
   "lastOpenFiles": [
+    "人形机器人/仿真&调试/状态估计调试寄录.md",
+    "Tricks/linux&ROS.md",
     "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
     "Tricks/Some Scripts.md",
     "人形机器人/pic/下肢控制urdf.jpg",
@@ -182,8 +184,6 @@
     "人形机器人/源码阅读/状态估计.md",
     "人形机器人/源码阅读/新库编写注意事项.md",
     "Tricks/docker相关.md",
-    "人形机器人/仿真&调试/状态估计调试寄录.md",
-    "Tricks/linux&ROS.md",
     "人形机器人/工具/some API in drake.md",
     "Tricks/git相关.md",
     "人形机器人/工具/Drake概念.md",
