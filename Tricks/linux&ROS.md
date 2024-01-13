@@ -49,3 +49,8 @@ sudo apt install vsftpd
 ```bash
 apt-cache policy <package-name>
 ```
+# 串口硬件绑定
+可以通过以下命令 查看 板子上的硬件端口的内核设备名
+```bash
+udevadm info --attribute-walk --name=/dev/ttyUSB0
+```
