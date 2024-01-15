@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Tricks/git相关.md",
+                "file": "人形机器人/文献阅读/【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation.md",
                 "mode": "source",
                 "source": false
               }
@@ -173,15 +173,16 @@
   },
   "active": "7c431dd643a1b49e",
   "lastOpenFiles": [
-    "Tricks/Some Scripts.md",
+    "人形机器人/文献阅读/【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation.md",
     "人形机器人/文献阅读/Zero Dynamics, Pendulum Models, and Angular Momentum in Feedback Control of Bipedal Locomotion.md",
+    "Tricks/git相关.md",
+    "Tricks/Some Scripts.md",
     "人形机器人/仿真&调试/调试.md",
     "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
     "人形机器人/源码阅读/新库编写注意事项.md",
     "人形机器人/工具/drake课程学习.md",
     "人形机器人/工具/Drake概念.md",
     "人形机器人/工具/动作捕捉设备.md",
-    "Tricks/git相关.md",
     "人形机器人/工具/some API in drake.md",
     "人形机器人/pic/单摆系统相图.png",
     "源码阅读⭐⭐⭐.md",
@@ -210,7 +211,6 @@
     "运动规划学习/optimal-control-lecture-notes/20robust.md",
     "运动规划学习/optimal-control-lecture-notes/18-19stochastic.md",
     "运动规划学习/optimal-control-lecture-notes/17adaptive.md",
-    "运动规划学习/optimal-control-lecture-notes/16contact.md",
     "运动规划学习/optimal-control-lecture-notes",
     "Tricks/IROS.2018.8593885.pdf",
     "Tricks/未确认 409910.crdownload",
