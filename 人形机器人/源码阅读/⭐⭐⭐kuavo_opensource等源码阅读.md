@@ -389,14 +389,13 @@ $$
 - 在腾空态直接使用 imu-acc作为质心加速度的估计
 - 根据足端接触状态计算`p_st`
 - 调用滤波器的 #comFiltering 方法，对质心的位置速度$q_{com}=[p,v]^T$进行滤波，某次测试z轴位置和速度滤波结果如下图所示，主要是速度差异相对较大（达到了0.08m/s）：
-- ![|350](bias_between_x_and_filtered_pz.png)!![|250](bias_between_x_and_filtered_vz.png)
+- ![|350](bias_between_x_and_filtered_pz.png)![|250](bias_between_x_and_filtered_vz.png)
 - lcm发布
 ### KalmanEstimate类
-> 基于论文“Decoupled State Estimation for Humanoid Using Full-Body Dynamics”
+> 基于论文“Decoupled State Estimation for Humanoid Using Full-Body Dynamics”[[状态估计#DecoupledEstimator]]
 
 - Q&A：
 	- 成员函数getBaseF和getBaseF2内容一致，只是在四元数是用Vec4d还是Quaterniond来表示的区别，可以简化：一是统一输入，二是进行函数重载，在内部调用另一个函数。
-### 
 ### ⁉Q&A
 - 为什么要用两种plant？："g_plant" and "g_plant_with_arm"
 	- arm是为了可视化
