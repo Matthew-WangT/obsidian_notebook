@@ -21,12 +21,27 @@ z_{c}
 \end{array}
 \right]
 $$
+单支撑模型：
+$$
+\begin{array}{lc}
+\dot{x}_{c}=\frac{L}{mz_{c}}+\frac{\dot{z}_{c}}{z_{c}}x_{c}-\frac{L_{c}}{mz_{c}} \\
+\dot{L}=mgx_{c}+u_{a}
+\end{array}
+$$
+
 使用角动量的优势：
 - 提供了对当前步态更全面的表示
 - L对身体电机扭矩输入的变化不敏感
-
-
 ## tips
 - 相对度（By NB）
 	- relative degree（相对度）是控制理论中的一个重要概念，它描述了系统输入和输出之间的相关性。相对度越高，表示系统的输出对输入的变化越不敏感，需要更多的积分器来实现反馈线性化。
+- 力矩就等于角动量的时变率
 ## 质心动力学近似模型
+ALIP：
+认为CoM的高度恒定，也即：$z_{c}=H$，$\dot{z}_{c}=0$，$\ddot{z}_{c}=0$，那么将单支撑模型变换为：
+$$
+\begin{array}{\ll}
+\dot{x}_{c}=\frac{L}{mH}-\frac{L_{c}}{mH} \\
+\dot{L}=mgx_{c}+u_{a}
+\end{array}
+$$
