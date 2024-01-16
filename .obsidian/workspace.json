@@ -25,7 +25,31 @@
             "state": {
               "type": "markdown",
               "state": {
+                "file": "人形机器人/源码阅读/状态估计.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "7c0d159e9cf1dadf",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
                 "file": "人形机器人/文献阅读/Zero Dynamics, Pendulum Models, and Angular Momentum in Feedback Control of Bipedal Locomotion.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "98cb1dbeffd4ba43",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
                 "mode": "source",
                 "source": false
               }
@@ -44,7 +68,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -110,7 +134,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "人形机器人/文献阅读/Zero Dynamics, Pendulum Models, and Angular Momentum in Feedback Control of Bipedal Locomotion.md",
+                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -127,7 +151,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "人形机器人/文献阅读/Zero Dynamics, Pendulum Models, and Angular Momentum in Feedback Control of Bipedal Locomotion.md",
+                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -150,7 +174,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/文献阅读/Zero Dynamics, Pendulum Models, and Angular Momentum in Feedback Control of Bipedal Locomotion.md"
+                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md"
               }
             }
           }
@@ -171,15 +195,21 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "7c431dd643a1b49e",
+  "active": "98cb1dbeffd4ba43",
   "lastOpenFiles": [
+    "人形机器人/源码阅读/新库编写注意事项.md",
+    "人形机器人/源码阅读/状态估计.md",
+    "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
+    "人形机器人/文献阅读/ocs2_Crocoddyl原理调研.md",
+    "人形机器人/文献阅读/ocs2_Crocoddyl 代码调研.md",
     "人形机器人/文献阅读/【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation.md",
     "人形机器人/文献阅读/Zero Dynamics, Pendulum Models, and Angular Momentum in Feedback Control of Bipedal Locomotion.md",
+    "人形机器人/文献阅读/ToLearn List.md",
+    "人形机器人/文献阅读/A Unified MPC Framework wujiayang.md",
+    "人形机器人/文献阅读/A Unified MPC Framework.md",
     "Tricks/git相关.md",
     "Tricks/Some Scripts.md",
     "人形机器人/仿真&调试/调试.md",
-    "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
-    "人形机器人/源码阅读/新库编写注意事项.md",
     "人形机器人/工具/drake课程学习.md",
     "人形机器人/工具/Drake概念.md",
     "人形机器人/工具/动作捕捉设备.md",
@@ -204,13 +234,7 @@
     "运动规划学习/optimal-control-lecture-notes/figs/convexSet.png",
     "运动规划学习/optimal-control-lecture-notes/figs/SQP.png",
     "运动规划学习/optimal-control-lecture-notes/figs",
-    "运动规划学习/optimal-control-lecture-notes/README.md",
     "运动规划学习/optimal-control-lecture-notes/LICENSE",
-    "运动规划学习/optimal-control-lecture-notes/24RL.md",
-    "运动规划学习/optimal-control-lecture-notes/21-23applications.md",
-    "运动规划学习/optimal-control-lecture-notes/20robust.md",
-    "运动规划学习/optimal-control-lecture-notes/18-19stochastic.md",
-    "运动规划学习/optimal-control-lecture-notes/17adaptive.md",
     "运动规划学习/optimal-control-lecture-notes",
     "Tricks/IROS.2018.8593885.pdf",
     "Tricks/未确认 409910.crdownload",
