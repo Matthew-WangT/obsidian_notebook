@@ -38,6 +38,7 @@ lambda：足端力
 ![[下肢控制urdf.jpg]]
 #### 可视化urdf（左半身）
 ![可视化urdf|](可视化urdf-左半.jpg)
+Tips:关于urdf的处理，请参见
 # 2.⛏Dig in!
 ## WholeBodyController(in controller.h) #WBC控制器
 - WholeBodyController
