@@ -37,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Tricks/docker相关.md",
+                "file": "Tricks/linux&ROS.md",
                 "mode": "source",
                 "source": false
               }
@@ -134,7 +134,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Tricks/docker相关.md",
+                "file": "Tricks/linux&ROS.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -151,7 +151,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Tricks/docker相关.md",
+                "file": "Tricks/linux&ROS.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -174,7 +174,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Tricks/docker相关.md"
+                "file": "Tricks/linux&ROS.md"
               }
             }
           }
@@ -198,10 +198,10 @@
   },
   "active": "7c0d159e9cf1dadf",
   "lastOpenFiles": [
+    "Tricks/docker相关.md",
     "Tricks/Some Scripts.md",
     "Tricks/linux&ROS.md",
     "Tricks/git相关.md",
-    "Tricks/docker相关.md",
     "人形机器人/文献阅读/Zero Dynamics, Pendulum Models, and Angular Momentum in Feedback Control of Bipedal Locomotion.md",
     "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
     "人形机器人/仿真&调试/人形机器人库安装.md",
