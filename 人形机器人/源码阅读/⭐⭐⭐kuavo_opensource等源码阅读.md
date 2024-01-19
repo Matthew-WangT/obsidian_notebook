@@ -210,7 +210,14 @@ Tips:关于urdf的处理，请参见
 - lcm发布目标状态$x_{d}$
 ### 行走规划
 - 行走之前的初始化
-- 
+- 计算旋转圈数
+- 躯干姿态`torsoRot_ik`、切换脚时,新悬空脚的yaw角->`lip_to_w_rot`
+- 计算
+- 这块是否忽略了太多项？
+```cpp
+L_t_smoothed[0] = -p_t_st[2] * comv[1] * total_mass_ + cm[0];
+L_t_smoothed[1] = p_t_st[2] * comv[0] * total_mass_ + cm[1];
+```
 ## 🚄控制线程
 - 初始化
 - 主循环：
