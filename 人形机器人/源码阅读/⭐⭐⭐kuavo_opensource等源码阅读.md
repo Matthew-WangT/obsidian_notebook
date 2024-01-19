@@ -210,6 +210,7 @@ Tips:关于urdf的处理，请参见
 - lcm发布目标状态$x_{d}$
 ### 行走规划
 [[状态估计调试寄录#厘清MPC的输入输出]]
+- `Trajectory::planWalk(RobotState_t &state_des, RobotState_t &state_est)`：这里`state_est`写为常量更好
 - 行走之前的初始化
 - 计算旋转圈数
 - 躯干姿态`torsoRot_ik`、切换脚时,新悬空脚的yaw角->`lip_to_w_rot`
