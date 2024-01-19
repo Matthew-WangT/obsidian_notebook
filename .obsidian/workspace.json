@@ -32,6 +32,18 @@
             }
           },
           {
+            "id": "2338b40613508861",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "人形机器人/仿真&调试/状态估计调试寄录.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
             "id": "a46ed6052758cedb",
             "type": "leaf",
             "state": {
@@ -92,7 +104,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -158,7 +170,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
+                "file": "人形机器人/仿真&调试/状态估计调试寄录.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -175,7 +187,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
+                "file": "人形机器人/仿真&调试/状态估计调试寄录.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -198,7 +210,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md"
+                "file": "人形机器人/仿真&调试/状态估计调试寄录.md"
               }
             }
           }
@@ -219,12 +231,12 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "7c431dd643a1b49e",
+  "active": "2338b40613508861",
   "lastOpenFiles": [
-    "人形机器人/仿真&调试/状态估计调试寄录.md",
     "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
-    "人形机器人/仿真&调试/调试.md",
     "人形机器人/源码阅读/状态估计.md",
+    "人形机器人/仿真&调试/状态估计调试寄录.md",
+    "人形机器人/仿真&调试/调试.md",
     "人形机器人/源码阅读/新库编写注意事项.md",
     "Tricks/Some Scripts.md",
     "人形机器人/文献阅读/Zero Dynamics, Pendulum Models, and Angular Momentum in Feedback Control of Bipedal Locomotion.md",
