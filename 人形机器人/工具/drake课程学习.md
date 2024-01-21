@@ -28,4 +28,30 @@ $$
 # Lec5
 > LQR的局限是只能用线性化模型
 > DP有维度诅咒
-
+## LQR for nonlinear systems
+$$
+\dot{x}=f(x,u)\to \dot{x}=Ax+Bu
+$$
+linearize about some nominal $(x_{0},u_{0})$
+ $$
+\dot{x}\approx f(x_{0},u_{0})+\frac{\partial f}{\partial x}(x-x_{0})+\frac{\partial f}{\partial u}(u-u_{0})
+$$
+change variables
+$$
+\begin{array}{\ll}
+\bar{x}=x-x_{0},\bar{u}=u-u_{0} \\
+\dot{\bar{x}}=\dot{x}-\dot{x}_{0}
+\end{array}
+$$
+假設$f(x_{0},u_{0})=0$，那么$\dot{x}_{0}=0$
+单摆线性化的例子：
+$$
+ml^2\ddot{\theta}+b\dot{\theta}+mgl\sin(\theta)=\tau
+$$
+关于最上方点进行线性化->
+$$
+x_{0}=\left[ \begin{array}{cl}
+\pi \\
+0
+\end{array}\right],u_{0}=
+$$

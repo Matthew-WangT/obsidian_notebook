@@ -101,7 +101,7 @@
               "state": {
                 "file": "人形机器人/工具/drake课程学习.md",
                 "collapseAll": true,
-                "extraContext": false,
+                "extraContext": true,
                 "sortOrder": "alphabetical",
                 "showSearch": false,
                 "searchQuery": "",
@@ -143,13 +143,11 @@
               }
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -161,7 +159,7 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "a8515fb545f1acee",
+  "active": "6578f02550fbe3d6",
   "lastOpenFiles": [
     "人形机器人/工具/Drake概念.md",
     "Tricks/Some Scripts.md",
