@@ -127,3 +127,5 @@ A=\left[\begin{array}{cc}
 \dots& \dots
 \end{array}\right]
 $$
+# Lec6
+ 
