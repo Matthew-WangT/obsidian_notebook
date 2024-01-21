@@ -53,5 +53,20 @@ $$
 x_{0}=\left[ \begin{array}{cl}
 \pi \\
 0
-\end{array}\right],u_{0}=
+\end{array}\right],u_{0}=0
+$$
+那么有
+$$
+\frac{\partial f}{\partial x}=\left[
+\begin{array}{\ll}
+0&1 \\
+-\frac{g}{l}\cos \theta &-\frac{b}{ml^2}
+\end{array}
+\right],
+\frac{\partial f}{\partial u}=\left[
+\begin{array}{\ll}
+0 \\
+\frac{1}{ml^2}
+\end{array}
+\right]
 $$
