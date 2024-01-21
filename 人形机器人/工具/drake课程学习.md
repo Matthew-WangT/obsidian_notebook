@@ -90,3 +90,14 @@ B=\left[
 \right]
 $$
 $Av=\lambda v$
+## LQR Appreciation
+令$\bar{u}-K\bar{x}$,那么我们获得了$A,B,Q,R$之后就能确定$K$的值
+$$
+\begin{array}
+{\ll} \\
+\dot{x}=Ax+Bu.u=-Kx \\
+\dot{x}=(A-BK)x
+\end{array}
+$$
+LQR for pendulum
+ 
