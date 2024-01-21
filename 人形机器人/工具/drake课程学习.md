@@ -100,4 +100,30 @@ $$
 \end{array}
 $$
 LQR for pendulum
- 
+ $$
+A=\left[\begin{array}{cc}
+0&1 \\
+10&0
+\end{array}\right],
+B=\left[\begin{array}{\ll}
+0 \\
+1
+\end{array}\right],
+Q=\left[\begin{array}{cc}
+10&0 \\
+0&1
+\end{array}\right],
+R=\left[\begin{array}{\ll}
+r
+\end{array}\right],
+K=\left[\begin{array}{\ll}
+k_{1},k_{2}
+\end{array}\right]
+$$
+Linearizing the manipulator eqs
+$$
+A=\left[\begin{array}{cc} 
+0 & I \\
+\dots& \dots
+\end{array}\right]
+$$
