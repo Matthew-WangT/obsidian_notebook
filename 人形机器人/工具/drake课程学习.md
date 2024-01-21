@@ -70,3 +70,23 @@ $$
 \end{array}
 \right]
 $$
+设$m=l=1,b=0,g=10$，有
+$$
+\dot{\bar{x}}=A \bar{x}+B \bar{u}
+$$
+then
+$$
+A=\left[
+\begin{array}{\ll}
+0&1 \\
+10&0
+\end{array}
+\right],
+B=\left[
+\begin{array}{\ll}
+0 \\
+1
+\end{array}
+\right]
+$$
+$Av=\lambda v$
