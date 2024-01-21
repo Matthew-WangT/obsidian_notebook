@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Tricks/git相关.md",
+                "file": "人形机器人/文献阅读/【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation.md",
                 "mode": "source",
                 "source": false
               }
@@ -25,7 +25,67 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/工具/drake课程学习.md",
+                "file": "Tricks/linux&ROS.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "2338b40613508861",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "人形机器人/仿真&调试/状态估计调试寄录.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "a46ed6052758cedb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "人形机器人/仿真&调试/状态估计调试寄录.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "f46bbfc971611ba7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "人形机器人/仿真&调试/状态估计调试寄录.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "7c0d159e9cf1dadf",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "人形机器人/仿真&调试/状态估计调试寄录.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "98cb1dbeffd4ba43",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "人形机器人/源码阅读/状态估计.md",
                 "mode": "source",
                 "source": false
               }
@@ -73,7 +133,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#StateEstimation类",
+                "query": "ftp",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -90,7 +150,8 @@
               "state": {}
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -111,7 +172,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "人形机器人/工具/drake课程学习.md",
+                "file": "Tricks/linux&ROS.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -128,7 +189,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "人形机器人/工具/drake课程学习.md",
+                "file": "Tricks/linux&ROS.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -151,7 +212,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/工具/drake课程学习.md"
+                "file": "Tricks/linux&ROS.md"
               }
             }
           }
@@ -160,8 +221,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -175,26 +235,34 @@
   },
   "active": "7c431dd643a1b49e",
   "lastOpenFiles": [
-    "人形机器人/pic/单摆系统相图.png",
-    "人形机器人/工具/drake课程学习.md",
-    "人形机器人/工具/some API in drake.md",
-    "人形机器人/工具/Drake概念.md",
+    "人形机器人/文献阅读/Zero Dynamics, Pendulum Models, and Angular Momentum in Feedback Control of Bipedal Locomotion.md",
     "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
+    "人形机器人/仿真&调试/状态估计调试寄录.md",
+    "人形机器人/源码阅读/状态估计.md",
+    "人形机器人/仿真&调试/调试.md",
+    "人形机器人/源码阅读/新库编写注意事项.md",
+    "Tricks/Some Scripts.md",
+    "人形机器人/仿真&调试/人形机器人库安装.md",
+    "Tricks/linux&ROS.md",
+    "Tricks/docker相关.md",
+    "Tricks/git相关.md",
+    "人形机器人/工具/Drake概念.md",
+    "人形机器人/文献阅读/ocs2_Crocoddyl原理调研.md",
+    "人形机器人/文献阅读/ocs2_Crocoddyl 代码调研.md",
+    "人形机器人/文献阅读/【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation.md",
+    "人形机器人/文献阅读/ToLearn List.md",
+    "人形机器人/文献阅读/A Unified MPC Framework wujiayang.md",
+    "人形机器人/文献阅读/A Unified MPC Framework.md",
+    "人形机器人/工具/drake课程学习.md",
+    "人形机器人/工具/动作捕捉设备.md",
+    "人形机器人/工具/some API in drake.md",
+    "人形机器人/pic/单摆系统相图.png",
     "源码阅读⭐⭐⭐.md",
     "Ceres.md",
     "行为树的结点类型.png.md",
-    "人形机器人/源码阅读/新库编写注意事项.md",
-    "人形机器人/工具/动作捕捉设备.md",
     "运动规划学习/optimal-control-lecture-notes/02discretization.md",
-    "Tricks/linux&ROS.md",
-    "人形机器人/仿真&调试/状态估计调试寄录.md",
     "人形机器人/pic/下肢控制urdf.jpg",
     "人形机器人/pic/可视化urdf-左半.jpg",
-    "人形机器人/仿真&调试/调试.md",
-    "人形机器人/仿真&调试/人形机器人库安装.md",
-    "Tricks/docker相关.md",
-    "Tricks/git相关.md",
-    "人形机器人/工具/动作捕捉设备.md",
     "人形机器人/pic/arm_joint.png",
     "conflict-files-obsidian-git.md",
     "运动规划学习/optimal-control-lecture-notes/figs/rot.png",
@@ -204,14 +272,7 @@
     "运动规划学习/optimal-control-lecture-notes/figs/convexSet.png",
     "运动规划学习/optimal-control-lecture-notes/figs/SQP.png",
     "运动规划学习/optimal-control-lecture-notes/figs",
-    "运动规划学习/optimal-control-lecture-notes/README.md",
     "运动规划学习/optimal-control-lecture-notes/LICENSE",
-    "运动规划学习/optimal-control-lecture-notes/24RL.md",
-    "运动规划学习/optimal-control-lecture-notes/21-23applications.md",
-    "运动规划学习/optimal-control-lecture-notes/20robust.md",
-    "运动规划学习/optimal-control-lecture-notes/18-19stochastic.md",
-    "运动规划学习/optimal-control-lecture-notes/17adaptive.md",
-    "运动规划学习/optimal-control-lecture-notes/16contact.md",
     "运动规划学习/optimal-control-lecture-notes",
     "Tricks/IROS.2018.8593885.pdf",
     "Tricks/未确认 409910.crdownload",

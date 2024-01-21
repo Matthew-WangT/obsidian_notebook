@@ -24,7 +24,6 @@ opensource主要是一堆初始化和四（五）个线程相关的处理，核�
 ## 🎼Control Diagram
 ![[control_structure.png]]
 lambda：足端力
-获得了lambda、tau、关节加速度中其中两个，可以求得剩下一个
 
 ## 机械结构
 ### 足端关节
@@ -39,6 +38,7 @@ lambda：足端力
 ![[下肢控制urdf.jpg]]
 #### 可视化urdf（左半身）
 ![可视化urdf|](可视化urdf-左半.jpg)
+Tips:关于urdf的处理，请参见
 # 2.⛏Dig in!
 ## WholeBodyController(in controller.h) #WBC控制器
 - WholeBodyController
@@ -208,6 +208,18 @@ lambda：足端力
 		- 将tau_max赋值为max_current？分别代表什么
 - 如果不是`squat_quick`，需进行安全检查
 - lcm发布目标状态$x_{d}$
+### 行走规划
+[[状态估计调试寄录#厘清MPC的输入输出]]
+- `Trajectory::planWalk(RobotState_t &state_des, RobotState_t &state_est)`：这里`state_est`写为常量更好
+- 行走之前的初始化
+- 计算旋转圈数
+- 躯干姿态`torsoRot_ik`、切换脚时,新悬空脚的yaw角->`lip_to_w_rot`
+- 想质心动量变换到`L_t_smoothed`，但是这块是否忽略了太多项？
+```cpp
+L_t_smoothed[0] = -p_t_st[2] * comv[1] * total_mass_ + cm[0];
+L_t_smoothed[1] = p_t_st[2] * comv[0] * total_mass_ + cm[1];
+```
+- 
 ## 🚄控制线程
 - 初始化
 - 主循环：
@@ -390,14 +402,13 @@ $$
 - 在腾空态直接使用 imu-acc作为质心加速度的估计
 - 根据足端接触状态计算`p_st`
 - 调用滤波器的 #comFiltering 方法，对质心的位置速度$q_{com}=[p,v]^T$进行滤波，某次测试z轴位置和速度滤波结果如下图所示，主要是速度差异相对较大（达到了0.08m/s）：
-- ![|350](bias_between_x_and_filtered_pz.png)!![|250](bias_between_x_and_filtered_vz.png)
+- ![|350](bias_between_x_and_filtered_pz.png)![|250](bias_between_x_and_filtered_vz.png)
 - lcm发布
 ### KalmanEstimate类
-> 基于论文“Decoupled State Estimation for Humanoid Using Full-Body Dynamics”
+> 基于论文“Decoupled State Estimation for Humanoid Using Full-Body Dynamics”[[状态估计#DecoupledEstimator]]
 
 - Q&A：
 	- 成员函数getBaseF和getBaseF2内容一致，只是在四元数是用Vec4d还是Quaterniond来表示的区别，可以简化：一是统一输入，二是进行函数重载，在内部调用另一个函数。
-### 
 ### ⁉Q&A
 - 为什么要用两种plant？："g_plant" and "g_plant_with_arm"
 	- arm是为了可视化
@@ -406,3 +417,7 @@ $$
 	- 躯干+左右足的数量（3）
 - kV和kQdot的区别是什么？
 - 大部分代码似乎都没有使用常量引用，既不安全，也不便于理解？
+## 🧠MPC线程
+调用`Update_fp`函数，进行数据交换，涉及：
+[[状态估计调试寄录#厘清MPC的输入输出]]
+

@@ -30,7 +30,6 @@ https://ghproxy.com/
 ```
 
 即可。
-
 # 绑定静态ip
 
 [ubuntu绑定设置静态IP地址方法和其避坑记录_KaierQiu的博客-CSDN博客](https://blog.csdn.net/sinat_34833447/article/details/109839426#:~:text=ubuntu%E7%BB%91%E5%AE%9A%E8%AE%BE%E7%BD%AE%E9%9D%99%E6%80%81IP%E5%9C%B0%E5%9D%80%E6%96%B9%E6%B3%95%E5%92%8C%E5%85%B6%E9%81%BF%E5%9D%91%E8%AE%B0%E5%BD%95%201%201.%E5%85%88%E5%88%87%E6%8D%A2%E5%88%B0%E7%AE%A1%E7%90%86%E5%91%98%E6%A8%A1%E5%BC%8F%202%202.%E6%9F%A5%E7%9C%8B%E7%BD%91%E5%8D%A1%E5%90%8D%E7%A7%B0%E5%92%8CIP%E5%9C%B0%E5%9D%80%203,3.%E6%B7%BB%E5%8A%A0%E9%85%8D%E7%BD%AE%E4%BF%A1%E6%81%AF%204%204.%E8%AE%BE%E7%BD%AEDNS%205%205.%E9%87%8D%E5%90%AF%E7%BD%91%E5%8D%A1%206%206.%E5%85%B3%E9%97%AD%E3%80%81%E6%89%93%E5%BC%80%E7%BD%91%E5%8D%A1)
@@ -53,4 +52,22 @@ apt-cache policy <package-name>
 可以通过以下命令 查看 板子上的硬件端口的内核设备名
 ```bash
 udevadm info --attribute-walk --name=/dev/ttyUSB0
+```
+自动化设置脚本：
+```bash
+#!/bin/bash
+read -p "请输入想要绑定的串口号(数字):" dev
+
+read -p "请输入自定义的串口名(如gripper_serial):" rule_name
+echo "你选择的串口为: /dev/ttyUSB$dev"
+echo "自定义的串口名为: $rule_name"
+serial=$(udevadm info --attribute-walk --name=/dev/ttyUSB$dev|grep ATTRS{serial} | cut -d= -f3 | sed 's/"//g'|head -n 1)
+# 如果属性不为空，创建一个udev规则文件
+if [ -n "$serial" ]; then
+echo '正在为序列号为'$serial'的设备生成udev规则...'
+echo 'KERNEL=="ttyUSB*", ATTRS{serial}=="$serial", MODE:="0777", SYMLINK+="$serial"' > /etc/udev/rules.d/$serial.rules
+fi
+# 重新加载udev规则
+udevadm control --reload-rules
+echo '生成成功! 请重启计算机或者插拔设备以使规则生效。'
 ```
