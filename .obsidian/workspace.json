@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Tricks/linux&ROS.md",
+                "file": "人形机器人/仿真&调试/人形机器人库安装.md",
                 "mode": "source",
                 "source": false
               }
@@ -97,7 +97,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Tricks/linux&ROS.md",
+                "file": "人形机器人/仿真&调试/人形机器人库安装.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -114,7 +114,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Tricks/linux&ROS.md",
+                "file": "人形机器人/仿真&调试/人形机器人库安装.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -137,7 +137,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Tricks/linux&ROS.md"
+                "file": "人形机器人/仿真&调试/人形机器人库安装.md"
               }
             }
           }
@@ -160,9 +160,9 @@
   },
   "active": "78ef60988566f31c",
   "lastOpenFiles": [
+    "Tricks/linux&ROS.md",
     "人形机器人/仿真&调试/调试.md",
     "Tricks/Some Scripts.md",
-    "Tricks/linux&ROS.md",
     "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
     "人形机器人/源码阅读/新库编写注意事项.md",
     "人形机器人/文献阅读/Zero Dynamics, Pendulum Models, and Angular Momentum in Feedback Control of Bipedal Locomotion.md",
