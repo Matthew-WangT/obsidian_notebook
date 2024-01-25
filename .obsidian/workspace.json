@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/仿真&调试/调试.md",
+                "file": "Tricks/linux&ROS.md",
                 "mode": "source",
                 "source": false
               }
@@ -97,7 +97,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "人形机器人/仿真&调试/调试.md",
+                "file": "Tricks/linux&ROS.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -114,7 +114,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "人形机器人/仿真&调试/调试.md",
+                "file": "Tricks/linux&ROS.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -137,7 +137,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/仿真&调试/调试.md"
+                "file": "Tricks/linux&ROS.md"
               }
             }
           }
@@ -160,6 +160,7 @@
   },
   "active": "78ef60988566f31c",
   "lastOpenFiles": [
+    "人形机器人/仿真&调试/调试.md",
     "Tricks/Some Scripts.md",
     "Tricks/linux&ROS.md",
     "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
@@ -180,7 +181,6 @@
     "运动规划学习/optimal-control-lecture-notes/02discretization.md",
     "人形机器人/pic/下肢控制urdf.jpg",
     "人形机器人/pic/可视化urdf-左半.jpg",
-    "人形机器人/仿真&调试/调试.md",
     "Tricks/docker相关.md",
     "人形机器人/pic/arm_joint.png",
     "conflict-files-obsidian-git.md",
