@@ -71,3 +71,19 @@ fi
 udevadm control --reload-rules
 echo '生成成功! 请重启计算机或者插拔设备以使规则生效。'
 ```
+# ip扫描
+## op1
+安装
+```bash
+sudo apt-get install arp-scan
+```
+扫描
+```bash
+sudo arp-scan -I enp2s0 --localnet
+```
+其中`enp2s0`为网卡名，可以通过`ifconfig`来获得。
+## op2
+安装namp后，扫描：
+```bash
+nmap 192.168.3.0-255
+```
