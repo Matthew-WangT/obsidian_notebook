@@ -31,8 +31,7 @@
               }
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -98,7 +97,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "人形机器人/源码阅读/plantIK.md",
+                "file": "人形机器人/工具/some API in drake.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -115,7 +114,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "人形机器人/源码阅读/plantIK.md",
+                "file": "人形机器人/工具/some API in drake.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -138,7 +137,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/源码阅读/plantIK.md"
+                "file": "人形机器人/工具/some API in drake.md"
               }
             }
           }
@@ -159,10 +158,10 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "587afe87362d1ce3",
+  "active": "78ef60988566f31c",
   "lastOpenFiles": [
-    "人形机器人/工具/some API in drake.md",
     "人形机器人/源码阅读/plantIK.md",
+    "人形机器人/工具/some API in drake.md",
     "人形机器人/工具/drake课程学习.md",
     "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
     "人形机器人/仿真&调试/状态估计调试寄录.md",

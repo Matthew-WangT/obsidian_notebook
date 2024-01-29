@@ -39,3 +39,4 @@ CalcBiasSpatialAcceleration是drake中的一个方法，用于计算一个点的
 # CalcJacobianSpatialVelocity
 CalcJacobianSpatialVelocity是drake中的一个方法，用于计算一个点相对于给定坐标系的空间速度的雅可比矩阵。
 空间速度是指一个点在一个坐标系中的旋转速度和平移速度的组合，它可以用一个六维向量表示。空间速度的雅可比矩阵是指空间速度对于关节位置或速度的导数，它可以用一个6×n的矩阵表示，其中n是关节的数量
+# MapVelocityToQDot
