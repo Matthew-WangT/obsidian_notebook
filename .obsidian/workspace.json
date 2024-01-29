@@ -13,13 +13,26 @@
             "state": {
               "type": "markdown",
               "state": {
+                "file": "人形机器人/工具/some API in drake.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "587afe87362d1ce3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
                 "file": "人形机器人/源码阅读/plantIK.md",
                 "mode": "source",
                 "source": false
               }
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -48,7 +61,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "CalcBiasCenterOfMassTranslationalAcceleration",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -146,9 +159,11 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "78ef60988566f31c",
+  "active": "587afe87362d1ce3",
   "lastOpenFiles": [
+    "人形机器人/工具/some API in drake.md",
     "人形机器人/源码阅读/plantIK.md",
+    "人形机器人/工具/drake课程学习.md",
     "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
     "人形机器人/仿真&调试/状态估计调试寄录.md",
     "人形机器人/源码阅读/状态估计.md",
@@ -156,12 +171,10 @@
     "人形机器人/源码阅读/新库编写注意事项.md",
     "Tricks/Some Scripts.md",
     "Tricks/linux&ROS.md",
-    "人形机器人/工具/drake课程学习.md",
     "Tricks/git相关.md",
     "人形机器人/仿真&调试/调试.md",
     "人形机器人/文献阅读/Zero Dynamics, Pendulum Models, and Angular Momentum in Feedback Control of Bipedal Locomotion.md",
     "人形机器人/工具/Drake概念.md",
-    "人形机器人/工具/some API in drake.md",
     "人形机器人/工具/动作捕捉设备.md",
     "人形机器人/pic/单摆系统相图.png",
     "源码阅读⭐⭐⭐.md",

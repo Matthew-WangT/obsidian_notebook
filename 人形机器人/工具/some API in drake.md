@@ -29,3 +29,13 @@ drake::multibody::Parser parser(&plant, &scene_graph);
 	- SceneGraph是一个表示几何场景的类。
 - parser的构造函数需要两个参数：一个MultibodyPlant的指针和一个SceneGraph的指针。
 - 解析器可以将模型文件中的刚体、关节、传动、几何形状等元素添加到这两个对象中。drake支持多种模型文件格式，包括URDF、SDFormat、MJCF和Drake Model Directives。解析器可以根据文件的后缀名自动识别文件格式。
+# CalcBiasCenterOfMassTranslationalAcceleration
+CalcBiasCenterOfMassTranslationalAcceleration是drake中的一个函数，用于计算质心的平移加速度的偏置项
+质心的平移加速度是指质心相对于惯性坐标系的加速度，它由两部分组成：质心的速度雅可比矩阵乘以关节加速度，以及质心的速度雅可比矩阵的时间导数乘以关节速度。
+
+# CalcBiasSpatialAcceleration
+CalcBiasSpatialAcceleration是drake中的一个方法，用于计算一个点的空间加速度的偏置项。
+空间加速度是指一个点相对于惯性坐标系的加速度，它由两部分组成：一个点的速度雅可比矩阵乘以关节加速度，以及一个点的速度雅可比矩阵的时间导数乘以关节速度
+# CalcJacobianSpatialVelocity
+CalcJacobianSpatialVelocity是drake中的一个方法，用于计算一个点相对于给定坐标系的空间速度的雅可比矩阵。
+空间速度是指一个点在一个坐标系中的旋转速度和平移速度的组合，它可以用一个六维向量表示。空间速度的雅可比矩阵是指空间速度对于关节位置或速度的导数，它可以用一个6×n的矩阵表示，其中n是关节的数量
