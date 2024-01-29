@@ -25,13 +25,14 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
+                "file": "人形机器人/仿真&调试/人形机器人库安装.md",
                 "mode": "source",
                 "source": false
               }
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -97,7 +98,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "人形机器人/工具/some API in drake.md",
+                "file": "人形机器人/仿真&调试/人形机器人库安装.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -114,7 +115,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "人形机器人/工具/some API in drake.md",
+                "file": "人形机器人/仿真&调试/人形机器人库安装.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -137,7 +138,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/工具/some API in drake.md"
+                "file": "人形机器人/仿真&调试/人形机器人库安装.md"
               }
             }
           }
@@ -158,16 +159,16 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "78ef60988566f31c",
+  "active": "587afe87362d1ce3",
   "lastOpenFiles": [
+    "人形机器人/源码阅读/新库编写注意事项.md",
     "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
-    "人形机器人/源码阅读/plantIK.md",
     "人形机器人/工具/some API in drake.md",
+    "人形机器人/源码阅读/plantIK.md",
     "人形机器人/工具/drake课程学习.md",
     "人形机器人/仿真&调试/状态估计调试寄录.md",
     "人形机器人/源码阅读/状态估计.md",
     "人形机器人/仿真&调试/人形机器人库安装.md",
-    "人形机器人/源码阅读/新库编写注意事项.md",
     "Tricks/Some Scripts.md",
     "Tricks/linux&ROS.md",
     "Tricks/git相关.md",
