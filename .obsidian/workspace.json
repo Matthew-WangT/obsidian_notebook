@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "基础知识/chap13-类进阶.md",
+                "file": "运动规划学习/optimal-control-lecture-notes/03-05optimization.md",
                 "mode": "source",
                 "source": false
               }
@@ -97,7 +97,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "基础知识/chap13-类进阶.md",
+                "file": "运动规划学习/optimal-control-lecture-notes/03-05optimization.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -114,7 +114,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "基础知识/chap13-类进阶.md",
+                "file": "运动规划学习/optimal-control-lecture-notes/03-05optimization.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -137,7 +137,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "基础知识/chap13-类进阶.md"
+                "file": "运动规划学习/optimal-control-lecture-notes/03-05optimization.md"
               }
             }
           }
@@ -160,21 +160,25 @@
   },
   "active": "78ef60988566f31c",
   "lastOpenFiles": [
+    "人形机器人/仿真&调试/状态估计调试寄录.md",
+    "人形机器人/文献阅读/ToLearn List.md",
+    "人形机器人/文献阅读/ocs2_Crocoddyl原理调研.md",
+    "人形机器人/文献阅读/A Unified MPC Framework wujiayang.md",
+    "人形机器人/文献阅读/A Unified MPC Framework.md",
+    "人形机器人/仿真&调试/人形机器人库安装.md",
+    "人形机器人/工具/Drake概念.md",
+    "基础知识/chap13-类进阶.md",
     "理论学习/机器人学中的优化.md",
     "基础知识/chap16-其它的工具与技术.md",
     "基础知识/chap15-模板.md",
-    "基础知识/chap13-类进阶.md",
     "基础知识/chap12-类.md",
     "基础知识/Chap10-序列与关联容器.md",
     "基础知识/chap11-泛型算法与Lambda表达式.md",
-    "人形机器人/工具/Drake概念.md",
     "基础知识/定理、算法推导与证明.md",
     "基础知识/矩阵分解.md",
     "[[矩阵分解]].md",
     "人形机器人/源码阅读/plantIK.md",
     "人形机器人/源码阅读/状态估计.md",
-    "人形机器人/仿真&调试/人形机器人库安装.md",
-    "人形机器人/仿真&调试/状态估计调试寄录.md",
     "人形机器人/工具/some API in drake.md",
     "运动规划学习/optimal-control-lecture-notes/03-05optimization.md",
     "Tricks/git相关.md",
@@ -183,10 +187,6 @@
     "人形机器人/源码阅读/新库编写注意事项.md",
     "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
     "人形机器人/工具/drake课程学习.md",
-    "Tricks/Some Scripts.md",
-    "Tricks/linux&ROS.md",
-    "人形机器人/文献阅读/Zero Dynamics, Pendulum Models, and Angular Momentum in Feedback Control of Bipedal Locomotion.md",
-    "人形机器人/工具/动作捕捉设备.md",
     "人形机器人/pic/单摆系统相图.png",
     "人形机器人/pic/下肢控制urdf.jpg",
     "人形机器人/pic/可视化urdf-左半.jpg",
