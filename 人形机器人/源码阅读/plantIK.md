@@ -6,9 +6,12 @@
 ## AnalyticalFK：
 FK的结果直接通过plant获取
 ## solve
+本质上是对求解下面这个优化问题：
+> 成本函数=质心pos误差+左脚pose误差+左脚pose误差
+现在希望加入手臂对质心位置的影响，在不调整手臂关节空间的情况下，调整躯干、左右脚pose
 流程：
 - 设置qv初值
 - 使用[[some API in drake#CalcCenterOfMassTranslationalVelocityInWorld]]方法计算质心偏置项
-- 
 - 换用更好的求解方法：[[矩阵分解#对比]]
-- 基于 #QP 方法求解，证明见
+- 【事实上，这样做是没有必要的】基于 #QP 方法求解，证明见[[定理、算法推导与证明#QP+拉格朗日乘子法]]
+- 
