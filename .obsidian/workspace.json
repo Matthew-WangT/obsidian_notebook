@@ -25,7 +25,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "运动规划学习/optimal-control-lecture-notes/03-05optimization.md",
+                "file": "Tricks/git相关.md",
                 "mode": "source",
                 "source": false
               }
@@ -61,7 +61,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "checkout",
+                "query": "fea",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -78,7 +78,8 @@
               "state": {}
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -98,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "运动规划学习/optimal-control-lecture-notes/03-05optimization.md",
+                "file": "Tricks/git相关.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -115,7 +116,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "运动规划学习/optimal-control-lecture-notes/03-05optimization.md",
+                "file": "Tricks/git相关.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -138,7 +139,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "运动规划学习/optimal-control-lecture-notes/03-05optimization.md"
+                "file": "Tricks/git相关.md"
               }
             }
           }
@@ -161,6 +162,7 @@
   },
   "active": "587afe87362d1ce3",
   "lastOpenFiles": [
+    "运动规划学习/optimal-control-lecture-notes/03-05optimization.md",
     "人形机器人/源码阅读/plantIK.md",
     "基础知识/矩阵分解.md",
     "人形机器人/仿真&调试/调试.md",
