@@ -11,3 +11,4 @@ FK的结果直接通过plant获取
 - 使用[[some API in drake#CalcCenterOfMassTranslationalVelocityInWorld]]方法计算质心偏置项
 - 
 - 换用更好的求解方法：[[矩阵分解#对比]]
+- 基于 #QP 方法求解，证明见
