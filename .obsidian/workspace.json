@@ -37,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Tricks/linux&ROS.md",
+                "file": "Tricks/git相关.md",
                 "mode": "source",
                 "source": false
               }
@@ -110,7 +110,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Tricks/linux&ROS.md",
+                "file": "Tricks/git相关.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -127,7 +127,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Tricks/linux&ROS.md",
+                "file": "Tricks/git相关.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -150,7 +150,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Tricks/linux&ROS.md"
+                "file": "Tricks/git相关.md"
               }
             }
           }
@@ -173,6 +173,7 @@
   },
   "active": "587afe87362d1ce3",
   "lastOpenFiles": [
+    "Tricks/linux&ROS.md",
     "人形机器人/源码阅读/plantIK.md",
     "基础知识/定理、算法推导与证明.md",
     "基础知识/矩阵分解.md",
@@ -198,7 +199,6 @@
     "基础知识/chap11-泛型算法与Lambda表达式.md",
     "[[矩阵分解]].md",
     "人形机器人/源码阅读/状态估计.md",
-    "人形机器人/工具/some API in drake.md",
     "基础知识/pic/Eigen矩阵分解.png",
     "人形机器人/pic/单摆系统相图.png",
     "人形机器人/pic/下肢控制urdf.jpg",
