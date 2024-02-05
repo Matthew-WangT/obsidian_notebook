@@ -37,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "基础知识/矩阵分解.md",
+                "file": "人形机器人/源码阅读/plantIK.md",
                 "mode": "source",
                 "source": false
               }
@@ -110,7 +110,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "基础知识/矩阵分解.md",
+                "file": "人形机器人/源码阅读/plantIK.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -127,7 +127,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "基础知识/矩阵分解.md",
+                "file": "人形机器人/源码阅读/plantIK.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -150,7 +150,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "基础知识/矩阵分解.md"
+                "file": "人形机器人/源码阅读/plantIK.md"
               }
             }
           }
@@ -174,6 +174,7 @@
   "active": "587afe87362d1ce3",
   "lastOpenFiles": [
     "基础知识/定理、算法推导与证明.md",
+    "基础知识/矩阵分解.md",
     "人形机器人/源码阅读/plantIK.md",
     "人形机器人/仿真&调试/调试.md",
     "人形机器人/仿真&调试/状态估计调试寄录.md",
@@ -181,7 +182,6 @@
     "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
     "运动规划学习/四足规控.md",
     "运动规划学习/优化方法.md",
-    "基础知识/矩阵分解.md",
     "运动规划学习/optimal-control-lecture-notes/03-05optimization.md",
     "运动规划学习/数学概念.md",
     "人形机器人/工具/Drake概念.md",
