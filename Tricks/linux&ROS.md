@@ -37,6 +37,7 @@ https://ghproxy.com/
 # linux梯子
 
 参见这篇[文章](https://www.sky350.com/1210.html)
+[Debian / Ubuntu - v2rayA](https://v2raya.org/docs/prologue/installation/debian/)
 # Stress命令
 
 # FileZilla
