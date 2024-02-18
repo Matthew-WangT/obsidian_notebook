@@ -44,13 +44,21 @@ $$
 - 提供了对当前步态更全面的表示
 - L对身体电机扭矩输入的变化不敏感
 # 角动量滤波
+Prediction：
 $$
 \begin{array}{ll}
-L^y(k)=L^y(k-1)+u(k)+\delta \\
-L^y_{obs}(k)=L^y(k)+\epsilon
+L^y(k)=AL^y(k-1)+Bu(k)+\delta
 \end{array}
 $$
-其中，$u(k)=(mgx_{c}(k)+u_{a}(k))\Delta T$。
+Correction：
+$$
+L^y_{obs}(k)=CL^y(k)+\epsilon
+$$
+其中，$A=B=C=1$，$u(k)=(mgx_{c}(k)+u_{a}(k))\Delta T$。
+The update formula：
+$$
+L^y(k)=(I-K(k)C)(AL^y(k-1)+Bu(k))+K(k)L^y_{obs}(k)
+$$
 # tips
 - 相对度（By NB）
 	- relative degree（相对度）是控制理论中的一个重要概念，它描述了系统输入和输出之间的相关性。相对度越高，表示系统的输出对输入的变化越不敏感，需要更多的积分器来实现反馈线性化。
