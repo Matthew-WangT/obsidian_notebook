@@ -51,7 +51,7 @@ Tips:关于urdf的处理，请参见
 - V(x_com, u_com, r_des, rd_des, rdd_des)
 - CreateQP(qv, r, rd, q_des, v_des, vd_des, r_des, rd_des, rdd_des, qdd, lambda, beta, u_com, mprog)
 - IsTracking(qv, qv_des, threshold)
-## HighlyDynamicRobot.cc（kuavo）
+## 🐱HighlyDynamicRobot.cc（kuavo）
 - 解析gflag传入的参数
 - 构建和初始化系统图
 - 实例化硬件模块、状态估计模块、规划、控制模块
