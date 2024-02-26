@@ -23,7 +23,10 @@ $$
 \end{array}
 \right]
 $$
-其中，$h_{com}=(p_{com},l_{com})\in \mathbb{R}^6$。
+其中，$h_{com}=(p_{com},l_{com})\in \mathbb{R}^6$。 ([Sleiman 等, 2021, p. 4](zotero://select/library/items/THYHA6QX)) ([pdf](zotero://open-pdf/library/items/T5TSRHTL?page=4&annotation=RJMJ46JN))
+$$
+h(q,v)=A(q)v
+$$
 完整的：
 $$
 x_r=(h_{com},q_b,q_j)\in\mathbb{R}^{12+n_a}
@@ -33,7 +36,7 @@ u=(f_{c_1},...,f_{c_n},v_j)\in \mathbb{R}^{3n_c+n_a}
 $$
 其中，$n_c=5$（4条腿+1个Arm），$n_a=16$（因为有16个actuator）。模型中假设足端为点接触而非面接触。
 ### 等式约束
-等式约束用来处理潜在接触点，包括足端和Arm，并分为4种情况进行处理。通过projection technique实现。
+等式约束用来处理潜在接触点，包括足端和Arm，并分为4种情况进行处理。通过`projection technique`实现。
 ### 不等式约束
 使用基于DDP的方法进行轨迹优化的一个缺陷是不能通过基于Riccati求解器的方法处理不等式约束。一种手段是通过RBF增广进入cost function实现，但是存在`一定问题`，本文作者提出一种新的增广拉格朗日方法来处理。
 此外还有一些关于机器人的硬件物理约束，摩擦锥约束等，在扭矩约束中，惯性项和速度相关项被省略了。
