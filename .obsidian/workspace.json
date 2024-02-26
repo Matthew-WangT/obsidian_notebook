@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "基础知识/矩阵分解.md",
+                "file": "人形机器人/工具/some API in drake.md",
                 "mode": "source",
                 "source": false
               }
@@ -174,6 +174,7 @@
   "active": "627f4a8f90246961",
   "lastOpenFiles": [
     "人形机器人/工具/some API in drake.md",
+    "基础知识/矩阵分解.md",
     "人形机器人/工具/OCS2学习.md",
     "人形机器人/工具/drake课程学习.md",
     "人形机器人/文献阅读/【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation.md",
@@ -198,7 +199,6 @@
     "人形机器人/工具/动作捕捉设备.md",
     "人形机器人/仿真&调试/状态估计调试寄录.md",
     "运动规划学习/四足规控.md",
-    "基础知识/矩阵分解.md",
     "基础知识/pic/Eigen矩阵分解.png",
     "人形机器人/pic/单摆系统相图.png",
     "人形机器人/pic/下肢控制urdf.jpg",

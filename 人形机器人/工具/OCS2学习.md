@@ -5,3 +5,4 @@ OC2提供的求解器：
 - SQP: Multiple-shooting algorithm based on HPIPM. 
 - SLP: Sequential Linear Programming based on PIPG. 
 - IPM: Multiple-shooting algorithm based on nonlinear interior point method.
+
