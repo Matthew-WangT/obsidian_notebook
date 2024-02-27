@@ -1,7 +1,7 @@
 # Centroidal Model
 ## getPinocchioJointVelocity
 流程：
-- 调用pinochio的接口获取Ag（Centroidal Momentum Matrix）[[pinocchio#Ag]]：$A$
+- 调用pinochio的接口获取Ag（Centroidal Momentum Matrix）[[pinocchio#Ag]]：$A$.[[动力学#质心动力学]]
 - $A_{b}=A[:,:6]$
 - 求解$A_{b}$的逆
 $$
