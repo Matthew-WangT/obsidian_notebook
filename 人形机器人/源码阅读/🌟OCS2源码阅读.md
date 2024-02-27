@@ -4,7 +4,7 @@
 ### getPinocchioJointVelocity
 功能：计算$f(x,u)\to \dot{q}$，其中$\dot{q}=[\dot{q}_{b}, \dot{q}_{j}]^T$。
 流程：
-- 调用pinochio的接口获取Ag（Centroidal Momentum Matrix）[[pinocchio概念#Ag]]：$A$.[[动力学#质心动力学]]
+- 调用pinochio的接口获取Ag（Centroidal Momentum Matrix）[[some API in pinocchio#Matrix6x Ag]]：$A$.[[动力学#质心动力学]]
 - 从动量矩阵中拆分出浮动基部分：
 $$
 A_{b}=A[:,:6]=\left[\begin{array}{cl}
@@ -58,4 +58,4 @@ auto CentroidalModelPinocchioMappingTpl<SCALAR>::getPinocchioJointVelocity(const
 ### getOcs2Jacobian
 功能：$f(x,Jq,Jv)\to\left( \frac{df}{dx}, \frac{{df}}{du} \right)$
 流程：
-- 
+- [[some API in pinocchio#translateForceSet]]

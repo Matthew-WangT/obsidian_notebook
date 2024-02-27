@@ -4,7 +4,7 @@
 // const PinocchioInterfaceTpl<SCALAR_T>& interface;
 interface.getData().Ag
 ```
-据GPT解答，线速度动量在前，角动量在后
+据GPT解答，线速度动量在前，角动量在后。
 
 # translateForceSet
 功能：将一个力集合（Fin）沿着一个向量（v3）平移，并将结果存储在另一个力集合（Fout）
