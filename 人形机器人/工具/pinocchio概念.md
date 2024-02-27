@@ -11,4 +11,5 @@ refer:[pinocchio: DataTpl](https://gepettoweb.laas.fr/doc/stack-of-tasks/pinocch
 - Jcom: Jacobian of center of mass.$v_{CoM}=J_{CoM}\dot{q}$
 - nle: Vector of Non Linear Effects (dim model.nv). It corresponds to concatenation of the Coriolis, centrifugal and gravitational effects.对于多刚体动力学$M \ddot{q}+b(q, \dot{q})=\tau$，nle对应$b$项。
 - com: 子树的质心。所以$com[0]$代表整个机器人的质心。
-- 
+- dFda: 力相对于关节加速度的变化。
+- dHdq: 空间动量相对于关节构型的变化。

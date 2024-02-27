@@ -58,4 +58,5 @@ auto CentroidalModelPinocchioMappingTpl<SCALAR>::getPinocchioJointVelocity(const
 ### getOcs2Jacobian
 功能：$f(x,Jq,Jv)\to\left( \frac{df}{dx}, \frac{{df}}{du} \right)$
 流程：
-- [[some API in pinocchio#translateForceSet]]
+- 将dHdq映射到机器人质心坐标系下。[[some API in pinocchio#translateForceSet]]
+- 
