@@ -44,12 +44,24 @@
             }
           },
           {
-            "id": "f23752239ded6c76",
+            "id": "80d34c5e3a7f7cb6",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
                 "file": "人形机器人/文献阅读/【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "f23752239ded6c76",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "人形机器人/工具/pinocchio.md",
                 "mode": "source",
                 "source": false
               }
@@ -185,12 +197,12 @@
   },
   "active": "587afe87362d1ce3",
   "lastOpenFiles": [
+    "人形机器人/工具/OCS2学习.md",
+    "人形机器人/源码阅读/OCS2.md",
     "人形机器人/文献阅读/【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation.md",
     "人形机器人/工具/pinocchio.md",
-    "人形机器人/源码阅读/OCS2.md",
     "Tricks/git相关.md",
     "人形机器人/工具/some API in drake.md",
-    "人形机器人/工具/OCS2学习.md",
     "人形机器人/文献阅读/A Unified MPC Framework.md",
     "人形机器人/文献阅读/A Unified MPC Framework wujiayang.md",
     "人形机器人/源码阅读/新库编写注意事项.md",

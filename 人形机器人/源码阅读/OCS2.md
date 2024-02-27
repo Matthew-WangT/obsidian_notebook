@@ -1,5 +1,47 @@
 # Centroidal Model
-## test
+## getPinocchioJointVelocity
+流程：
 - 调用pinochio的接口获取Ag（Centroidal Momentum Matrix）[[pinocchio#Ag]]：$A$
 - $A_{b}=A[:,:6]$
-- $A_{b}$
+- 求解$A_{b}$的逆
+$$
+\begin{array}{cl}
+A_{b}^{-1}=\left[\begin{array}{cl}
+\frac{1}{m}I_{3}&-\frac{1}{m}A_{b12} A_{b22}^{-1}\\
+0_{3} & A_{b22}^{-1}
+\end{array}\right] \\
+m=A_{b}[0,0]
+\end{array}
+$$
+- $\dot{q}_{j}$
+- $\dot{q}_{b}=A_{b}^{-1}(h_{com}-A_{j}\dot{q}_{j})$
+对应代码：
+```cpp
+template <typename SCALAR>
+auto CentroidalModelPinocchioMappingTpl<SCALAR>::getPinocchioJointVelocity(const vector_t& state, const vector_t& input) const -> vector_t {
+  const auto& model = pinocchioInterfacePtr_->getModel();
+  const auto& data = pinocchioInterfacePtr_->getData();
+  const auto& info = centroidalModelInfo_;
+  assert(info.stateDim == state.rows());
+  assert(info.inputDim == input.rows());
+
+  const auto& A = getCentroidalMomentumMatrix(*pinocchioInterfacePtr_);
+  const Eigen::Matrix<SCALAR, 6, 6> Ab = A.template leftCols<6>();
+  const auto Ab_inv = computeFloatingBaseCentroidalMomentumMatrixInverse(Ab);
+
+  const auto jointVelocities = centroidal_model::getJointVelocities(input, info).head(info.actuatedDofNum);
+
+  Eigen::Matrix<SCALAR, 6, 1> momentum = info.robotMass * centroidal_model::getNormalizedMomentum(state, info);
+  if (info.centroidalModelType == CentroidalModelType::FullCentroidalDynamics) {
+    momentum.noalias() -= A.rightCols(info.actuatedDofNum) * jointVelocities;
+  }
+
+  vector_t vPinocchio(info.generalizedCoordinatesNum);
+  vPinocchio.template head<6>().noalias() = Ab_inv * momentum;
+  vPinocchio.tail(info.actuatedDofNum) = jointVelocities;
+
+  return vPinocchio;
+}
+```
+对应公式：
+[[【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation#系统建模]]
