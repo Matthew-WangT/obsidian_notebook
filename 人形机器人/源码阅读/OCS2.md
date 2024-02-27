@@ -2,10 +2,16 @@
 ## getPinocchioJointVelocity
 流程：
 - 调用pinochio的接口获取Ag（Centroidal Momentum Matrix）[[pinocchio#Ag]]：$A$.[[动力学#质心动力学]]
-- $A_{b}=A[:,:6]$
-- 求解$A_{b}$的逆
+- 从动量矩阵中
 $$
-\begin{array}{cl}
+A_{b}=A[:,:6]=\left[\begin{array}{cl}
+A_{b11}&A_{b12} \\
+A_{b21} & A_{b22}
+\end{array}\right]
+$$
+- 求解$A_{b}$的逆。这里应该用到了分块矩阵的求逆，并且假设$A_{b21}=0$.参考[[分块矩阵#分块矩阵求逆]]
+$$
+\begin{array}{c}
 A_{b}^{-1}=\left[\begin{array}{cl}
 \frac{1}{m}I_{3}&-\frac{1}{m}A_{b12} A_{b22}^{-1}\\
 0_{3} & A_{b22}^{-1}
