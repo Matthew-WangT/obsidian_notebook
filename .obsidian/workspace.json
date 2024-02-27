@@ -32,6 +32,30 @@
             }
           },
           {
+            "id": "f18a3b6aec5ceba2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "基础知识/矩阵计算/矩阵求导.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "5750d0a0ba74b54a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "基础知识/矩阵计算/矩阵求导.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
             "id": "339073995b2b49e4",
             "type": "leaf",
             "state": {
@@ -80,7 +104,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -146,7 +170,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "人形机器人/源码阅读/🌟OCS2源码阅读.md",
+                "file": "基础知识/矩阵计算/矩阵求导.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -163,7 +187,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "人形机器人/源码阅读/🌟OCS2源码阅读.md",
+                "file": "基础知识/矩阵计算/矩阵求导.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -186,7 +210,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/源码阅读/🌟OCS2源码阅读.md"
+                "file": "基础知识/矩阵计算/矩阵求导.md"
               }
             }
           }
@@ -207,15 +231,15 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "627f4a8f90246961",
+  "active": "f18a3b6aec5ceba2",
   "lastOpenFiles": [
-    "人形机器人/工具/some API in pinocchio.md",
     "人形机器人/源码阅读/🌟OCS2源码阅读.md",
     "基础知识/矩阵计算/矩阵求导.md",
+    "人形机器人/工具/some API in pinocchio.md",
+    "人形机器人/工具/some API in drake.md",
+    "人形机器人/工具/pinocchio概念.md",
     "理论学习/动力学.md",
     "基础知识/矩阵计算/分块矩阵.md",
-    "人形机器人/工具/pinocchio概念.md",
-    "人形机器人/工具/some API in drake.md",
     "基础知识/定理、算法推导与证明.md",
     "人形机器人/工具/OCS2学习.md",
     "基础知识/矩阵计算/矩阵分解.md",

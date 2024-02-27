@@ -11,3 +11,8 @@ interface.getData().Ag
 $$
 F_{\mathrm{out}}={\left[\begin{array}{l}{f_{\mathrm{out}}}\\ {m_{\mathrm{out}}}\end{array}\right]}={\left[\begin{array}{c}{f_{\mathrm{in}}}\\ {m_{\mathrm{in}}-v_{3}\times f_{\mathrm{in}}}\end{array}\right]}
 $$
+# dccrba
+描述：根据当前的配置和速度向量计算质心动量矩阵（CMM）的时间导数，即$\dot{A}_{g}(q, \dot{q})$：
+$$
+\dot{h}=A_{g}\ddot{q}+\dot{A}_{g}(q,\dot{q})\dot{q}
+$$
