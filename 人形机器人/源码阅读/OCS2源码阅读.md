@@ -1,5 +1,8 @@
 # Centroidal Model
-## getPinocchioJointVelocity
+## CentroidalModelPinocchioMapping.cpp
+该class主要计算了
+### getPinocchioJointVelocity
+目的：计算$f(x,u)\to \dot{q}$，其中$\dot{q}=[\dot{q}_{b}, \dot{q}_{j}]^T$。
 流程：
 - 调用pinochio的接口获取Ag（Centroidal Momentum Matrix）[[pinocchio#Ag]]：$A$.[[动力学#质心动力学]]
 - 从动量矩阵中
@@ -9,7 +12,7 @@ A_{b11}&A_{b12} \\
 A_{b21} & A_{b22}
 \end{array}\right]
 $$
-- 求解$A_{b}$的逆。这里应该用到了分块矩阵的求逆，并且假设$A_{b21}=0$.参考[[分块矩阵#分块矩阵求逆]]
+- 求解$A_{b}$的逆。这里推测用到了分块矩阵的求逆，并且假设$A_{b21}=0$（`But why?`）.参考[[分块矩阵#分块矩阵求逆]]
 $$
 \begin{array}{c}
 A_{b}^{-1}=\left[\begin{array}{cl}
@@ -51,3 +54,5 @@ auto CentroidalModelPinocchioMappingTpl<SCALAR>::getPinocchioJointVelocity(const
 ```
 对应公式：
 [[【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation#系统建模]]
+
+### getOcs2Jacobian

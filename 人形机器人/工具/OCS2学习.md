@@ -7,3 +7,4 @@ OC2提供的求解器：
 - IPM: Multiple-shooting algorithm based on nonlinear interior point method.
 
 # 源码阅读
+[[OCS2源码阅读]]
