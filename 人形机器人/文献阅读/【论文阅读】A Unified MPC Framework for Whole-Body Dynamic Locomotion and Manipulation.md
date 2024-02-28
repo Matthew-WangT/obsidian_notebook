@@ -44,8 +44,12 @@ $$
 - 使用Pinocchio进行刚体动力学的快速应用
 - CppAD比解析方法（略微）更高效。
 ### WBC
-通过分层QP形式表述，优化广义加速度和接触力，通过逆动力学得到关节力矩。其中，手臂接触力被区别对待。
+通过`分层QP`形式表述，优化广义加速度和接触力，通过逆动力学得到关节力矩。其中，手臂接触力被区别对待。
 $\{x^*,u^*\} \to \{q,\dot{q},f_{c_i}\}$，$\ddot{q}$通过有限差分得到，飞行腿轨迹通过运动学变换得到，基本都是通过一些基础变换以及一二阶导得到。
+$$
+\ddot{q}_{b}=A_{b}^{-1}(\dot{h}_{com}-\dot{A}\dot{q}-A_{j}\ddot{q})
+$$
+([Sleiman 等, 2021, p. 6](zotero://select/library/items/THYHA6QX)) ([pdf](zotero://open-pdf/library/items/T5TSRHTL?page=6&annotation=M9PM4RLQ))
 ## 系统描述
 关节具有高负载能力（7kg），70Hz（free-motion），WBC的控制频率是400Hz，关节扭矩的频率是2.5kHz。
 ## 实验结果
