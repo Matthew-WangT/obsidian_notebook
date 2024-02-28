@@ -71,7 +71,7 @@ auto CentroidalModelPinocchioMappingTpl<SCALAR>::getPinocchioJointVelocity(const
 - $\dot{h}_{ori}\gets$m\*`getNormalizedCentroidalMomentumRate`
 - $\dot{h}=\dot{h}_{ori}-\dot{A}\dot{q}-A_{j}\ddot{q}$.
 - $\ddot{q}_{b}=A_{b}^{-1}\dot{h}$.
-- 计算旋转部分（）：$\dot{\omega}_{IB}=T\ddot{\Phi}_{IB}^{zyx}+\dot{T}\dot{\Phi}_{IB}^{zyx}$.  ([Sleiman 等, 2021, p. 6](zotero://select/library/items/THYHA6QX)) ([pdf](zotero://open-pdf/library/items/T5TSRHTL?page=6&annotation=AEFHJXMG))
+- 计算旋转部分（`后3维`，这个顺序与 #rbdState 相反）：$\dot{\omega}_{IB}=T\ddot{\Phi}_{IB}^{zyx}+\dot{T}\dot{\Phi}_{IB}^{zyx}$.  ([Sleiman 等, 2021, p. 6](zotero://select/library/items/THYHA6QX)) ([pdf](zotero://open-pdf/library/items/T5TSRHTL?page=6&annotation=AEFHJXMG))
 特别地，$T$的计算为： ([Li 和 Nguyen, 2021, p. 4](zotero://select/library/items/VWWMF5CK)) ([pdf](zotero://open-pdf/library/items/4VSBJFS9?page=4&annotation=F4YV5WA9)) 
 $$
 T = \left[\begin{array}{ccc}
@@ -88,7 +88,7 @@ $$
 0 & 0 &-\cos(y)\dot{y}
 \end{array}\right]
 $$
-#### getNormalizedCentroidalMomentumRate
+#### getNormalizedCentroidalMomentumRate (in ModelHelperFunctions.cpp)
 完成了以下计算：
 $$
 \dot{h}_{com}=
@@ -99,3 +99,19 @@ $$
 \end{array}
 \right]
 $$
+#### 关于 #rbdState 
+顺序定义如下：
+
+| 维度          | 描述                      |
+| ----------- | ----------------------- |
+| 0:3         | 旋转$\omega_{IB}$         |
+| 3:3         | 位置$q_{b}$               |
+| 6:$n_{a}$   | 关节角$q_{j}$              |
+| 6+$n_{a}$:3 | 旋转速度$\dot{\omega}_{IB}$ |
+| 9+$n_{a}$:3 | 速度$\dot{q}_{b}$         |
+### computeRbdTorqueFromCentroidalModelPD
+描述：Computes the rigid body dynamics model torque from the ocs2 centroidal model input and adds PD feedback.
+在加速度层做前馈+PD反馈控制->RNEA算法计算扭矩
+
+## PinocchioCentroidalDynamics.cpp
+### getLinearApproximation
