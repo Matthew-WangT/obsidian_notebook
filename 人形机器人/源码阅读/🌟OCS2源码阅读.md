@@ -71,6 +71,7 @@ auto CentroidalModelPinocchioMappingTpl<SCALAR>::getPinocchioJointVelocity(const
 - $\dot{h}_{ori}\gets$m\*`getNormalizedCentroidalMomentumRate`
 - $\dot{h}=\dot{h}_{ori}-\dot{A}\dot{q}-A_{j}\ddot{q}$.
 - $\ddot{q}_{b}=A_{b}^{-1}\dot{h}$.
+- 
 #### getNormalizedCentroidalMomentumRate
 完成了以下计算：
 $$

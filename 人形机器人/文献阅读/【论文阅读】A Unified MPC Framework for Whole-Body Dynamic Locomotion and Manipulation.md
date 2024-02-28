@@ -35,6 +35,15 @@ $$
 u=(f_{c_1},...,f_{c_n},v_j)\in \mathbb{R}^{3n_c+n_a}
 $$
 其中，$n_c=5$（4条腿+1个Arm），$n_a=16$（因为有16个actuator）。模型中假设足端为点接触而非面接触。
+为了完成高效的全身操作任务，将操作任务$x_{0}=(q_{0},v_{0})\in \mathbb{R}^{2\times n_{0}}$直接封装进规划器层：
+$$
+\dot{x}_{o}=
+\left[\begin{array}{c} 
+v_{o} \\
+M_{o}^{-1}\left(-J_{c_{o}}^{T}f_{c_{5}}-b_{o}\right)
+\end{array}\right]
+$$
+其中$b_{0}$项代表所有与qv相关的广义力。
 ### 等式约束
 等式约束用来处理潜在接触点，包括足端和Arm，并分为4种情况进行处理。通过`projection technique`实现。
 ### 不等式约束
