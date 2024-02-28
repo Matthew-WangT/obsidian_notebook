@@ -65,6 +65,7 @@ auto CentroidalModelPinocchioMappingTpl<SCALAR>::getPinocchioJointVelocity(const
 ## CentroidalModelRbdConversions.cpp
 ### computeBaseKinematicsFromCentroidalModel
 描述：Computes the floating-base generalized positions, velocities, and accelerations.
+参考：[[【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation#WBC]]
 - 计算$A_{b},A_{j}$
 - 计算$\dot{A}\gets$[[some API in pinocchio#dccrba]]
 - $\dot{h}_{ori}\gets$m\*`getNormalizedCentroidalMomentumRate`
