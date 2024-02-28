@@ -71,7 +71,23 @@ auto CentroidalModelPinocchioMappingTpl<SCALAR>::getPinocchioJointVelocity(const
 - $\dot{h}_{ori}\gets$m\*`getNormalizedCentroidalMomentumRate`
 - $\dot{h}=\dot{h}_{ori}-\dot{A}\dot{q}-A_{j}\ddot{q}$.
 - $\ddot{q}_{b}=A_{b}^{-1}\dot{h}$.
-- 
+- 计算旋转部分（）：$\dot{\omega}_{IB}=T\ddot{\Phi}_{IB}^{zyx}+\dot{T}\dot{\Phi}_{IB}^{zyx}$.  ([Sleiman 等, 2021, p. 6](zotero://select/library/items/THYHA6QX)) ([pdf](zotero://open-pdf/library/items/T5TSRHTL?page=6&annotation=AEFHJXMG))
+特别地，$T$的计算为： ([Li 和 Nguyen, 2021, p. 4](zotero://select/library/items/VWWMF5CK)) ([pdf](zotero://open-pdf/library/items/4VSBJFS9?page=4&annotation=F4YV5WA9)) 
+$$
+T = \left[\begin{array}{ccc}
+0&-\sin(z)&\cos(y)\cos(z) \\
+0 & \cos(z) & \cos(y)\sin(z) \\
+1&0&-\sin(y)
+\end{array}\right]
+$$
+那么，可以得到$\dot{T}$：
+$$
+\dot{T} = \left[\begin{array}{ccc}
+0&-\cos(z)\dot{z} &-\sin(y)\dot{y}\cos(z)+\cos(y)[-\sin(z)\dot{z}] \\
+0 & -\sin(z)\dot{z} & -\sin(y)\dot{y}\sin(z)+\cos(y)\cos(z)\dot{z} \\
+0 & 0 &-\cos(y)\dot{y}
+\end{array}\right]
+$$
 #### getNormalizedCentroidalMomentumRate
 完成了以下计算：
 $$
