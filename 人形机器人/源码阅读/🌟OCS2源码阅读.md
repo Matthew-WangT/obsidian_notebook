@@ -115,5 +115,19 @@ $$
 
 ## PinocchioCentroidalDynamics.cpp
 ### getLinearApproximation
-
+描述：计算线性模型`dynamics`：
+```cpp
+struct VectorFunctionLinearApproximation {
+  /** Derivative w.r.t state */
+  matrix_t dfdx;
+  /** Derivative w.r.t input */
+  matrix_t dfdu;
+  /** Constant term */
+  vector_t f;
+  }
+```
+流程：
+- 计算`dynamics.f`<-${f}(x,u)$，也即$\dot{x}$
+- 计算归一化后的质心动量率的梯度：
+	- 
 ## PinocchioCentroidalDynamicsAD.cpp
