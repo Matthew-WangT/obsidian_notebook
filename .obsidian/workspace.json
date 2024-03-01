@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/仿真&调试/新机器人调试流程.md",
+                "file": "Tricks/linux&ROS.md",
                 "mode": "source",
                 "source": false
               }
@@ -108,7 +108,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "fishros",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -145,7 +145,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "人形机器人/仿真&调试/新机器人调试流程.md",
+                "file": "Tricks/linux&ROS.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -162,7 +162,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "人形机器人/仿真&调试/新机器人调试流程.md",
+                "file": "Tricks/linux&ROS.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -185,7 +185,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/仿真&调试/新机器人调试流程.md"
+                "file": "Tricks/linux&ROS.md"
               }
             }
           }
@@ -206,15 +206,16 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "f916d0a759a2bda0",
+  "active": "78ef60988566f31c",
   "lastOpenFiles": [
+    "Tricks/docker相关.md",
+    "人形机器人/仿真&调试/新机器人调试流程.md",
     "人形机器人/仿真&调试/pic/imu-3.png",
     "人形机器人/仿真&调试/pic/imu-2.png",
     "人形机器人/仿真&调试/pic/imu-1.png",
     "基础知识/矩阵计算/矩阵求导.md",
     "人形机器人/仿真&调试/pic/jodel_1.png",
     "人形机器人/仿真&调试/pic/imu-0.png",
-    "人形机器人/仿真&调试/新机器人调试流程.md",
     "[[矩阵分解]].md",
     "人形机器人/仿真&调试/pic",
     "人形机器人/仿真&调试/调试.md",
@@ -245,7 +246,6 @@
     "人形机器人/pic/单摆系统相图.png",
     "人形机器人/pic/下肢控制urdf.jpg",
     "人形机器人/pic/可视化urdf-左半.jpg",
-    "人形机器人/pic/arm_joint.png",
     "运动规划学习/optimal-control-lecture-notes/figs",
     "运动规划学习/optimal-control-lecture-notes/LICENSE",
     "运动规划学习/optimal-control-lecture-notes",
