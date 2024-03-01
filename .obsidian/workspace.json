@@ -25,7 +25,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Tricks/Some Scripts.md",
+                "file": "人形机器人/仿真&调试/新机器人调试.md",
                 "mode": "source",
                 "source": false
               }
@@ -138,8 +138,7 @@
               "state": {}
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -159,7 +158,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Tricks/Some Scripts.md",
+                "file": "人形机器人/仿真&调试/新机器人调试.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -176,7 +175,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Tricks/Some Scripts.md",
+                "file": "人形机器人/仿真&调试/新机器人调试.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -199,7 +198,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Tricks/Some Scripts.md"
+                "file": "人形机器人/仿真&调试/新机器人调试.md"
               }
             }
           }
@@ -222,7 +221,19 @@
   },
   "active": "627f4a8f90246961",
   "lastOpenFiles": [
+    "人形机器人/仿真&调试/调试.md",
+    "人形机器人/仿真&调试/新机器人调试.md",
+    "人形机器人/仿真&调试/人形机器人库安装.md",
     "人形机器人/源码阅读/🌟OCS2源码阅读.md",
+    "人形机器人/工具/OCS2学习.md",
+    "基础知识/矩阵计算/分块矩阵.md",
+    "人形机器人/文献阅读/Zero Dynamics, Pendulum Models, and Angular Momentum in Feedback Control of Bipedal Locomotion.md",
+    "Tricks/linux&ROS.md",
+    "人形机器人/源码阅读/plantIK.md",
+    "人形机器人/源码阅读/状态估计.md",
+    "人形机器人/源码阅读/新库编写注意事项.md",
+    "人形机器人/文献阅读/ocs2_Crocoddyl原理调研.md",
+    "Tricks/Some Scripts.md",
     "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
     "人形机器人/文献阅读/【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation.md",
     "基础知识/矩阵计算/矩阵求导.md",
@@ -230,26 +241,14 @@
     "人形机器人/工具/some API in pinocchio.md",
     "理论学习/动力学.md",
     "人形机器人/工具/some API in drake.md",
-    "基础知识/矩阵计算/分块矩阵.md",
     "基础知识/定理、算法推导与证明.md",
-    "人形机器人/工具/OCS2学习.md",
     "基础知识/矩阵计算/矩阵分解.md",
     "基础知识/矩阵计算",
     "人形机器人/文献阅读/A Unified MPC Framework.md",
     "人形机器人/文献阅读/A Unified MPC Framework wujiayang.md",
-    "人形机器人/源码阅读/plantIK.md",
     "人形机器人/工具/Drake概念.md",
     "pic/spatial_momentum.png",
     "Tricks/git相关.md",
-    "人形机器人/源码阅读/新库编写注意事项.md",
-    "人形机器人/工具/drake课程学习.md",
-    "Tricks/linux&ROS.md",
-    "Tricks/Some Scripts.md",
-    "首次打开虚拟机必读操作步骤.md",
-    "自动驾驶理论知识.md",
-    "运动规划学习/L6-基于软约束和硬约束的轨迹优化⭐⭐.md",
-    "人形机器人/文献阅读/Zero Dynamics, Pendulum Models, and Angular Momentum in Feedback Control of Bipedal Locomotion.md",
-    "人形机器人/文献阅读/ToLearn List.md",
     "基础知识/pic/Eigen矩阵分解.png",
     "人形机器人/pic/单摆系统相图.png",
     "人形机器人/pic/下肢控制urdf.jpg",
