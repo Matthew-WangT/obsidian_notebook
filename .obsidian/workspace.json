@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/源码阅读/🌟OCS2源码阅读.md",
+                "file": "人形机器人/仿真&调试/新机器人调试流程.md",
                 "mode": "source",
                 "source": false
               }
@@ -145,7 +145,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "人形机器人/源码阅读/🌟OCS2源码阅读.md",
+                "file": "人形机器人/仿真&调试/新机器人调试流程.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -162,7 +162,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "人形机器人/源码阅读/🌟OCS2源码阅读.md",
+                "file": "人形机器人/仿真&调试/新机器人调试流程.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -185,7 +185,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/源码阅读/🌟OCS2源码阅读.md"
+                "file": "人形机器人/仿真&调试/新机器人调试流程.md"
               }
             }
           }
@@ -208,23 +208,24 @@
   },
   "active": "78ef60988566f31c",
   "lastOpenFiles": [
-    "人形机器人/工具/OCS2学习.md",
-    "人形机器人/工具/Drake概念.md",
-    "人形机器人/仿真&调试/状态估计调试寄录.md",
+    "人形机器人/仿真&调试/pic/dynamixel_1.png",
+    "人形机器人/仿真&调试/pic/dynamixel_2.png",
     "人形机器人/仿真&调试/新机器人调试流程.md",
+    "人形机器人/仿真&调试/pic/jodell_2.png",
+    "人形机器人/仿真&调试/pic/jodell_1.png",
     "Tricks/docker相关.md",
     "Tricks/linux&ROS.md",
     "人形机器人/仿真&调试/pic/imu-3.png",
     "人形机器人/仿真&调试/pic/imu-2.png",
     "人形机器人/仿真&调试/pic/imu-1.png",
     "基础知识/矩阵计算/矩阵求导.md",
-    "人形机器人/仿真&调试/pic/jodel_1.png",
     "人形机器人/仿真&调试/pic/imu-0.png",
     "[[矩阵分解]].md",
     "人形机器人/仿真&调试/pic",
     "人形机器人/仿真&调试/调试.md",
     "人形机器人/仿真&调试/人形机器人库安装.md",
     "人形机器人/源码阅读/🌟OCS2源码阅读.md",
+    "人形机器人/工具/OCS2学习.md",
     "基础知识/矩阵计算/分块矩阵.md",
     "人形机器人/文献阅读/Zero Dynamics, Pendulum Models, and Angular Momentum in Feedback Control of Bipedal Locomotion.md",
     "人形机器人/源码阅读/plantIK.md",
@@ -241,11 +242,9 @@
     "基础知识/定理、算法推导与证明.md",
     "基础知识/矩阵计算/矩阵分解.md",
     "基础知识/矩阵计算",
+    "人形机器人/文献阅读/A Unified MPC Framework.md",
     "pic/spatial_momentum.png",
     "基础知识/pic/Eigen矩阵分解.png",
-    "人形机器人/pic/单摆系统相图.png",
-    "人形机器人/pic/下肢控制urdf.jpg",
-    "人形机器人/pic/可视化urdf-左半.jpg",
     "运动规划学习/optimal-control-lecture-notes/figs",
     "运动规划学习/optimal-control-lecture-notes/LICENSE",
     "运动规划学习/optimal-control-lecture-notes",
