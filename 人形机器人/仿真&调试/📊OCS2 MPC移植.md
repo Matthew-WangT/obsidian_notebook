@@ -1,13 +1,35 @@
+# 要求
+`MPC` and `MRT` interfaces are working in tandem and you need both to deploy MPC on your robot.
+refer：[ROS版本和非ROS版本的区别](https://leggedrobotics.github.io/ocs2/getting-started.html#ros-and-non-ros-versions)
+
 # 代码框架
 ROS话题通信框架如下：
 ![[ocs2_ros_rqt.png]]
 其中的节点有：
 - `biped_robot_dummy`：腿式机器人的`MRT节点`[[OCS2学习#^1c62ab]]，用于在MPC计算间隔过程中实施最优化输出：
-- `biped_robot_ddp_mpc`：接收`/biped_robot_mpc_mode_schedule`话题（控制模式），观测量（包括state、input、mode）、目标值（轨迹形式），发布`mpc policy`
+- `biped_robot_ddp_mpc`：接收`/biped_robot_mpc_mode_schedule`话题（控制模式），观测量（包括time、state、input、mode）、目标值（轨迹形式），发布`mpc policy`
 - `biped_robot_gait_command`：发布运动模式
 mpc涉及的话题：
 输入：
 - `/biped_robot_mpc_mode_schedule`：控制模式
 - `/biped_robot_mpc_target`：目标追踪轨迹
 输出：
--  `/biped_robot_mpc_policy`：
+-  `/biped_robot_mpc_policy`：话题类型为`ocs2_msgs/mpc_flattened_controller`
+```cpp
+# Flattened controller: A serialized controller
+# define controllerType Enum values
+uint8 CONTROLLER_UNKNOWN=0 # safety mechanism: message initalization to zero
+uint8 CONTROLLER_FEEDFORWARD=1
+uint8 CONTROLLER_LINEAR=2
+uint8                   controllerType         # what type of controller is this
+mpc_observation         initObservation        # plan initial observation
+mpc_target_trajectories planTargetTrajectories # target trajectory in cost function
+mpc_state[]             stateTrajectory        # optimized state trajectory from planner
+mpc_input[]             inputTrajectory        # optimized input trajectory from planner
+float64[]               timeTrajectory         # time trajectory for stateTrajectory and inputTrajectory
+uint16[]                postEventIndices       # array of indices indicating the index of post-event time in the trajectories
+mode_schedule           modeSchedule           # optimal/predefined MPC mode sequence and event times
+controller_data[]       data                   # the actual payload from flatten method: one vector of data per time step
+mpc_performance_indices performanceIndices     # solver performance indices
+```
+
