@@ -88,3 +88,7 @@ sudo arp-scan -I enp2s0 --localnet
 ```bash
 nmap 192.168.3.0-255
 ```
+# ubuntu系统资源监控
+```bash
+sudo apt-get install indicator-sysmonitor
+```
