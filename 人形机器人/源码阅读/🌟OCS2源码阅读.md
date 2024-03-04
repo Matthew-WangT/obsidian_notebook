@@ -1,4 +1,5 @@
-# Centroidal Model
+# Centroidal Model包
+提供腿式机器人的质心动力学。
 ## CentroidalModelPinocchioMapping.cpp
 
 ### getPinocchioJointVelocity
