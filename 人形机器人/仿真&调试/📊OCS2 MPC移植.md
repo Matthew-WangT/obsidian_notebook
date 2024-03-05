@@ -1,8 +1,8 @@
-# 要求
-`MPC` and `MRT` interfaces are working in tandem and you need both to deploy MPC on your robot.
+# 🧐要求
+`MPC` and `MRT` interfaces are working in `tandem` and you need both to deploy MPC on your robot.
 refer：[ROS版本和非ROS版本的区别](https://leggedrobotics.github.io/ocs2/getting-started.html#ros-and-non-ros-versions)
 
-# 代码框架
+# 🏗代码框架
 ROS话题通信框架如下：
 ![[ocs2_ros_rqt.png]]
 其中的节点有：
@@ -15,6 +15,7 @@ mpc涉及的话题：
 - `/biped_robot_mpc_target`：目标追踪轨迹
 输出：
 -  `/biped_robot_mpc_policy`：话题类型为`ocs2_msgs/mpc_flattened_controller`
+
 ```cpp
 # Flattened controller: A serialized controller
 # define controllerType Enum values
