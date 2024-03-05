@@ -11,5 +11,5 @@
 也就是在 in source 编译时,他跟 CMAKE_BINARY_DIR 等变量一致。
 PROJECT_SOURCE_DIR 跟其他指令稍有区别,现在,你可以理解为他们是一致的。
 # CMAKE_CURRENT_SOURCE_DIR
-指的是当前处理的 CMakeLists.txt 所在的路径,比如上面我们提到的 src 子目录。
+指的是当前处理的 CMakeLists.txt 所在的路径。
 
