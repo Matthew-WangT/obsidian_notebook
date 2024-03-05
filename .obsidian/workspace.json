@@ -25,7 +25,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Tricks/linux&ROS.md",
+                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
                 "mode": "source",
                 "source": false
               }
@@ -146,7 +146,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Tricks/linux&ROS.md",
+                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -163,7 +163,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Tricks/linux&ROS.md",
+                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -186,7 +186,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Tricks/linux&ROS.md"
+                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md"
               }
             }
           }
@@ -209,12 +209,12 @@
   },
   "active": "5750d0a0ba74b54a",
   "lastOpenFiles": [
+    "Tricks/linux&ROS.md",
     "Tricks/Some Scripts.md",
     "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
     "运动规划学习/L6-基于软约束和硬约束的轨迹优化⭐⭐.md",
     "Ceres.md",
     "运动规划学习/FastPlanner代码核心公式推导.md",
-    "Tricks/linux&ROS.md",
     "Tricks/CMake常用变量.md",
     "源码阅读⭐⭐⭐.md",
     "编程tricks.md",
