@@ -25,7 +25,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
+                "file": "Tricks/linux&ROS.md",
                 "mode": "source",
                 "source": false
               }
@@ -146,7 +146,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
+                "file": "Tricks/linux&ROS.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -163,7 +163,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
+                "file": "Tricks/linux&ROS.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -186,7 +186,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md"
+                "file": "Tricks/linux&ROS.md"
               }
             }
           }
@@ -210,6 +210,7 @@
   "active": "5750d0a0ba74b54a",
   "lastOpenFiles": [
     "Tricks/Some Scripts.md",
+    "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
     "运动规划学习/L6-基于软约束和硬约束的轨迹优化⭐⭐.md",
     "Ceres.md",
     "运动规划学习/FastPlanner代码核心公式推导.md",
@@ -224,7 +225,6 @@
     "自动驾驶理论知识.md",
     "FastPlanner⭐⭐.md",
     "L6-基于软约束和硬约束的轨迹优化.md",
-    "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
     "人形机器人/文献阅读/ToLearn List.md",
     "人形机器人/文献阅读/Zero Dynamics, Pendulum Models, and Angular Momentum in Feedback Control of Bipedal Locomotion.md",
     "人形机器人/源码阅读/plantIK.md",
