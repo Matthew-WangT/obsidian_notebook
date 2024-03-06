@@ -13,3 +13,12 @@ PROJECT_SOURCE_DIR 跟其他指令稍有区别,现在,你可以理解为他们�
 # CMAKE_CURRENT_SOURCE_DIR
 指的是当前处理的 CMakeLists.txt 所在的路径。
 
+# CMAKE_BUILD_WITH_INSTALL_RPATH
+catkin 工具链提供了一种机制,可以在编译时自动设置正确的 rpath(运行时库搜索路径),从而避免硬编码的绝对路径。只需在 CMakeLists.txt 中添加:
+```cmake
+set(CMAKE_BUILD_WITH_INSTALL_RPATH TRUE)
+```
+也可以在catkin build的时候：
+```bash
+catkin build --cmake-args -DCMAKE_BUILD_WITH_INSTALL_RPATH=TRUE
+```
