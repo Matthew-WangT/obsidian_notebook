@@ -25,7 +25,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
+                "file": "基础知识/矩阵计算/矩阵分解.md",
                 "mode": "source",
                 "source": false
               }
@@ -109,7 +109,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "qr",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -126,7 +126,8 @@
               "state": {}
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -146,7 +147,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
+                "file": "基础知识/矩阵计算/矩阵分解.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -163,7 +164,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
+                "file": "基础知识/矩阵计算/矩阵分解.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -186,7 +187,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md"
+                "file": "基础知识/矩阵计算/矩阵分解.md"
               }
             }
           }
@@ -209,9 +210,10 @@
   },
   "active": "5750d0a0ba74b54a",
   "lastOpenFiles": [
+    "基础知识/定理、算法推导与证明.md",
     "Tricks/linux&ROS.md",
-    "Tricks/Some Scripts.md",
     "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
+    "Tricks/Some Scripts.md",
     "运动规划学习/L6-基于软约束和硬约束的轨迹优化⭐⭐.md",
     "Ceres.md",
     "运动规划学习/FastPlanner代码核心公式推导.md",
@@ -234,7 +236,6 @@
     "人形机器人/仿真&调试/状态估计调试寄录.md",
     "人形机器人/仿真&调试/新机器人调试流程.md",
     "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
-    "人形机器人/源码阅读/新库编写注意事项.md",
     "人形机器人/仿真&调试/pic/ocs2_ros_rqt.png",
     "人形机器人/仿真&调试/pic/dynamixel_1.png",
     "人形机器人/仿真&调试/pic/dynamixel_2.png",
