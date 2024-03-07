@@ -37,3 +37,6 @@ mpc_performance_indices performanceIndices     # solver performance indices
 - 需要确定：
 	- contact flag
 	- 步态：足式机器人使用切换系统reference
+
+# ROS版本源码阅读
+

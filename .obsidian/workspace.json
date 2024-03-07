@@ -32,6 +32,16 @@
             }
           },
           {
+            "id": "704e87c4dcf30050",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "人形机器人/仿真&调试/pic/ocs2_ros_rqt.png"
+              }
+            }
+          },
+          {
             "id": "339073995b2b49e4",
             "type": "leaf",
             "state": {
@@ -80,7 +90,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -146,7 +156,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
+                "file": "人形机器人/仿真&调试/pic/ocs2_ros_rqt.png",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -163,7 +173,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
+                "file": "人形机器人/仿真&调试/pic/ocs2_ros_rqt.png",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -186,7 +196,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md"
+                "file": "人形机器人/仿真&调试/pic/ocs2_ros_rqt.png"
               }
             }
           }
@@ -207,11 +217,11 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "5750d0a0ba74b54a",
+  "active": "704e87c4dcf30050",
   "lastOpenFiles": [
+    "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
     "人形机器人/源码阅读/🌟OCS2源码阅读.md",
     "人形机器人/工具/OCS2学习.md",
-    "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
     "Tricks/CMake常用变量.md",
     "Tricks/Some Scripts.md",
     "Tricks/linux&ROS.md",
