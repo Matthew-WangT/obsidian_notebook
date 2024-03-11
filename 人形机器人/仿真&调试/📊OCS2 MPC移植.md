@@ -38,5 +38,6 @@ mpc_performance_indices performanceIndices     # solver performance indices
 	- contact flag
 	- 步态：足式机器人使用切换系统reference
 
-# ROS版本源码阅读
+# kuavo源码部分分析
+kuavo中使用FSM管理各个接触相的转换，在Trajectory类中
 
