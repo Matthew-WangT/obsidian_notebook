@@ -25,7 +25,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Tricks/CMake常用变量.md",
+                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
                 "mode": "source",
                 "source": false
               }
@@ -146,7 +146,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Tricks/CMake常用变量.md",
+                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -163,7 +163,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Tricks/CMake常用变量.md",
+                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -186,7 +186,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Tricks/CMake常用变量.md"
+                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md"
               }
             }
           }
@@ -209,6 +209,7 @@
   },
   "active": "5750d0a0ba74b54a",
   "lastOpenFiles": [
+    "Tricks/CMake常用变量.md",
     "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
     "人形机器人/源码阅读/🌟OCS2源码阅读.md",
     "理论学习/动力学.md",
