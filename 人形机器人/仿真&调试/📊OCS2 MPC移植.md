@@ -38,6 +38,11 @@ mpc_performance_indices performanceIndices     # solver performance indices
 	- contact flag
 	- 步态：足式机器人使用切换系统reference
 
-# kuavo源码部分分析
-kuavo中使用FSM管理各个接触相的转换，在Trajectory类中
-
+# ⛏kuavo规划框架分析
+kuavo中使用`FSM`管理各个接触相的转换，在`Trajectory`类中，planWalk函数负责对行走的规划：
+## 🚶PlanWalk：
+- qv<-$x_{est}$
+- 安全检验
+- 全局-局部坐标系转换
+- 走前规划：
+	- 
