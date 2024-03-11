@@ -38,34 +38,34 @@ mpc_performance_indices performanceIndices     # solver performance indices
 	- contact flag
 	- 步态：足式机器人使用切换系统reference
 ## 目标追踪轨迹
+OCS2中状态顺序：
 
 | idx | content         |
 | --- | --------------- |
-| 0   | vcom_x          |
+| 0   | `vcom_x`        |
 | 1   | vcom_y          |
 | 2   | vcom_z          |
 | 3   | L_x / robotMass |
 | 4   | L_y / robotMass |
 | 5   | L_z / robotMass |
-| 6   | p_base_x        |
+| 6   | `p_base_x`      |
 | 7   | p_base_y        |
 | 8   | p_base_z        |
 | 9   | theta_base_z    |
 | 10  | theta_base_y    |
 | 11  | theta_base_x    |
-| 12  | l_leg_roll      |
+| 12  | `l_leg_roll`    |
 | 13  | l_leg_yaw       |
-| 14  |                 |
-| 15  |                 |
-| 16  |                 |
-| 17  |                 |
-| 18  |                 |
-| 19  |                 |
-| 20  |                 |
-| 21  |                 |
-| 22  |                 |
-| 23  |                 |
-
+| 14  | l_leg_pitch     |
+| 15  | l_knee          |
+| 16  | l_foot_pitch    |
+| 17  | l_foot_roll     |
+| 18  | `r_leg_roll`    |
+| 19  | r_leg_yaw       |
+| 20  | r_leg_pitch     |
+| 21  | r_knee          |
+| 22  | r_foot_pitch    |
+| 23  | r_foot_roll     |
 # ⛏kuavo规划框架分析
 kuavo中使用`FSM`管理各个接触相的转换，在`Trajectory`类中，planWalk函数负责对行走的规划：
 ## 🚶PlanWalk：
