@@ -25,7 +25,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
+                "file": "Tricks/git相关.md",
                 "mode": "source",
                 "source": false
               }
@@ -119,7 +119,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#rbdState",
+                "query": "perf",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -136,7 +136,8 @@
               "state": {}
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -156,7 +157,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
+                "file": "Tricks/git相关.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -173,7 +174,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
+                "file": "Tricks/git相关.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -196,7 +197,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md"
+                "file": "Tricks/git相关.md"
               }
             }
           }
@@ -219,6 +220,7 @@
   },
   "active": "5750d0a0ba74b54a",
   "lastOpenFiles": [
+    "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
     "Tricks/linux&ROS.md",
     "人形机器人/仿真&调试/状态估计调试寄录.md",
     "人形机器人/源码阅读/🤖plantIK.md",
@@ -226,7 +228,6 @@
     "人形机器人/源码阅读/🌟OCS2源码阅读.md",
     "人形机器人/仿真&调试/新机器人调试流程.md",
     "人形机器人/仿真&调试/人形机器人库安装.md",
-    "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
     "人形机器人/仿真&调试/pic/ocs2_ros_rqt.png",
     "人形机器人/工具/OCS2学习.md",
     "Tricks/CMake常用变量.md",
