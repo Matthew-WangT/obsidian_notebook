@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/文献阅读/【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation.md",
+                "file": "人形机器人/源码阅读/🌟OCS2源码阅读.md",
                 "mode": "source",
                 "source": false
               }
@@ -28,16 +28,6 @@
                 "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
                 "mode": "source",
                 "source": false
-              }
-            }
-          },
-          {
-            "id": "704e87c4dcf30050",
-            "type": "leaf",
-            "state": {
-              "type": "image",
-              "state": {
-                "file": "人形机器人/仿真&调试/pic/ocs2_ros_rqt.png"
               }
             }
           },
@@ -219,10 +209,20 @@
   },
   "active": "5750d0a0ba74b54a",
   "lastOpenFiles": [
-    "人形机器人/文献阅读/【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation.md",
     "人形机器人/源码阅读/🌟OCS2源码阅读.md",
-    "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
     "理论学习/动力学.md",
+    "人形机器人/仿真&调试/pic/ocs2_ros_rqt.png",
+    "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
+    "人形机器人/源码阅读/🤖plantIK.md",
+    "人形机器人/源码阅读/新库编写注意事项.md",
+    "人形机器人/文献阅读/【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation.md",
+    "人形机器人/文献阅读/A Unified MPC Framework.md",
+    "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
+    "人形机器人/文献阅读/A Unified MPC Framework wujiayang.md",
+    "人形机器人/文献阅读/ocs2_Crocoddyl 代码调研.md",
+    "人形机器人/文献阅读/ocs2_Crocoddyl原理调研.md",
+    "人形机器人/文献阅读/ToLearn List.md",
+    "人形机器人/文献阅读/Zero Dynamics, Pendulum Models, and Angular Momentum in Feedback Control of Bipedal Locomotion.md",
     "Ceres.md",
     "FastPlanner⭐⭐.md",
     "L6-基于软约束和硬约束的轨迹优化.md",
@@ -232,20 +232,9 @@
     "基础知识/矩阵计算/矩阵求导.md",
     "基础知识/矩阵计算/分块矩阵.md",
     "Tricks/linux&ROS.md",
-    "人形机器人/仿真&调试/pic/ocs2_ros_rqt.png",
     "Tricks/git相关.md",
     "人形机器人/仿真&调试/状态估计调试寄录.md",
-    "人形机器人/源码阅读/🤖plantIK.md",
     "基础知识/📓定理、算法推导与证明.md",
-    "人形机器人/仿真&调试/新机器人调试流程.md",
-    "人形机器人/仿真&调试/人形机器人库安装.md",
-    "人形机器人/工具/OCS2学习.md",
-    "Tricks/CMake常用变量.md",
-    "Tricks/Some Scripts.md",
-    "基础知识/矩阵计算/矩阵分解.md",
-    "运动规划学习/L6-基于软约束和硬约束的轨迹优化⭐⭐.md",
-    "运动规划学习/FastPlanner代码核心公式推导.md",
-    "源码阅读⭐⭐⭐.md",
     "人形机器人/仿真&调试/pic/dynamixel_1.png",
     "人形机器人/仿真&调试/pic/dynamixel_2.png",
     "人形机器人/仿真&调试/pic/jodell_2.png",
