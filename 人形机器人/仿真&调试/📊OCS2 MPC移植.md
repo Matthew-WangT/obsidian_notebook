@@ -74,4 +74,15 @@ kuavo中使用`FSM`管理各个接触相的转换，在`Trajectory`类中，plan
 - 全局-局部坐标系转换
 - 走前规划：
 - 行走规划：
-	- 
+
+### 更新量：
+- torsoR
+- torsoRd
+- torsoRdd
+- lf
+- rf
+- lfv
+- rfv
+- tau_ratio：都是1
+- walk_contact
+- phase_time
