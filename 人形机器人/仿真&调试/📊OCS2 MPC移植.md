@@ -86,3 +86,9 @@ kuavo中使用`FSM`管理各个接触相的转换，在`Trajectory`类中，plan
 - tau_ratio：都是1
 - walk_contact
 - phase_time
+
+```cpp
+const Eigen::Quaternion<scalar_t> q_world_base = getQuaternionFromEulerAnglesZyx(vector3_t(basePose.tail<3>()));
+baseToWorldTransform.transform.rotation = getOrientationMsg(q_world_base);
+baseToWorldTransform.transform.translation = getVectorMsg(basePose.head<3>());
+```
