@@ -92,3 +92,8 @@ const Eigen::Quaternion<scalar_t> q_world_base = getQuaternionFromEulerAnglesZyx
 baseToWorldTransform.transform.rotation = getOrientationMsg(q_world_base);
 baseToWorldTransform.transform.translation = getVectorMsg(basePose.head<3>());
 ```
+
+# 改urdf
+1. 去除`_joint`
+2. continious改为revolute
+3. 
