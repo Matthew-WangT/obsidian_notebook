@@ -96,4 +96,7 @@ baseToWorldTransform.transform.translation = getVectorMsg(basePose.head<3>());
 # 改urdf
 1. 去除`_joint`
 2. continious改为revolute
-3. 
+
+# state
+- init:
+0.00000  0.00000  0.00000  0.00000  0.00000  0.00000 -0.01695  0.00018  0.78441  0.00000  0.10473  0.00000  0.01561 -0.00164 -0.64207  0.88718 -0.34983 -0.01570 -0.01507  0.00158 -0.64204  0.88714 -0.34981  0.01515
