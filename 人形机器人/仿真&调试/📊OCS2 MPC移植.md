@@ -79,6 +79,7 @@ kuavo中使用`FSM`管理各个接触相的转换，在`Trajectory`类中，plan
 - torsoR
 - torsoRd
 - torsoRdd
+- r
 - lf
 - rf
 - lfv
@@ -105,3 +106,7 @@ baseToWorldTransform.transform.translation = getVectorMsg(basePose.head<3>());
 - [x] 简化mpc_data
 - [ ] 外部控制指令输入
 - [x] 补充完整v【缺质心角速度】
+# 查询
+- [ ] 求解频率：mpc频率，变化之后如何使用
+- [ ] cost的变化：可视化出来
+- [ ] 静差：优先做。
