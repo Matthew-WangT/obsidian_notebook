@@ -98,7 +98,7 @@ baseToWorldTransform.transform.translation = getVectorMsg(basePose.head<3>());
 2. continious改为revolute
 
 # 0319-TODO：
-- [ ] 使用MRT
+- [x] 使用MRT
 - [x] 使用插值
 - [x] 可视化放到planwalk里
 - [ ] 更新mpc使用单独线程跑
