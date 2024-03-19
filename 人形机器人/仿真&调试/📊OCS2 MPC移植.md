@@ -97,15 +97,11 @@ baseToWorldTransform.transform.translation = getVectorMsg(basePose.head<3>());
 1. 去除`_joint`
 2. continious改为revolute
 
-# state
-- init:
-0.00000  0.00000  0.00000  0.00000  0.00000  0.00000 -0.01695  0.00018  0.78441  0.00000  0.10473  0.00000  0.01561 -0.00164 -0.64207  0.88718 -0.34983 -0.01570 -0.01507  0.00158 -0.64204  0.88714 -0.34981  0.01515
-
 # 0319-TODO：
 - [ ] 使用MRT
 - [ ] 使用插值
-- [ ] 可视化放到planwalk里
+- [x] 可视化放到planwalk里
 - [ ] 更新mpc使用单独线程跑
-- [ ] 简化mpc_data
+- [x] 简化mpc_data
 - [ ] 外部控制指令输入
 - [x] 补充完整v【缺质心角速度】
