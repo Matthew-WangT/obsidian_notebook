@@ -109,4 +109,5 @@ baseToWorldTransform.transform.translation = getVectorMsg(basePose.head<3>());
 # 查询
 - [ ] 求解频率：mpc频率，变化之后如何使用
 - [ ] cost的变化：可视化出来
-- [ ] 静差：优先做。
+- [ ] 静差：优先做。第一帧->wbc；持续变化
+- [ ] 输入输出和具体处理流程：
