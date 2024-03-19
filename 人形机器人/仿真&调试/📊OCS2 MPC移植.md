@@ -105,4 +105,6 @@ baseToWorldTransform.transform.translation = getVectorMsg(basePose.head<3>());
 - [ ] 使用MRT
 - [ ] 使用插值
 - [ ] 可视化放到planwalk里
-- [ ] 补充完整v
+- [ ] 更新mpc使用单独线程跑
+- [ ] 简化mpc_data
+- [x] 补充完整v【缺质心角速度】
