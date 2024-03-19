@@ -99,7 +99,7 @@ baseToWorldTransform.transform.translation = getVectorMsg(basePose.head<3>());
 
 # 0319-TODO：
 - [ ] 使用MRT
-- [ ] 使用插值
+- [x] 使用插值
 - [x] 可视化放到planwalk里
 - [ ] 更新mpc使用单独线程跑
 - [x] 简化mpc_data
