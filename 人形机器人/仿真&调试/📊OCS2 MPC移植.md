@@ -107,4 +107,5 @@ baseToWorldTransform.transform.translation = getVectorMsg(basePose.head<3>());
 - [ ] 可视化放到planwalk里
 - [ ] 更新mpc使用单独线程跑
 - [ ] 简化mpc_data
+- [ ] 外部控制指令输入
 - [x] 补充完整v【缺质心角速度】
