@@ -114,3 +114,4 @@ baseToWorldTransform.transform.translation = getVectorMsg(basePose.head<3>());
 	- [ ] 第一帧可以稳定
 - [ ] 输入输出和具体处理流程：
 - [ ] 局部坐标系试试？
+- [ ] 质心加速度？
