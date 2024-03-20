@@ -106,7 +106,7 @@ baseToWorldTransform.transform.translation = getVectorMsg(basePose.head<3>());
 - [x] 简化mpc_data
 - [ ] 外部控制指令输入
 - [x] 补充完整v【缺质心角速度】
-# 查询
+# 0320-TODO
 - [ ] 求解频率：mpc频率，变化之后如何使用
 - [ ] cost的变化：可视化出来
 - [ ] 静差：优先做。第一帧->wbc；持续变化
