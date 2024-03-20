@@ -79,7 +79,7 @@ kuavo中使用`FSM`管理各个接触相的转换，在`Trajectory`类中，plan
 - torsoR
 - torsoRd
 - torsoRdd
-- r
+- r: 只设置了y轴，并且是跟踪原始的
 - lf
 - rf
 - lfv
