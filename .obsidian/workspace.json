@@ -13,19 +13,9 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
+                "file": "Tricks/git相关.md",
                 "mode": "source",
                 "source": false
-              }
-            }
-          },
-          {
-            "id": "1123689d343bab73",
-            "type": "leaf",
-            "state": {
-              "type": "release-notes",
-              "state": {
-                "currentVersion": "1.5.11"
               }
             }
           },
@@ -71,7 +61,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Tricks/CMake常用变量.md",
+                "file": "人形机器人/工具/some API in drake.md",
                 "mode": "source",
                 "source": false
               }
@@ -119,7 +109,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#UpdateQV",
+                "query": "checkou",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -156,7 +146,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
+                "file": "人形机器人/源码阅读/🌟OCS2源码阅读.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -173,7 +163,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
+                "file": "人形机器人/源码阅读/🌟OCS2源码阅读.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -196,7 +186,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md"
+                "file": "人形机器人/源码阅读/🌟OCS2源码阅读.md"
               }
             }
           }
@@ -217,20 +207,23 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "1123689d343bab73",
+  "active": "5750d0a0ba74b54a",
   "lastOpenFiles": [
+    "人形机器人/工具/some API in drake.md",
+    "人形机器人/工具/Drake概念.md",
+    "人形机器人/工具/drake课程学习.md",
+    "Tricks/CMake常用变量.md",
+    "人形机器人/工具/pinocchio概念.md",
+    "Tricks/git相关.md",
+    "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
     "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
     "人形机器人/源码阅读/🌟OCS2源码阅读.md",
     "人形机器人/仿真&调试/新机器人调试流程.md",
     "人形机器人/工具/动作捕捉设备.md",
-    "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
-    "人形机器人/工具/pinocchio概念.md",
     "人形机器人/工具/some API in pinocchio.md",
-    "人形机器人/工具/some API in drake.md",
     "人形机器人/工具/OCS2学习.md",
     "理论学习/动力学.md",
     "人形机器人/文献阅读/【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation.md",
-    "Tricks/CMake常用变量.md",
     "人形机器人/仿真&调试/人形机器人库安装.md",
     "人形机器人/文献阅读/A Unified MPC Framework.md",
     "人形机器人/文献阅读/A Unified MPC Framework wujiayang.md",
@@ -243,9 +236,6 @@
     "人形机器人/文献阅读/Zero Dynamics, Pendulum Models, and Angular Momentum in Feedback Control of Bipedal Locomotion.md",
     "Ceres.md",
     "FastPlanner⭐⭐.md",
-    "L6-基于软约束和硬约束的轨迹优化.md",
-    "行为树学习.md",
-    "首次打开虚拟机必读操作步骤.md",
     "人形机器人/仿真&调试/pic/dynamixel_1.png",
     "人形机器人/仿真&调试/pic/dynamixel_2.png",
     "人形机器人/仿真&调试/pic/jodell_2.png",
