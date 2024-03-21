@@ -117,6 +117,9 @@ baseToWorldTransform.transform.translation = getVectorMsg(basePose.head<3>());
 - [ ] 局部坐标系试试？
 - [ ] 质心加速度？
 # 0321-TODO
-- [x] 计算$q_{b}$，$\dot{q}_{b}$
-- [x] 使用ocs2提供的方法转换欧拉角，并`归一化`
+现状：
+- 机器人可正常站立，到达指定位置
+完成任务：
+- [x] 调用函数计算$q_{b}$，$\dot{q}_{b}$
+- [x] 使用ocs2提供的方法进行欧拉角与四元数的转换，并注意一定要`归一化`
 - [ ] 添加质心加速度追踪
