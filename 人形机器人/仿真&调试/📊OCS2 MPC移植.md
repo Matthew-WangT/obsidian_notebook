@@ -117,5 +117,5 @@ baseToWorldTransform.transform.translation = getVectorMsg(basePose.head<3>());
 - [ ] 局部坐标系试试？
 - [ ] 质心加速度？
 # 0321-TODO
-- [ ] 计算$q_{b}$
+- [ ] 计算$q_{b}$，$\dot{q}_{b}$
 - [ ] 
