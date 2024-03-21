@@ -49,7 +49,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/工具/some API in pinocchio.md",
+                "file": "人形机器人/工具/pinocchio概念.md",
                 "mode": "source",
                 "source": false
               }
@@ -79,8 +79,7 @@
               }
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -146,7 +145,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "人形机器人/源码阅读/🌟OCS2源码阅读.md",
+                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -163,7 +162,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "人形机器人/源码阅读/🌟OCS2源码阅读.md",
+                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -186,7 +185,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/源码阅读/🌟OCS2源码阅读.md"
+                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md"
               }
             }
           }
@@ -207,16 +206,18 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "5750d0a0ba74b54a",
+  "active": "78ef60988566f31c",
   "lastOpenFiles": [
-    "人形机器人/工具/some API in pinocchio.md",
     "人形机器人/源码阅读/🌟OCS2源码阅读.md",
     "人形机器人/工具/pinocchio概念.md",
+    "人形机器人/工具/some API in pinocchio.md",
+    "人形机器人/工具/some API in drake.md",
+    "人形机器人/工具/OCS2学习.md",
+    "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
+    "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
     "理论学习/动力学.md",
     "人形机器人/文献阅读/【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation.md",
-    "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
     "Tricks/CMake常用变量.md",
-    "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
     "人形机器人/仿真&调试/人形机器人库安装.md",
     "人形机器人/文献阅读/A Unified MPC Framework.md",
     "人形机器人/文献阅读/A Unified MPC Framework wujiayang.md",
@@ -234,8 +235,6 @@
     "首次打开虚拟机必读操作步骤.md",
     "编程tricks.md",
     "基础知识/矩阵计算/矩阵求导.md",
-    "基础知识/矩阵计算/分块矩阵.md",
-    "Tricks/linux&ROS.md",
     "人形机器人/仿真&调试/pic/dynamixel_1.png",
     "人形机器人/仿真&调试/pic/dynamixel_2.png",
     "人形机器人/仿真&调试/pic/jodell_2.png",

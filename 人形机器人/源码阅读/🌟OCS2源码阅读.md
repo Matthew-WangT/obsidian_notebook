@@ -103,13 +103,14 @@ $$
 #### 关于 #rbdState 
 顺序定义如下：
 
-| 维度          | 描述                      |
-| ----------- | ----------------------- |
-| 0:3         | 旋转$\omega_{IB}$         |
-| 3:3         | 位置$q_{b}$               |
-| 6:$n_{a}$   | 关节角$q_{j}$              |
-| 6+$n_{a}$:3 | 旋转速度$\dot{\omega}_{IB}$ |
-| 9+$n_{a}$:3 | 速度$\dot{q}_{b}$         |
+| 维度                 | 描述                          |
+| ------------------ | --------------------------- |
+| 0:3                | base旋转$\omega_{IB}$         |
+| 3:3                | base位置$q_{b}$               |
+| 6:$n_{a}$          | 关节角$q_{j}$                  |
+| 6+$n_{a}$:3        | base旋转速度$\dot{\omega}_{IB}$ |
+| 9+$n_{a}$:3        | base速度$\dot{q}_{b}$         |
+| 12+$n_{a}$:$n_{a}$ | 关节角速度$q_{j}$                |
 ### computeRbdTorqueFromCentroidalModelPD
 描述：Computes the rigid body dynamics model torque from the ocs2 centroidal model input and adds PD feedback.
 在加速度层做前馈+PD反馈控制->RNEA算法计算扭矩
