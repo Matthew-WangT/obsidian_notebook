@@ -119,17 +119,19 @@ baseToWorldTransform.transform.translation = getVectorMsg(basePose.head<3>());
 # 0321-TODO
 现状：
 - 机器人可正常站立，在站立状态下到达指定config
+- 切换行走会崩溃
 完成任务：
 - [x] 调用ocs2函数计算$q_{b}$，$\dot{q}_{b}$，进行数据交换
 - [x] 使用ocs2提供的方法进行欧拉角与四元数的转换，并注意一定要`归一化`
 - [ ] 添加质心加速度追踪：
 	- 经查找，pinocchio的$\dot{J}\dot{q}$项较难确定调用的正确性，贸然使用存在风险
 	- 经分析，在ocs2的框架下使用质心动量变化率作为追踪项更为方便（有确认正确的api可以调用），此外，理论上稳定性会更好
+	- 公式如下：
 $$
 \begin{array} {c}
-A= \\
-
+H= A\\
+b=\dot{h}^{*}-\dot{A}\dot{q}\\
 \dot{h}^{*}=k_{p}(h_{d}^{*}-h)+\dot{h}^{*}_{d}
-
 \end{array}
 $$
+其中$A$为质心动量矩阵，$\dot{A}$通过`dccrba`求得，ocs2也提供了现成的求解$\dot{h}$的方法。
