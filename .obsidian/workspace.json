@@ -20,6 +20,16 @@
             }
           },
           {
+            "id": "1123689d343bab73",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.5.11"
+              }
+            }
+          },
+          {
             "id": "5750d0a0ba74b54a",
             "type": "leaf",
             "state": {
@@ -79,7 +89,8 @@
               }
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -206,7 +217,7 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "78ef60988566f31c",
+  "active": "1123689d343bab73",
   "lastOpenFiles": [
     "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
     "人形机器人/源码阅读/🌟OCS2源码阅读.md",
