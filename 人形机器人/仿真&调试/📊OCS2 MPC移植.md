@@ -113,9 +113,10 @@ baseToWorldTransform.transform.translation = getVectorMsg(basePose.head<3>());
 	- [x] 存在静差（1cm）
 	- [x] 第一帧可以稳定
 - [ ] 输入输出和具体处理流程：
-	- [ ] cm: kuavo旋转在前，线性在后
+	- [x] cm: kuavo旋转在前，线性在后
 - [ ] 局部坐标系试试？
 - [ ] 质心加速度？
 # 0321-TODO
-- [ ] 计算$q_{b}$，$\dot{q}_{b}$
-- [ ] 
+- [x] 计算$q_{b}$，$\dot{q}_{b}$
+- [x] 使用ocs2提供的方法转换欧拉角，并`归一化`
+- [ ] 添加质心加速度追踪

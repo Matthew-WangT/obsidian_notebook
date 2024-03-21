@@ -23,7 +23,7 @@ $$
 \end{array}
 \right]
 $$
-其中，$h_{com}=(p_{com},l_{com})\in \mathbb{R}^6$。 ([Sleiman 等, 2021, p. 4](zotero://select/library/items/THYHA6QX)) ([pdf](zotero://open-pdf/library/items/T5TSRHTL?page=4&annotation=RJMJ46JN))。质心动量如下，具体推导可以参考[[动力学#质心动量矩阵（CMM）的结构与性质]]：
+其中，$h_{com}=(p_{com},l_{com})\in \mathbb{R}^6$。 ([Sleiman 等, 2021, p. 4](zotero://select/library/items/THYHA6QX)) ([pdf](zotero://open-pdf/library/items/T5TSRHTL?page=4&annotation=RJMJ46JN))。质心动量如下，具体推导可以参考[[⛳动力学#质心动量矩阵（CMM）的结构与性质]]：
 $$
 h(q,v)=A(q)v
 $$

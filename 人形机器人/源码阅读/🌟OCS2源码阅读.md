@@ -5,7 +5,7 @@
 ### getPinocchioJointVelocity
 功能：Computes the vector of generalized velocities (vPinocchio) used by pinocchio functions from the robot state and input variables.计算$f(x,u)\to \dot{q}$，其中$\dot{q}=[\dot{q}_{b}, \dot{q}_{j}]^T$。
 流程：
-- 调用pinochio的接口获取Ag（Centroidal Momentum Matrix）[[some API in pinocchio#Matrix6x Ag]]：$A$.[[动力学#质心动力学]]
+- 调用pinochio的接口获取Ag（Centroidal Momentum Matrix）[[some API in pinocchio#Matrix6x Ag]]：$A$.[[⛳动力学#质心动力学]]
 - 从动量矩阵中拆分出浮动基部分：
 $$
 A_{b}=A[:,:6]=\left[\begin{array}{cl}
@@ -54,7 +54,7 @@ auto CentroidalModelPinocchioMappingTpl<SCALAR>::getPinocchioJointVelocity(const
 }
 ```
 对应公式：
-[[【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation#系统建模]]
+[[🐕‍🦺【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation#系统建模]]
 
 ### getOcs2Jacobian
 功能：Maps pinocchio jacobians dfdq, dfdv to OCS2 jacobians dfdx, dfdu.$f(x,Jq,Jv)\to\left( \frac{df}{dx}, \frac{{df}}{du} \right)$
@@ -66,7 +66,7 @@ auto CentroidalModelPinocchioMappingTpl<SCALAR>::getPinocchioJointVelocity(const
 ## CentroidalModelRbdConversions.cpp
 ### computeBaseKinematicsFromCentroidalModel
 描述：Computes the floating-base generalized positions, velocities, and accelerations.
-参考：[[【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation#WBC]]
+参考：[[🐕‍🦺【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation#WBC]]
 - 计算$A_{b},A_{j}$
 - 计算$\dot{A}\gets$[[some API in pinocchio#dccrba]]
 - $\dot{h}_{ori}\gets$m\*`getNormalizedCentroidalMomentumRate`
