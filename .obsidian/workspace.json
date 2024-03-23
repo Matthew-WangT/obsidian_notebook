@@ -25,7 +25,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "运动规划学习/FastPlanner.md",
+                "file": "Tricks/linux&ROS.md",
                 "mode": "source",
                 "source": false
               }
@@ -159,7 +159,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "运动规划学习/FastPlanner.md",
+                "file": "Tricks/linux&ROS.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -176,7 +176,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "运动规划学习/FastPlanner.md",
+                "file": "Tricks/linux&ROS.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -199,7 +199,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "运动规划学习/FastPlanner.md"
+                "file": "Tricks/linux&ROS.md"
               }
             }
           }
@@ -222,8 +222,9 @@
   },
   "active": "5750d0a0ba74b54a",
   "lastOpenFiles": [
-    "Tricks/linux&ROS.md",
     "Tricks/Some Scripts.md",
+    "Tricks/linux&ROS.md",
+    "运动规划学习/FastPlanner.md",
     "人形机器人/仿真&调试/人形机器人库安装.md",
     "人形机器人/仿真&调试/新机器人调试流程.md",
     "人形机器人/源码阅读/🌟OCS2源码阅读.md",
@@ -248,7 +249,6 @@
     "人形机器人/源码阅读/新库编写注意事项.md",
     "人形机器人/文献阅读/ocs2_Crocoddyl 代码调研.md",
     "人形机器人/文献阅读/ocs2_Crocoddyl原理调研.md",
-    "人形机器人/文献阅读/ToLearn List.md",
     "人形机器人/仿真&调试/pic/dynamixel_1.png",
     "人形机器人/仿真&调试/pic/dynamixel_2.png",
     "人形机器人/仿真&调试/pic/jodell_2.png",
