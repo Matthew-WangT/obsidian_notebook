@@ -49,7 +49,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/仿真&调试/人形机器人库安装.md",
+                "file": "Tricks/docker相关.md",
                 "mode": "source",
                 "source": false
               }
@@ -121,7 +121,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "ros",
+                "query": "xhost",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -138,7 +138,8 @@
               "state": {}
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -158,7 +159,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "人形机器人/仿真&调试/人形机器人库安装.md",
+                "file": "Tricks/docker相关.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -175,7 +176,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "人形机器人/仿真&调试/人形机器人库安装.md",
+                "file": "Tricks/docker相关.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -198,7 +199,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/仿真&调试/人形机器人库安装.md"
+                "file": "Tricks/docker相关.md"
               }
             }
           }
@@ -221,6 +222,7 @@
   },
   "active": "339073995b2b49e4",
   "lastOpenFiles": [
+    "人形机器人/仿真&调试/人形机器人库安装.md",
     "人形机器人/仿真&调试/新机器人调试流程.md",
     "首次打开虚拟机必读操作步骤.md",
     "Tricks/Some Scripts.md",
@@ -229,7 +231,6 @@
     "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
     "Tricks/linux&ROS.md",
     "运动规划学习/FastPlanner.md",
-    "人形机器人/仿真&调试/人形机器人库安装.md",
     "人形机器人/源码阅读/🌟OCS2源码阅读.md",
     "人形机器人/工具/pinocchio概念.md",
     "FastPlanner⭐⭐.md",
