@@ -114,3 +114,54 @@ ip link set can0 up
 ```shell
 wget http://fishros.com/install -O fishros && . fishros
 ```
+
+# 整合catkin生成的compile_commands.json文件
+catkin时，添加以下配置：
+```bash
+catkin config -DCMAKE_EXPORT_COMPILE_COMMANDS=1
+```
+接着在工作空间执行以下脚本：
+```bash
+#!/bin/sh
+
+cd `catkin locate --workspace $(pwd)`
+
+concatenated="build/compile_commands.json"
+
+echo "[" > $concatenated
+
+first=1
+for d in build/*
+do
+    f="$d/compile_commands.json"
+
+    if test -f "$f"; then
+        if [ $first -eq 0 ]; then
+            echo "," >> $concatenated
+        fi
+
+        cat $f | sed '1d;$d' >> $concatenated
+    fi
+
+    first=0
+done
+echo "]" >> $concatenated
+```
+添加整合的compile_commands.json文件到`.vscode/c_cpp_properties.json`中，如：
+```json
+{
+    "configurations": [
+        {
+            "browse": {
+                "databaseFilename": "${default}",
+                "limitSymbolsToIncludedHeaders": false
+            },
+            "includePath": [
+                "/usr/include/**"
+            ],
+            "compileCommands": "${workspaceFolder}/build/compile_commands.json"
+        }
+    ],
+    "version": 4
+}
+```
