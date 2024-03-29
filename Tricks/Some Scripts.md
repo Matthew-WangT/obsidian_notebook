@@ -177,5 +177,5 @@ export CXX="ccache g++"
 ```
 编译时设置：
 ```bash
--D
+-DCMAKE_ASM_COMPILER=/usr/bin/as
 ```
