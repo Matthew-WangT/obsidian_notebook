@@ -165,3 +165,17 @@ echo "]" >> $concatenated
     "version": 4
 }
 ```
+# ccache
+安装
+```bash
+sudo apt install ccache
+```
+然后
+```
+export CC="ccache gcc" 
+export CXX="ccache g++"
+```
+编译时设置：
+```bash
+-D
+```

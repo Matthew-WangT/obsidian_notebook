@@ -179,7 +179,7 @@ ros版本mpc的话题通信，使用了回调队列的指针。**Callback 函数
 - [x] 学习MRT_ROS_Interface的使用方法，调用逻辑：
 	- [x] 接收topic时，使用了回调队列的指针，可以提高程序的效率和响应性、允许多个回调函数并发执行
 	- [x] ros版ocs2的Mpc调用`MPC_ROS_Interface`来对mpc进行操作，仿真节点使用`MRT_ROS_Interface`来操作MRT
-	- [ ] 实际解析`policy`时，使用 `evaluatePolicy` 函数，其用于评估策略在当前状态下的效果。这与假仿真里`forward_simulation`使用不同，`forward_simulation`里面 `evaluatePolicy` 函数的时间输入加了一个时间步dt，因此能仿真一个step，与`rolloutPolicy` 函数的效果一致。
+	- [x] 实际解析policy时，使用 `evaluatePolicy` 函数，其用于评估策略在当前状态下的效果，`legged_control`中也使用该函数提取policy给WBC。这与假仿真里`forward_simulation`使用不同，`forward_simulation`里面 `evaluatePolicy` 函数的时间输入加了一个时间步dt，因此能仿真一个step，与`rolloutPolicy` 函数的效果一致（`rolloutPolicy` 函数用于模拟策略在一段时间内的效果）。
 - [x] 修改kuavo_mpc的urdf轴方向、机器人名等，以与`humanoid-control`适配
 - [x] 以上述方式将`kuavo_mpc`接入`humanoid-control`，通过`use_external_mpc`这一ros参数来决定是否使用节点类型的mpc，注意只能存在一个mpc，否则会报错
 - [x] 经测试，在我的电脑上可以正常运行，保持站立，需要注意应该在cppad编译好后立刻启动mujoco仿真。（但是在云富的电脑上似乎跑不起来，原因待排查）
