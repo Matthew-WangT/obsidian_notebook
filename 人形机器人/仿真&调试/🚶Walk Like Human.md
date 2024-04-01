@@ -28,4 +28,4 @@ return static_cast<size_t>(stanceLegs[0]) + 2 * static_cast<size_t>(stanceLegs[3
 	- midHeight=maxHeight+scaling\*swingHeight
 	- fly: liftOff+touchDown(CubicSpline::Node)+midHeight->feetHeightTrajectories
 	- stance: liftOff+touchDown(CubicSpline::Node)+liftOffHeight->feetHeightTrajectories
-事实上，这里有3个关于update函数的重载，计算了stance->。
+事实上，这里有3个关于update函数的重载，计算了每条腿stance->fly->stance的3次样条曲线的node序列。
