@@ -4,4 +4,17 @@
 3. add torso, test
 # Step 1 - find out the 
 - `ModelSetting`:  config contact frames(3 or 6 Dof)
+- use `modeNumber2StanceLeg` function trans mode to `contactflag`,used in
+	- humanoid Controller
+	- humanoid Visualizer
+	- state estimate
+	- SwingTrajectoryPlanner:
+	- wbc: count contact number
+- `stanceLeg2ModeNumber`:
+	- For legged-robot, order the vector as binary code. So the code of humanoid below is error
+```cpp
+inline size_t stanceLeg2ModeNumber(const contact_flag_t& stanceLegs) {
+return static_cast<size_t>(stanceLegs[0]) + 2 * static_cast<size_t>(stanceLegs[3]);
+}
+```
 - 
