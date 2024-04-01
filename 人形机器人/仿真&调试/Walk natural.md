@@ -8,8 +8,7 @@
 	- humanoid Controller
 	- humanoid Visualizer
 	- state estimate
-	- SwingTrajectoryPlanner:
-		- 
+	- #SwingTrajectoryPlanner: modeSequence->contactflagsStocks
 	- SwitchedModelReferenceManager
 	- WbcBase:  count contact number, and build tasks
 		- formulateNoContactMotionTask
@@ -22,4 +21,9 @@ inline size_t stanceLeg2ModeNumber(const contact_flag_t& stanceLegs) {
 return static_cast<size_t>(stanceLegs[0]) + 2 * static_cast<size_t>(stanceLegs[3]);
 }
 ```
-- 
+## #SwingTrajectoryPlanner
+- modeSequence->contactflagsStocks->start and end time idx of per leg->generate feetHeightTrajectories:
+	- scaling to 0-1.0
+	- 
+	- fly: liftOff+touchDown(CubicSpline::Node)+midHeight->feetHeightTrajectories
+	- stance: liftOff+touchDown(CubicSpline::Node)+liftOffHeight->feetHeightTrajectories
