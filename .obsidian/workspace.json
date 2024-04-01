@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/工具/pinocchio概念.md",
+                "file": "人形机器人/仿真&调试/Walk natural.md",
                 "mode": "source",
                 "source": false
               }
@@ -157,7 +157,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "人形机器人/工具/pinocchio概念.md",
+                "file": "人形机器人/仿真&调试/Walk natural.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -174,7 +174,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "人形机器人/工具/pinocchio概念.md",
+                "file": "人形机器人/仿真&调试/Walk natural.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -197,7 +197,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/工具/pinocchio概念.md"
+                "file": "人形机器人/仿真&调试/Walk natural.md"
               }
             }
           }
@@ -220,9 +220,9 @@
   },
   "active": "78ef60988566f31c",
   "lastOpenFiles": [
-    "人形机器人/工具/some API in drake.md",
     "人形机器人/工具/some API in pinocchio.md",
     "人形机器人/工具/pinocchio概念.md",
+    "人形机器人/工具/some API in drake.md",
     "人形机器人/仿真&调试/Walk natural.md",
     "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
     "Tricks/linux&ROS.md",
