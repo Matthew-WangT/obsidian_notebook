@@ -9,8 +9,13 @@
 	- humanoid Visualizer
 	- state estimate
 	- SwingTrajectoryPlanner:
-	- wbc: count contact number
-- `stanceLeg2ModeNumber`:
+		- 
+	- SwitchedModelReferenceManager
+	- WbcBase:  count contact number, and build tasks
+		- formulateNoContactMotionTask
+		- formulateFrictionConeTask
+		- formulateSwingLegTask
+- `stanceLeg2ModeNumber`:formulateFrictionConeTask
 	- For legged-robot, order the vector as binary code. So the code of humanoid below is error
 ```cpp
 inline size_t stanceLeg2ModeNumber(const contact_flag_t& stanceLegs) {
