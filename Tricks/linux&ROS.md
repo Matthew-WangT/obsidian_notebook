@@ -92,3 +92,13 @@ nmap 192.168.3.0-255
 ```bash
 sudo apt-get install indicator-sysmonitor
 ```
+
+## visualize
+```bash
+sudo add-apt-repository ppa:indicator-multiload/stable-daily
+sudo apt-get update && sudo apt-get install indicator-multiload
+```
+# change default shell
+```bash
+chsh --shell /bin/zsh root
+```
