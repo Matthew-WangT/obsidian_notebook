@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/仿真&调试/Walk natural.md",
+                "file": "人形机器人/工具/pinocchio概念.md",
                 "mode": "source",
                 "source": false
               }
@@ -120,7 +120,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "v2ray",
+                "query": "ccrba",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -157,7 +157,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "人形机器人/仿真&调试/Walk natural.md",
+                "file": "人形机器人/工具/pinocchio概念.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -174,7 +174,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "人形机器人/仿真&调试/Walk natural.md",
+                "file": "人形机器人/工具/pinocchio概念.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -197,7 +197,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/仿真&调试/Walk natural.md"
+                "file": "人形机器人/工具/pinocchio概念.md"
               }
             }
           }
@@ -220,26 +220,26 @@
   },
   "active": "78ef60988566f31c",
   "lastOpenFiles": [
-    "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
+    "人形机器人/工具/some API in drake.md",
+    "人形机器人/工具/some API in pinocchio.md",
+    "人形机器人/工具/pinocchio概念.md",
     "人形机器人/仿真&调试/Walk natural.md",
+    "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
     "Tricks/linux&ROS.md",
     "Tricks/CMake常用变量.md",
     "Tricks/docker相关.md",
     "Tricks/git相关.md",
     "Tricks/Some Scripts.md",
     "人形机器人/源码阅读/🌟OCS2源码阅读.md",
-    "人形机器人/工具/some API in pinocchio.md",
     "首次打开虚拟机必读操作步骤.md",
     "人形机器人/仿真&调试/人形机器人库安装.md",
     "人形机器人/仿真&调试/新机器人调试流程.md",
     "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
     "运动规划学习/FastPlanner.md",
-    "人形机器人/工具/pinocchio概念.md",
     "FastPlanner⭐⭐.md",
     "理论学习/⛳动力学.md",
     "人形机器人/文献阅读/🐕‍🦺【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation.md",
     "人形机器人/工具/OCS2学习.md",
-    "人形机器人/工具/some API in drake.md",
     "人形机器人/工具/Drake概念.md",
     "人形机器人/工具/drake课程学习.md",
     "人形机器人/工具/动作捕捉设备.md",

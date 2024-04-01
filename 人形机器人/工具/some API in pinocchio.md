@@ -16,3 +16,5 @@ $$
 $$
 \dot{h}=A_{g}\ddot{q}+\dot{A}_{g}(q,\dot{q})\dot{q}
 $$
+# ccrba
+Des: Computes `the Centroidal Momentum Matrix`, `the Composite Ridig Body Inertia` as well as `the centroidal momenta` according to the current joint configuration and velocity.
