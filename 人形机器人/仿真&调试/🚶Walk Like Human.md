@@ -29,3 +29,26 @@ return static_cast<size_t>(stanceLegs[0]) + 2 * static_cast<size_t>(stanceLegs[3
 	- fly: liftOff+touchDown(CubicSpline::Node)+midHeight->feetHeightTrajectories
 	- stance: liftOff+touchDown(CubicSpline::Node)+liftOffHeight->feetHeightTrajectories
 事实上，这里有3个关于update函数的重载，计算了每条腿stance->fly->stance的3次样条曲线的node序列。
+## QA
+不明白这里三次多项式系数是如何推导的：
+```cpp
+CubicSpline::CubicSpline(Node start, Node end) {
+  assert(start.time < end.time);
+  t0_ = start.time;
+  t1_ = end.time;
+  dt_ = end.time - start.time;
+
+  scalar_t dp = end.position - start.position;
+  scalar_t dv = end.velocity - start.velocity;
+
+  dc0_ = 0.0;
+  dc1_ = start.velocity;
+  dc2_ = -(3.0 * start.velocity + dv);
+  dc3_ = (2.0 * start.velocity + dv);
+
+  c0_ = dc0_ * dt_ + start.position;
+  c1_ = dc1_ * dt_;
+  c2_ = dc2_ * dt_ + 3.0 * dp;
+  c3_ = dc3_ * dt_ - 2.0 * dp;
+}
+```
