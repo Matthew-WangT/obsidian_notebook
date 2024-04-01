@@ -120,7 +120,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "ccrba",
+                "query": "short",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -137,7 +137,8 @@
               "state": {}
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -218,7 +219,7 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "78ef60988566f31c",
+  "active": "18a2952f279fa77d",
   "lastOpenFiles": [
     "人形机器人/工具/some API in pinocchio.md",
     "人形机器人/工具/pinocchio概念.md",
