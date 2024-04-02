@@ -3,6 +3,7 @@
 2. add toe contact, test
 3. add torso, test
 # Step 1 - find out the struct
+## 关于mode
 - `ModelSetting`:  config contact frames(3 or 6 Dof)
 - use `modeNumber2StanceLeg` function trans mode to `contactflag`,used in
 	- humanoid Controller
@@ -21,7 +22,8 @@ inline size_t stanceLeg2ModeNumber(const contact_flag_t& stanceLegs) {
 return static_cast<size_t>(stanceLegs[0]) + 2 * static_cast<size_t>(stanceLegs[3]);
 }
 ```
-## #SwingTrajectoryPlanner
+## 函数
+### SwingTrajectoryPlanner
 - modeSequence->contactflagsStocks->start and end time idx of per leg->generate feetHeightTrajectories:
 	- scaling to 0-1.0
 	- build node（time+pos_z+vel_z）
@@ -36,7 +38,7 @@ return static_cast<size_t>(stanceLegs[0]) + 2 * static_cast<size_t>(stanceLegs[3
 	- 计算所有接触点雅各比$^bJ^{c_i}$
 	- 加载$R$矩阵，$R=[R_{f}, R_{j}]$
 	- $R^{'}_{j}={^bJ^{c_i}}^T\ R_{j}\ ^bJ^{c_i}$
-## setupOptimalControlProblem
+### setupOptimalControlProblem
 - 初始化PinocchioInterface
 - 初始化质心模型info
 - 实例化飞行腿规划器：用于构造mode schedule manager
@@ -79,3 +81,6 @@ CubicSpline::CubicSpline(Node start, Node end) {
   c3_ = dc3_ * dt_ - 2.0 * dp;
 }
 ```
+# 0402
+- [ ] add 8 points
+- [ ] test stand phase
