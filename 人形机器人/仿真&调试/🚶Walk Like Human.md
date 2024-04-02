@@ -30,7 +30,32 @@ return static_cast<size_t>(stanceLegs[0]) + 2 * static_cast<size_t>(stanceLegs[3
 	- stance: liftOff+touchDown(CubicSpline::Node)+liftOffHeight->feetHeightTrajectories
 事实上，这里有3个关于update函数的重载，计算了每条腿stance->fly->stance的3次样条曲线的node序列。
 接触点对cost的影响：
-- initializeInputCostWeight
+- initializeInputCostWeight：
+	- forwardKinematics
+	- Updates the position of each frame contained in the model.
+	- 计算所有接触点雅各比$^bJ^{c_i}$
+	- 加载$R$矩阵，$R=[R_{f}, R_{j}]$
+	- $R^{'}_{j}={^bJ^{c_i}}^T\ R_{j}\ ^bJ^{c_i}$
+## setupOptimalControlProblem
+- 初始化PinocchioInterface
+- 初始化质心模型info
+- 实例化飞行腿规划器：用于构造mode schedule manager
+- 初始化mode schedule manager
+- 初始化Optimal control problem
+	- 构建动力学模型
+	- 添加成本项：状态和输入（Q&R）
+	- 添加EEF约束项
+		- 摩擦锥：可选择硬约束还是软约束（RBF）
+		- 等式约束：
+			- 零力约束：
+			- 零速度约束
+			- NormalVelocityConstraint
+			- 滚转角约束（需要给其中一个接触点添加约束）
+		- 软约束：
+			- Self-collision avoidance constraint
+	- 预计算
+- 设置Rollout
+- 初始化
 ## QA
 不明白这里三次多项式系数是如何推导的：
 ```cpp
