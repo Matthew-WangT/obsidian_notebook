@@ -35,9 +35,9 @@ return static_cast<size_t>(stanceLegs[0]) + 2 * static_cast<size_t>(stanceLegs[3
 - initializeInputCostWeight：
 	- forwardKinematics
 	- Updates the position of each frame contained in the model.
-	- 计算所有接触点雅各比$^bJ^{c_i}$
-	- 加载$R$矩阵，$R=[R_{f}, R_{j}]$
-	- $R^{'}_{j}={^bJ^{c_i}}^T\ R_{j}\ ^bJ^{c_i}$
+	- 计算所有接触点雅各比$^bJ^{c_i}\in \mathbb{R}^{24*n_{a}}$.
+	- 加载$R$矩阵，$R=[R_{f}, R_{j}]\in\mathbb{R}^{n_{i} \times n_{i}}$. 其中，$n_{i}=3*n_{3dof}+6*n_{6dof}+n_{j}$, in `createCentroidalModelInfo` function.因此，对于4点接触而言$R_{f} \in \mathbb{R}^{12\times 12}$.
+	- $R^{'}_{j}={^bJ^{c_i}}^T\ R_{j}\ ^bJ^{c_i}$->将eef（接触点）的速度（任务空间）映射为关节速度：**因此$R_{j}$的维度12->24**，对应的物理量为各个接触点的xyz速度.
 ### setupOptimalControlProblem(Humanoid)
 - 初始化PinocchioInterface
 - 初始化质心模型info
@@ -89,6 +89,7 @@ CubicSpline::CubicSpline(Node start, Node end) {
 - [ ] add 8 points
 	- [ ] 修改contactNames6DoF为3DoF
 		- [x] setupOptimalConrolProblem
-		- [ ] initializeInputCostWeight
-		- [ ] loadModelSettings
+		- [x] initializeInputCostWeight
+		- [x] loadModelSettings
+		- [x] 修改配置文件中R矩阵维度
 - [ ] test stand phase
