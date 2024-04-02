@@ -16,7 +16,7 @@
 		- formulateFrictionConeTask
 		- formulateSwingLegTask
 - `stanceLeg2ModeNumber`:formulateFrictionConeTask
-	- For legged-robot, order the vector as binary code. So the code of humanoid below is error
+	- For legged-robot, order the vector as binary code. _So the code of humanoid below is error_->is right in fact!  Because the order is \[l_toe, r_toe, l_heel, r_heel\]
 ```cpp
 inline size_t stanceLeg2ModeNumber(const contact_flag_t& stanceLegs) {
 return static_cast<size_t>(stanceLegs[0]) + 2 * static_cast<size_t>(stanceLegs[3]);
@@ -87,9 +87,12 @@ CubicSpline::CubicSpline(Node start, Node end) {
 # Step2-Implement
 ## 0402
 - [ ] add 8 points
-	- [ ] 修改contactNames6DoF为3DoF
+	- [x] 修改contactNames6DoF为3DoF
 		- [x] setupOptimalConrolProblem
 		- [x] initializeInputCostWeight
 		- [x] loadModelSettings
 		- [x] 修改配置文件中R矩阵维度
+		- [ ] 改mode相关
+			- [x] modeNumber2StanceLeg
+			- [x] stanceLeg2ModeNumber
 - [ ] test stand phase
