@@ -114,8 +114,7 @@
               "state": {}
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -196,7 +195,7 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "18a2952f279fa77d",
+  "active": "5750d0a0ba74b54a",
   "lastOpenFiles": [
     "人形机器人/文献阅读/🐕‍🦺【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation.md",
     "人形机器人/仿真&调试/🚶Walk Like Human.md",

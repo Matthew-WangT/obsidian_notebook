@@ -38,7 +38,7 @@ return static_cast<size_t>(stanceLegs[0]) + 2 * static_cast<size_t>(stanceLegs[3
 	- 计算所有接触点雅各比$^bJ^{c_i}$
 	- 加载$R$矩阵，$R=[R_{f}, R_{j}]$
 	- $R^{'}_{j}={^bJ^{c_i}}^T\ R_{j}\ ^bJ^{c_i}$
-### setupOptimalControlProblem
+### setupOptimalControlProblem(Humanoid)
 - 初始化PinocchioInterface
 - 初始化质心模型info
 - 实例化飞行腿规划器：用于构造mode schedule manager
@@ -49,7 +49,7 @@ return static_cast<size_t>(stanceLegs[0]) + 2 * static_cast<size_t>(stanceLegs[3
 	- 添加EEF约束项
 		- 摩擦锥：可选择硬约束还是软约束（RBF）
 		- 等式约束：
-			- 零力约束：
+			- 零力约束
 			- 零速度约束
 			- NormalVelocityConstraint
 			- 滚转角约束（需要给其中一个接触点添加约束）
@@ -58,6 +58,8 @@ return static_cast<size_t>(stanceLegs[0]) + 2 * static_cast<size_t>(stanceLegs[3
 	- 预计算
 - 设置Rollout
 - 初始化
+
+> Note: 在bipednterface里，等式约束为：零力约束+`零力矩约束`+`零空间速度约束`+NormalVelocityConstraint.没有考虑摩擦锥约束以及滚转角约束。
 ## QA
 不明白这里三次多项式系数是如何推导的：
 ```cpp
@@ -81,6 +83,12 @@ CubicSpline::CubicSpline(Node start, Node end) {
   c3_ = dc3_ * dt_ - 2.0 * dp;
 }
 ```
-# 0402
+
+# Step2-Implement
+## 0402
 - [ ] add 8 points
+	- [ ] 修改contactNames6DoF为3DoF
+		- [x] setupOptimalConrolProblem
+		- [ ] initializeInputCostWeight
+		- [ ] loadModelSettings
 - [ ] test stand phase
