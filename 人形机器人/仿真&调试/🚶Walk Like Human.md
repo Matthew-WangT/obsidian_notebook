@@ -92,7 +92,9 @@ CubicSpline::CubicSpline(Node start, Node end) {
 		- [x] initializeInputCostWeight
 		- [x] loadModelSettings
 		- [x] 修改配置文件中R矩阵维度
-		- [ ] 改mode相关
+		- [x] 改mode相关
 			- [x] modeNumber2StanceLeg
 			- [x] stanceLeg2ModeNumber
+		- [ ] Dummynode
+			- [ ] publisher轨迹
 - [ ] test stand phase
