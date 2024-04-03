@@ -37,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
+                "file": "人形机器人/仿真&调试/🚶Walk Like Human.md",
                 "mode": "source",
                 "source": false
               }
@@ -56,7 +56,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -123,7 +123,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "人形机器人/源码阅读/代码风格.md",
+                "file": "人形机器人/仿真&调试/🚶Walk Like Human.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -140,7 +140,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "人形机器人/源码阅读/代码风格.md",
+                "file": "人形机器人/仿真&调试/🚶Walk Like Human.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -163,7 +163,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/源码阅读/代码风格.md"
+                "file": "人形机器人/仿真&调试/🚶Walk Like Human.md"
               }
             }
           }
@@ -185,12 +185,12 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "5750d0a0ba74b54a",
+  "active": "f79608d5f8a62678",
   "lastOpenFiles": [
     "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
+    "人形机器人/文献阅读/🐕‍🦺【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation.md",
     "人形机器人/源码阅读/代码风格.md",
     "人形机器人/仿真&调试/🚶Walk Like Human.md",
-    "人形机器人/文献阅读/🐕‍🦺【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation.md",
     "人形机器人/源码阅读/🌟OCS2源码阅读.md",
     "人形机器人/工具/pinocchio概念.md",
     "人形机器人/pic/equation-constraint.png",
