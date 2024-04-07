@@ -98,3 +98,6 @@ CubicSpline::CubicSpline(Node start, Node end) {
 		- [ ] Dummynode
 			- [ ] publisher轨迹
 - [ ] test stand phase
+## 0407
+- [ ] Dummynode
+	- [ ] publisher轨迹
