@@ -104,3 +104,12 @@ CubicSpline::CubicSpline(Node start, Node end) {
 
 - [ ] Dummynode
 	- [ ] publisher轨迹
+
+- input的dim：
+	- ec4539f15996d647aca1573def5ce68e734101af：24
+
+| commit                                   | inputDim |
+| ---------------------------------------- | -------- |
+| ec4539f15996d647aca1573def5ce68e734101af | 24       |
+| 213cdd7d70e04152808345b5d68f8c4f9da27c6a | 24       |
+|                                          |          |
