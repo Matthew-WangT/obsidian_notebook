@@ -99,5 +99,8 @@ CubicSpline::CubicSpline(Node start, Node end) {
 			- [ ] publisher轨迹
 - [ ] test stand phase
 ## 0407
+- Humanoid的mpc用的是SQP方法
+
+
 - [ ] Dummynode
 	- [ ] publisher轨迹
