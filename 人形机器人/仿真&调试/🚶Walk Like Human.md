@@ -116,4 +116,5 @@ CubicSpline::CubicSpline(Node start, Node end) {
 | dev/mpc-8cp                              | 36                   |
 |                                          |                      |
 # 0408
-之前写的8点接触有问题，于是在humanoid这个库的基础上先尝试实现4点接触的dummyloop。运行后显示段错误，发现是wbc在`0c8e368a0f3b55d72847efea1b4786fb440450ff`这个commit之后改为了8点接触的wbc，使用同一个inteface的话input的维度对不上，于是回退版本，但运行mpc后（在task.info里打开若干debug的flag）显示rank不对，将mpc从ddp换为sqp后，mpc不再报错，但是dummynode报段错误。
+## 排查4点接触mpc-dummyloop错误：
+之前写的8点接触有问题，于是在humanoid这个库的基础上先尝试实现4点接触的dummyloop。运行后显示段错误，发现是wbc在`0c8e368a0f3b55d72847efea1b4786fb440450ff`这个commit之后改为了8点接触的wbc，使用同一个inteface的话input的维度对不上，于是回退版本，但运行mpc后（在task.info里打开若干debug的flag）显示rank不对，将mpc从ddp换为sqp后，mpc不再报错，但是dummynode报段错误，dummynode替换为huamnoid_controller后可以正常运行，说明仅仅是dummynode有误。去除可视化部分，dummy_node正常。
