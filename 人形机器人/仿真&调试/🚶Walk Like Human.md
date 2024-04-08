@@ -108,8 +108,10 @@ CubicSpline::CubicSpline(Node start, Node end) {
 - input的dim：
 	- ec4539f15996d647aca1573def5ce68e734101af：24
 
-| commit                                   | inputDim |
-| ---------------------------------------- | -------- |
-| ec4539f15996d647aca1573def5ce68e734101af | 24       |
-| 213cdd7d70e04152808345b5d68f8c4f9da27c6a | 24       |
-|                                          |          |
+| commit                                   | inputDim             |
+| ---------------------------------------- | -------------------- |
+| ec4539f15996d647aca1573def5ce68e734101af | 24                   |
+| 213cdd7d70e04152808345b5d68f8c4f9da27c6a | 24                   |
+| 21e82f589319908fc3fac3f92fbcacbd7ea37b18 | 36(cheat controller) |
+| dev/mpc-8cp                              | 36                   |
+|                                          |                      |
