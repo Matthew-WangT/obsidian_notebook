@@ -97,6 +97,8 @@ CubicSpline::CubicSpline(Node start, Node end) {
 			- [x] stanceLeg2ModeNumber
 		- [ ] Dummynode
 			- [ ] publisher轨迹
+	- [ ] swingTrajectory
+		- [ ] 初始化numFeet为8
 - [ ] test stand phase
 ## 0407
 - Humanoid的mpc用的是SQP方法
@@ -116,5 +118,15 @@ CubicSpline::CubicSpline(Node start, Node end) {
 | dev/mpc-8cp                              | 36                   |
 |                                          |                      |
 # 0408
+- 目标：实现8点接触mpc-dummyloop正常运行
+- 现状：已实现8点接触的mpc-dummyloop，但是报错
+- 手段：先实现4点接触的mpc-dummyloop，在该基础上实现8点接触
 ## 排查4点接触mpc-dummyloop错误：
-之前写的8点接触有问题，于是在humanoid这个库的基础上先尝试实现4点接触的dummyloop。运行后显示段错误，发现是wbc在`0c8e368a0f3b55d72847efea1b4786fb440450ff`这个commit之后改为了8点接触的wbc，使用同一个inteface的话input的维度对不上，于是回退版本，但运行mpc后（在task.info里打开若干debug的flag）显示rank不对，将mpc从ddp换为sqp后，mpc不再报错，但是dummynode报段错误，dummynode替换为huamnoid_controller后可以正常运行，说明仅仅是dummynode有误。去除可视化部分，dummy_node正常。
+之前写的8点接触有问题，于是在humanoid这个库的基础上先尝试实现4点接触的dummyloop。运行后显示段错误，发现是wbc在`0c8e368a0f3b55d72847efea1b4786fb440450ff`这个commit之后改为了8点接触的wbc，使用同一个inteface的话input的维度对不上，于是回退版本，但运行mpc后（经王飙提醒在task.info里打开若干debug的flag）显示rank不对，将mpc从ddp换为sqp后，mpc不再报错【暂时没有细究原因】，但是dummynode报段错误，dummynode替换为huamnoid_controller后可以正常运行，说明仅仅是dummynode有误。去除可视化部分，dummy_node正常。经排查，是传入的PinocchioEndEffectorKinematics在初始化时错误传入了6dof的接触点名，修改后一切正常。
+## 在4点基础上做8点接触
+查出是在下面这块代码报错：
+```cpp
+eeNormalVelConConfigs_[i] = eeNormalVelConConfig(i);
+```
+追溯：eeNormalVelConConfig`->`swingTrajectoryPlanner::getZvelocityConstraint`->`
+最后发现是swingTrajectoryPlanner初始化时，里报错
