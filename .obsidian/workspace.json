@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/文献阅读/👣步态分析.md",
+                "file": "人形机器人/源码阅读/🕴代码风格.md",
                 "mode": "source",
                 "source": false
               }
@@ -25,7 +25,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/仿真&调试/🚶Walk Like Human.md",
+                "file": "人形机器人/文献阅读/👣步态分析.md",
                 "mode": "source",
                 "source": false
               }
@@ -55,7 +55,8 @@
               }
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -182,17 +183,19 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "78ef60988566f31c",
+  "active": "5750d0a0ba74b54a",
   "lastOpenFiles": [
-    "人形机器人/pic/站立期.png",
+    "人形机器人/仿真&调试/🚶Walk Like Human.md",
+    "人形机器人/仿真&调试/调试.md",
+    "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
     "人形机器人/文献阅读/👣步态分析.md",
+    "Tricks/Some Scripts.md",
+    "人形机器人/源码阅读/🕴代码风格.md",
+    "人形机器人/pic/站立期.png",
     "人形机器人/文献阅读/A Unified MPC Framework.md",
     "人形机器人/文献阅读/Zero Dynamics, Pendulum Models, and Angular Momentum in Feedback Control of Bipedal Locomotion.md",
     "人形机器人/文献阅读/ToLearn List.md",
     "人形机器人/pic/GaitComMove.png",
-    "人形机器人/仿真&调试/🚶Walk Like Human.md",
-    "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
-    "人形机器人/源码阅读/代码风格.md",
     "人形机器人/文献阅读/🐕‍🦺【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation.md",
     "人形机器人/文献阅读/ocs2_Crocoddyl 代码调研.md",
     "人形机器人/源码阅读/🌟OCS2源码阅读.md",
@@ -201,7 +204,6 @@
     "人形机器人/pic/AboutWalking.png",
     "人形机器人/pic/GaitCycle.png",
     "人形机器人/未命名",
-    "Tricks/Some Scripts.md",
     "Tricks/linux&ROS.md",
     "基础知识/📓定理、算法推导与证明.md",
     "基础知识/矩阵计算/矩阵分解.md",

@@ -130,3 +130,6 @@ eeNormalVelConConfigs_[i] = eeNormalVelConConfig(i);
 ```
 追溯：eeNormalVelConConfig`->`swingTrajectoryPlanner::getZvelocityConstraint`->`feetHeightTrajectories_\[leg\]\[index\].velocity(time)当leg=4时报错，推测`eetHeightTrajectories_`的大小为4，访问越界导致段错误。
 最后发现是在`HumanoidInterface`里swingTrajectoryPlanner初始化时，`numFeet_`被（手动）设置为了4。修改后8点mpc-dummyloop一切正常。
+
+# 0409-步态设计
+[[👣步态分析]]
