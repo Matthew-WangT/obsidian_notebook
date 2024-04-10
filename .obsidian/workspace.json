@@ -174,8 +174,9 @@
   },
   "active": "f79608d5f8a62678",
   "lastOpenFiles": [
-    "Tricks/Some Scripts.md",
     "人形机器人/文献阅读/👣步态分析.md",
+    "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
+    "Tricks/Some Scripts.md",
     "人形机器人/源码阅读/🕴代码风格.md",
     "人形机器人/pic/设计步态序列.jpg",
     "人形机器人/pic/站立期.png",
@@ -189,7 +190,6 @@
     "人形机器人/pic/GaitCycle.png",
     "人形机器人/仿真&调试/🚶Walk Like Human.md",
     "人形机器人/未命名",
-    "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
     "Tricks/linux&ROS.md",
     "人形机器人/源码阅读/代码风格.md",
     "基础知识/📓定理、算法推导与证明.md",
