@@ -43,8 +43,7 @@
               }
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -110,7 +109,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "人形机器人/仿真&调试/🚶Walk Like Human.md",
+                "file": "人形机器人/文献阅读/👣步态分析.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -127,7 +126,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "人形机器人/仿真&调试/🚶Walk Like Human.md",
+                "file": "人形机器人/文献阅读/👣步态分析.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -150,7 +149,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/仿真&调试/🚶Walk Like Human.md"
+                "file": "人形机器人/文献阅读/👣步态分析.md"
               }
             }
           }
@@ -172,8 +171,9 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "f79608d5f8a62678",
+  "active": "78ef60988566f31c",
   "lastOpenFiles": [
+    "人形机器人/仿真&调试/🚶Walk Like Human.md",
     "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
     "人形机器人/文献阅读/👣步态分析.md",
     "人形机器人/源码阅读/🏂WBC.md",
@@ -190,7 +190,6 @@
     "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
     "人形机器人/pic/AboutWalking.png",
     "人形机器人/pic/GaitCycle.png",
-    "人形机器人/仿真&调试/🚶Walk Like Human.md",
     "人形机器人/未命名",
     "Tricks/linux&ROS.md",
     "人形机器人/源码阅读/代码风格.md",
