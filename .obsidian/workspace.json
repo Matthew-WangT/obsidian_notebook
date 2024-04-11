@@ -43,7 +43,8 @@
               }
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -109,7 +110,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "人形机器人/文献阅读/👣步态分析.md",
+                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -126,7 +127,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "人形机器人/文献阅读/👣步态分析.md",
+                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -149,7 +150,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/文献阅读/👣步态分析.md"
+                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md"
               }
             }
           }
@@ -171,11 +172,11 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "78ef60988566f31c",
+  "active": "83f1527b6a8478ce",
   "lastOpenFiles": [
+    "人形机器人/文献阅读/👣步态分析.md",
     "人形机器人/仿真&调试/🚶Walk Like Human.md",
     "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
-    "人形机器人/文献阅读/👣步态分析.md",
     "人形机器人/源码阅读/🏂WBC.md",
     "人形机器人/源码阅读/🕴代码风格.md",
     "人形机器人/工具/pinocchio概念.md",
