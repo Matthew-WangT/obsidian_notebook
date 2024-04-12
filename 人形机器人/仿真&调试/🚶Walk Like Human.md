@@ -138,4 +138,6 @@ eeNormalVelConConfigs_[i] = eeNormalVelConConfig(i);
 - 修复站立wbc成本项
 - 修复mpc中初值问题
 - 发现mpc的$Q_{base\_\theta\_y}$改小之后机器人会往后仰
-- 
+
+# 0412-查bug
+- mpc本身预测的就会振荡，周期在1.5-1.6s左右

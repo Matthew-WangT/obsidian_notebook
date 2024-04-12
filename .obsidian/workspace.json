@@ -44,7 +44,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -110,7 +110,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
+                "file": "人形机器人/仿真&调试/🚶Walk Like Human.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -127,7 +127,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
+                "file": "人形机器人/仿真&调试/🚶Walk Like Human.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -150,7 +150,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md"
+                "file": "人形机器人/仿真&调试/🚶Walk Like Human.md"
               }
             }
           }
@@ -172,7 +172,7 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "83f1527b6a8478ce",
+  "active": "f79608d5f8a62678",
   "lastOpenFiles": [
     "人形机器人/文献阅读/👣步态分析.md",
     "人形机器人/仿真&调试/🚶Walk Like Human.md",
