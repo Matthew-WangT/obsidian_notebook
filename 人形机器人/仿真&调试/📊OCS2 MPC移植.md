@@ -186,3 +186,4 @@ ros版本mpc的话题通信，使用了回调队列的指针。**Callback 函数
 - [ ] 对比并确认`mpc_policy`的数据含义一致性。（维度应该是一致的）
 
 # 子任务
+[[🚶Walk Like Human]]

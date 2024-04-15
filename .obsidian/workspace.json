@@ -20,7 +20,7 @@
             }
           },
           {
-            "id": "f79608d5f8a62678",
+            "id": "83f1527b6a8478ce",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -32,19 +32,19 @@
             }
           },
           {
-            "id": "83f1527b6a8478ce",
+            "id": "524af5545f93ec3d",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
+                "file": "基础知识/矩阵计算/矩阵求导.md",
                 "mode": "source",
                 "source": false
               }
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -73,7 +73,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#SwingTrajectoryPlanner",
+                "query": "rosdep",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -110,7 +110,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
+                "file": "基础知识/矩阵计算/矩阵求导.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -127,7 +127,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
+                "file": "基础知识/矩阵计算/矩阵求导.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -150,7 +150,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md"
+                "file": "基础知识/矩阵计算/矩阵求导.md"
               }
             }
           }
@@ -172,12 +172,16 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "f79608d5f8a62678",
+  "active": "524af5545f93ec3d",
   "lastOpenFiles": [
+    "基础知识/pic/vector-by-vetor.png",
+    "基础知识/矩阵计算/矩阵求导.md",
+    "Tricks/linux&ROS.md",
+    "基础知识/矩阵计算/矩阵分解.md",
+    "人形机器人/文献阅读/👣步态分析.md",
+    "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
     "人形机器人/仿真&调试/🚶Walk Like Human.md",
     "人形机器人/文献阅读/🐕‍🦺【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation.md",
-    "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
-    "人形机器人/文献阅读/👣步态分析.md",
     "人形机器人/源码阅读/🏂WBC.md",
     "人形机器人/源码阅读/🕴代码风格.md",
     "人形机器人/工具/pinocchio概念.md",
@@ -192,10 +196,8 @@
     "人形机器人/pic/AboutWalking.png",
     "人形机器人/pic/GaitCycle.png",
     "人形机器人/未命名",
-    "Tricks/linux&ROS.md",
     "人形机器人/源码阅读/代码风格.md",
     "基础知识/📓定理、算法推导与证明.md",
-    "基础知识/矩阵计算/矩阵分解.md",
     "人形机器人/工具/some API in drake.md",
     "Pasted image 20240408113007.png",
     "人形机器人/pic/equation-constraint.png",
@@ -206,11 +208,8 @@
     "Tricks/git相关.md",
     "首次打开虚拟机必读操作步骤.md",
     "人形机器人/仿真&调试/人形机器人库安装.md",
-    "人形机器人/仿真&调试/新机器人调试流程.md",
-    "运动规划学习/FastPlanner.md",
     "人形机器人/仿真&调试/pic/ocs2_ros_rqt.png",
     "人形机器人/仿真&调试/pic/dynamixel_1.png",
-    "人形机器人/仿真&调试/pic/dynamixel_2.png",
     "人形机器人/仿真&调试/pic",
     "基础知识/矩阵计算",
     "运动规划学习/optimal-control-lecture-notes/figs",
