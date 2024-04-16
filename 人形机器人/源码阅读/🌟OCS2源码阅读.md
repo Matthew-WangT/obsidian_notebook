@@ -146,4 +146,56 @@ penalty(t, x, u) = \sum_{i=1}^{M} p(t, h_i(x, u))
 $$
 标量罚函数$p()$及其导数由用户提供。该类使用链式法则来计算约束罚函数的二阶近似。如果没有提供约束的二阶近似，它使用高斯-牛顿近似技术，该技术仅依赖一阶近似。
 一般来说，惩罚函数可以是时间的函数。
-工具箱提供了一些常用的惩罚函数，如松弛障碍(Relaxed-Barrier)和平方铰链(Squared-Hinge)罚函数。
+工具箱提供了一些常用的惩罚函数，如松弛障碍(Relaxed-Barrier)和铰链损失(Squared-Hinge)罚函数。
+## RelaxedBarrierPenalty(RBF)
+ * Implements the relaxed barrier function for a single inequality constraint $h \geq 0$
+ $$
+ p(h)=\left\lbrace
+                \begin{array}{ll}
+                  -\mu \ln(h) & if \quad  h > \delta, \\
+                  -\mu \ln(\delta) + \mu \frac{1}{2} \left( \left( \frac{h-2\delta}{\delta} \right)^2 - 1 \right) & otherwise,
+                \end{array}
+              \right.
+$$
+ - where $\mu \geq 0$, and$\delta \geq 0$ are user defined parameters.
+## QuadraticPenalty
+* Implements the penalty for a single equality constraint $h = 0$. This leads to the following:
+
+$$
+L_{A} = \frac{\mu}{2} h^2.
+$$ 
+- where $\mu$ is the scale.
+
+## DoubleSidedPenalty
+Implements the double sided inequality $l \leq h \leq u$ with a given penalty function $p()$.
+$$
+p_{box}(h) = p(h - l) + p(u - h)
+$$
+## SmoothAbsolutePenalty
+Implements the smooth-absolute function for a single equality constraint $h = 0$
+$$
+p(h) = \mu \sqrt{h^2 + \delta^2}.
+$$
+* where $\mu > 0$, and $\delta > 0$ are scale and relaxation parameters respectively. Note that
+
+* $\delta$ defines the error bound between the absolute function and its approximation:
+$$
+| x - \sqrt{(h^2 + \delta^2)} | \leq \delta, \quad \forall x \in R
+$$
+## SquaredHingePenalty
+* Implements the squared-hinge function for a single inequality constraint $h \geq 0$
+$$
+p(h)=\left\lbrace
+
+ \begin{array}{ll}
+
+ \frac{\mu}{2} (h - \delta)^2 & if \quad h < \delta, \\
+
+ 0 & otherwise,
+
+ \end{array}
+
+ \right.
+$$
+
+* where $\mu > 0$, and$\delta \in R$ are user defined parameters.
