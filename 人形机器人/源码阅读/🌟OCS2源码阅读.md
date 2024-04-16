@@ -135,3 +135,15 @@ struct VectorFunctionLinearApproximation {
 ## PinocchioCentroidalDynamicsAD.cpp
 
 # 接口
+# 约束
+## StateInputSoftConstraint
+对状态输入约束项实施成本惩罚
+$$
+ h_i(x, u) \quad \forall i \in [1,..,M]
+$$
+$$
+penalty(t, x, u) = \sum_{i=1}^{M} p(t, h_i(x, u))
+$$
+标量罚函数$p()$及其导数由用户提供。该类使用链式法则来计算约束罚函数的二阶近似。如果没有提供约束的二阶近似，它使用高斯-牛顿近似技术，该技术仅依赖一阶近似。
+一般来说，惩罚函数可以是时间的函数。
+工具箱提供了一些常用的惩罚函数，如松弛障碍(Relaxed-Barrier)和平方铰链(Squared-Hinge)罚函数。

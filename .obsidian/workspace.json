@@ -23,9 +23,17 @@
             "id": "83f1527b6a8478ce",
             "type": "leaf",
             "state": {
+              "type": "graph",
+              "state": {}
+            }
+          },
+          {
+            "id": "b7779a7e89674bc5",
+            "type": "leaf",
+            "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/工具/OCS2学习.md",
+                "file": "人形机器人/源码阅读/🌟OCS2源码阅读.md",
                 "mode": "source",
                 "source": false
               }
@@ -110,7 +118,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "人形机器人/工具/OCS2学习.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -127,7 +134,6 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "人形机器人/工具/OCS2学习.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -149,9 +155,7 @@
             "type": "leaf",
             "state": {
               "type": "outline",
-              "state": {
-                "file": "人形机器人/工具/OCS2学习.md"
-              }
+              "state": {}
             }
           }
         ],
@@ -159,8 +163,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -174,10 +177,11 @@
   },
   "active": "83f1527b6a8478ce",
   "lastOpenFiles": [
+    "人形机器人/工具/OCS2学习.md",
+    "人形机器人/源码阅读/🌟OCS2源码阅读.md",
     "人形机器人/工具/drake课程学习.md",
     "人形机器人/源码阅读/🏂WBC.md",
     "人形机器人/仿真&调试/🚶Walk Like Human.md",
-    "人形机器人/工具/OCS2学习.md",
     "理论学习/机器人学中的优化.md",
     "理论学习/⛳动力学.md",
     "人形机器人/文献阅读/👣步态分析.md",
@@ -189,7 +193,6 @@
     "人形机器人/文献阅读/🐕‍🦺【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation.md",
     "人形机器人/源码阅读/🕴代码风格.md",
     "人形机器人/工具/pinocchio概念.md",
-    "人形机器人/源码阅读/🌟OCS2源码阅读.md",
     "Tricks/Some Scripts.md",
     "人形机器人/pic/设计步态序列.jpg",
     "人形机器人/pic/站立期.png",

@@ -36,7 +36,7 @@ OC2提供的求解器：
 最优问题的离散中间点Hession矩阵的求和矩阵必须是正定的。其次，除了PISOC求解器，所有状态的Hession矩阵的求和矩阵必须是半正定的。OCS2提供StateInputCostGaussNewtonAd类采用高斯-牛顿近似法形成正定Hessian。
 ### 2.2约束Constraints
 - 对应函数文件ocs2_core/constraint。 
-- 约束函数项目应该继承StateConstraint和StateInputConstraint 两个基类，且应该提供约束数值和其线性/二次逼近函数。对于复杂函数（难以求解微分逼近）可使用ConstraintCppAd 和StateInputConstraintCppAd两个自动微分派生类，只需要提供约束数值。 
+- 约束函数项目应该继承StateConstraint和StateInputConstraint[[🌟OCS2源码阅读#StateInputSoftConstraint]] 两个基类，且应该提供约束数值和其线性/二次逼近函数。对于复杂函数（难以求解微分逼近）可使用ConstraintCppAd 和StateInputConstraintCppAd两个自动微分派生类，只需要提供约束数值。 
 - 简单示例LinearStateConstraint 和 LinearStateInputConstraint。 
 #### A）软约束Soft Constraints 
 - 软约束采用基于惩罚方法，用户自己定义惩罚函数（对应函数文件ocs2_core/soft_contraint/penalts）。约束函数项目应该继承StateSoftConstraint 和StateInputSoftConstraint 两个基类，提供约束项和惩罚函数形成一个成本函数。 
