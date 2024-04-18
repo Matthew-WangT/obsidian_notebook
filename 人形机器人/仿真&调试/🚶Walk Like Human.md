@@ -148,3 +148,8 @@ eeNormalVelConConfigs_[i] = eeNormalVelConConfig(i);
 <option impratio="30" />
 ```
 该属性确定椭圆摩擦锥的摩擦与法向约束阻抗之比。 solimp 的设置确定所有接触尺寸的单个阻抗值，然后由该属性进行调制。设置大于 1 会导致摩擦力比法向力“更硬”，具有防止滑动的一般效果，而不增加实际摩擦系数。对于金字塔摩擦锥，情况更为复杂，因为金字塔近似在每个基向量内混合了法向维度和摩擦维度；但该属性的整体效果在性质上是相似的。
+
+friction: real(3), “1 0.005 0.0001”
+
+Contact friction parameters for dynamically generated contact pairs. The first number is the **sliding friction**, acting along both axes of the tangent plane. The second number is the torsional friction, acting around the contact normal. The third number is the rolling friction, acting around both axes of the tangent plane. The friction parameters for the contact pair are combined depending on the solmix and priority attributes, as explained in [Contact parameters](https://mujoco.readthedocs.io/en/latest/modeling.html#ccontact).
+
