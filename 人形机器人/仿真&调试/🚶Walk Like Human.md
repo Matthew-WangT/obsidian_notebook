@@ -153,3 +153,7 @@ friction: real(3), “1 0.005 0.0001”
 
 Contact friction parameters for dynamically generated contact pairs. The first number is the **sliding friction**, acting along both axes of the tangent plane. The second number is the torsional friction, acting around the contact normal. The third number is the rolling friction, acting around both axes of the tangent plane. The friction parameters for the contact pair are combined depending on the solmix and priority attributes, as explained in [Contact parameters](https://mujoco.readthedocs.io/en/latest/modeling.html#ccontact).
 
+# 0420-实物测试准备
+- [ ] 实物上测试ocs2：ocs2直接接入原kuavo，待补充
+- [ ] 实物上测试ocs2+新wbc：接入kuavo，kuavo控制硬件，业已完备
+- [ ] 带双足支撑相的步态：优化控制效果

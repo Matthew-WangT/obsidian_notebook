@@ -88,7 +88,7 @@ sudo apt-get install wget git zsh -y
 wget https://gitee.com/matthew1757405148/my_scripts/raw/master/install_zsh/install.sh
 bash ./install.sh
 
-# 进入
+# 进入zsh
 export ZSH_CUSTOM=$ZSH_CUSTOM
 git clone https://gitee.com/hailin_cool/zsh-autosuggestions.git $ZSH_CUSTOM/plugins/zsh-autosuggestions
 git clone https://gitee.com/Annihilater/zsh-syntax-highlighting.git $ZSH_CUSTOM/plugins/zsh-syntax-highlighting
