@@ -187,3 +187,17 @@ ros版本mpc的话题通信，使用了回调队列的指针。**Callback 函数
 
 # 子任务
 [[🚶Walk Like Human]]
+
+## docker
+
+```bash
+CATKIN_WS=$HOME/kuavo_ws
+mkdir -p $CATKIN_WS/src && cd $CATKIN_WS
+docker run --privileged -it -e DISPLAY=$DISPLAY \
+-v /tmp/.X11-unix:/tmp/.X11-unix \
+-v /etc:/etc \
+--mount type=bind,source=$CATKIN_WS,target=/root/kuavo_ws \
+--workdir /root/kuavo_ws \
+--name kuavo_mpc_wbc \
+kuavo_mpc_wbc_img:0.2 /bin/zsh
+```
