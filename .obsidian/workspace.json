@@ -49,7 +49,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
+                "file": "Tricks/Some Scripts.md",
                 "mode": "source",
                 "source": false
               }
@@ -85,7 +85,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "xb",
+                "query": "zsh",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -102,8 +102,7 @@
               "state": {}
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -123,7 +122,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
+                "file": "Tricks/Some Scripts.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -140,7 +139,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
+                "file": "Tricks/Some Scripts.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -163,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md"
+                "file": "Tricks/Some Scripts.md"
               }
             }
           }
@@ -184,13 +183,13 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "18a2952f279fa77d",
+  "active": "524af5545f93ec3d",
   "lastOpenFiles": [
-    "Tricks/Some Scripts.md",
-    "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
-    "Tricks/docker相关.md",
     "Tricks/linux&ROS.md",
+    "Tricks/Some Scripts.md",
+    "Tricks/docker相关.md",
     "人形机器人/仿真&调试/🚶Walk Like Human.md",
+    "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
     "人形机器人/工具/OCS2学习.md",
     "Tricks/git相关.md",
     "人形机器人/源码阅读/🏂WBC.md",
