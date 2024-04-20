@@ -85,7 +85,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "ccache",
+                "query": "xb",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -102,7 +102,8 @@
               "state": {}
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -183,7 +184,7 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "524af5545f93ec3d",
+  "active": "18a2952f279fa77d",
   "lastOpenFiles": [
     "Tricks/Some Scripts.md",
     "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
