@@ -49,7 +49,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Tricks/Some Scripts.md",
+                "file": "人形机器人/文献阅读/🐕‍🦺【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation.md",
                 "mode": "source",
                 "source": false
               }
@@ -61,14 +61,14 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Tricks/docker相关.md",
+                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
                 "mode": "source",
                 "source": false
               }
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -114,8 +114,7 @@
               "state": {}
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -135,7 +134,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Tricks/docker相关.md",
+                "file": "人形机器人/文献阅读/🐕‍🦺【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -152,7 +151,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Tricks/docker相关.md",
+                "file": "人形机器人/文献阅读/🐕‍🦺【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -175,7 +174,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Tricks/docker相关.md"
+                "file": "人形机器人/文献阅读/🐕‍🦺【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation.md"
               }
             }
           }
@@ -196,30 +195,30 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "b534367fdcde0ae7",
+  "active": "524af5545f93ec3d",
   "lastOpenFiles": [
+    "Tricks/git相关.md",
+    "人形机器人/文献阅读/🐕‍🦺【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation.md",
+    "理论学习/⛳动力学.md",
+    "人形机器人/工具/pinocchio概念.md",
+    "人形机器人/仿真&调试/🚶Walk Like Human.md",
+    "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
+    "人形机器人/工具/OCS2学习.md",
+    "人形机器人/源码阅读/🌟OCS2源码阅读.md",
     "Tricks/Some Scripts.md",
+    "Tricks/docker相关.md",
     "人形机器人/仿真&调试/新机器人调试流程.md",
     "人形机器人/仿真&调试/状态估计调试寄录.md",
     "人形机器人/源码阅读/新库编写注意事项.md",
     "人形机器人/源码阅读/🏂WBC.md",
     "人形机器人/源码阅读/🕴代码风格.md",
     "Tricks/linux&ROS.md",
-    "Tricks/docker相关.md",
-    "人形机器人/仿真&调试/🚶Walk Like Human.md",
-    "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
-    "人形机器人/工具/OCS2学习.md",
-    "Tricks/git相关.md",
-    "人形机器人/源码阅读/🌟OCS2源码阅读.md",
-    "人形机器人/工具/pinocchio概念.md",
     "人形机器人/文献阅读/👣步态分析.md",
     "基础知识/矩阵计算/矩阵求导.md",
     "人形机器人/工具/drake课程学习.md",
     "理论学习/机器人学中的优化.md",
-    "理论学习/⛳动力学.md",
     "基础知识/pic/vector-by-vetor.png",
     "基础知识/矩阵计算/矩阵分解.md",
-    "人形机器人/文献阅读/🐕‍🦺【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation.md",
     "人形机器人/pic/设计步态序列.jpg",
     "人形机器人/pic/站立期.png",
     "人形机器人/pic/GaitComMove.png",

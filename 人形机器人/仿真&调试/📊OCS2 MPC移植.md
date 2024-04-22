@@ -196,8 +196,42 @@ mkdir -p $CATKIN_WS/src && cd $CATKIN_WS
 docker run --privileged -it -e DISPLAY=$DISPLAY \
 -v /tmp/.X11-unix:/tmp/.X11-unix \
 -v /etc:/etc \
+-v /dev/input:/dev/input \
 --mount type=bind,source=$CATKIN_WS,target=/root/kuavo_ws \
 --workdir /root/kuavo_ws \
 --name kuavo_mpc_wbc \
 kuavo_mpc_wbc_img:0.2 /bin/zsh
+```
+
+~/.zshrc
+```bash
+export LANG='en_US.UTF-8'
+export LANGUAGE='en_US:en'
+export LC_ALL='en_US.UTF-8'
+export TERM=xterm
+
+##### Zsh/Oh-my-Zsh Configuration
+export ZSH="/root/.oh-my-zsh"
+
+ZSH_THEME="ys"
+plugins=(git zsh-syntax-highlighting zsh-autosuggestions )
+
+
+source $ZSH/oh-my-zsh.sh
+
+export ROBOT_VERSION=33
+export PATH="/opt/drake/bin${PATH:+:${PATH}}"
+export PYTHONPATH="/opt/drake/lib/python$(python3 -c 'import sys; print("{0}.{1}".format(*sys.version_info))')/site-packages${PYTHONPATH:+:${PYTHONPATH}}"
+export LD_LIBRARY_PATH=/root/.mujoco/mujoco210/bin
+export PATH=$LD_LIBRARY_PATH:$PATH
+export LD_PRELOAD=/usr/lib/x86_64-linux-gnu/libGLEW.so
+
+# ccache
+export CC="ccache gcc"
+export CXX="ccache g++"
+
+# ros
+source /opt/ros/noetic/setup.zsh
+# kuavo_ws
+source /root/kuavo_ws/devel/setup.zsh
 ```
