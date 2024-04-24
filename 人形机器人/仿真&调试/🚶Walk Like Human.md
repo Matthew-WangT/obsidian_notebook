@@ -157,3 +157,10 @@ Contact friction parameters for dynamically generated contact pairs. The first n
 - [ ] 实物上测试ocs2：ocs2直接接入原kuavo，待补充
 - [ ] 实物上测试ocs2+新wbc：接入kuavo，kuavo控制硬件，业已完备
 - [ ] 带双足支撑相的步态：优化控制效果
+
+# 0423-进展
+- 合并可以正常跑mujoco的分支和正常跑drake仿真的分支
+- huamnoid_interface_drake包接入:
+	- 踝关节解算程序
+	- PID参数
+	- 预定义的手臂关节角,整理为KuavoSetting类
