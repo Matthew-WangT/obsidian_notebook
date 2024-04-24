@@ -59,7 +59,7 @@ auto CentroidalModelPinocchioMappingTpl<SCALAR>::getPinocchioJointVelocity(const
 ### getOcs2Jacobian
 功能：Maps pinocchio jacobians dfdq, dfdv to OCS2 jacobians dfdx, dfdu.$f(x,Jq,Jv)\to\left( \frac{df}{dx}, \frac{{df}}{du} \right)$
 流程：详细过程参见推导手记
-- 计算$\frac{{\partial \dot{q}_{j}}}{\partial u}$.[[矩阵求导#向量对向量求导]]
+- 计算$\frac{{\partial \dot{q}_{j}}}{\partial u}$.[[😼矩阵求导#向量对向量求导]]
 - ...
 - 将dHdq映射到机器人质心坐标系下。[[some API in pinocchio#translateForceSet]]
 - ...
