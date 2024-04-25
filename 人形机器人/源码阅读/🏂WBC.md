@@ -56,8 +56,13 @@ For non-equality constrained task, we have $A_{qp} = D,lbA=-\infty, ubA=f$
   
 The stacking of tasks is defined as the concatenation of the matrices $A$, $b$, $D$, and $f$. Once multiple tasks are stacked, the parameters of the QP problem are obtained using the aforementioned formula. The qpOASES solver is then used to solve the problem.
 
-# 改进
-由于质心雅阁比的时间倒数很难确认，所以我们使用质心动量
+# 质心Task改进
+## 方案
+改进有两种方案：
+1. 补齐质心（加速度）task缺失的高阶项($\dot{J}\dot{q}$)
+2. 用质心动量task来替代质心加速度task
+由于暂时没有直接找到pinocchio中质心雅可比时间导数计算的可信方法，因此我暂时采用方案2，后续可以考虑直接计算质心雅可比（还在调研中）。
+## 理论推导：
 质心动量的公式如下：
 $$
 h_{G}=A_{G}(q)\dot{q}
@@ -82,3 +87,7 @@ $$
 其中，$\dot{h}_{G}^{*}$根据mpc给出的input来计算（本质上是机器人受到的合外力/力矩），$h_{G}^{*}$为mpc计算得到的质心动量，其余量为测量量，质心动量矩阵（CMM）的时间导数$\dot{A}_{G}(q,\dot{q})$据当前的测量的配置和速度向量计算，在pinocchio中基于dccrba计算。
 
 > Note：需要注意h的归一化问题
+
+## 验证
+- 编写完毕后，仅靠该项机器人会跌倒，但将centroidalModelType换为全质心动力学后,仅靠质心动力学task即可维持机器人正常站立，初步验证了该方法的正确性。
+- 分支：matthew/dev/wbc-add-CM-task

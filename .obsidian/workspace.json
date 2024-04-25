@@ -20,6 +20,30 @@
             }
           },
           {
+            "id": "cb6f98fff5088377",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "人形机器人/源码阅读/🏂WBC.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "6e08f5b322633ed3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "人形机器人/源码阅读/🏂WBC.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
             "id": "83f1527b6a8478ce",
             "type": "leaf",
             "state": {
@@ -80,7 +104,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -207,16 +231,16 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "524af5545f93ec3d",
+  "active": "cb6f98fff5088377",
   "lastOpenFiles": [
-    "人形机器人/源码阅读/🌟OCS2源码阅读.md",
-    "人形机器人/源码阅读/🏂WBC.md",
     "人形机器人/仿真&调试/🚶Walk Like Human.md",
+    "人形机器人/源码阅读/🏂WBC.md",
+    "Tricks/Some Scripts.md",
     "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
+    "人形机器人/源码阅读/🌟OCS2源码阅读.md",
     "人形机器人/工具/some API in pinocchio.md",
     "人形机器人/工具/some API in drake.md",
     "人形机器人/工具/pinocchio概念.md",
-    "Tricks/Some Scripts.md",
     "理论学习/⛳动力学.md",
     "Tricks/git相关.md",
     "人形机器人/文献阅读/🐕‍🦺【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation.md",

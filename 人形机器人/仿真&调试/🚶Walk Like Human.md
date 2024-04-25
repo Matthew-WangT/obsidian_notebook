@@ -171,5 +171,5 @@ Contact friction parameters for dynamically generated contact pairs. The first n
 - 测试mpc线程设置与求解频率的关系，以期找到最合适的设置
 - ![[mpc计算频率.png]]
 - 完善huamnoid_interface_drake包，可以基于此类获得全部参数
-# 0426-
-- [ ] 质心动量task
+# 0426-进展
+- [x] 质心动量task[[🏂WBC#改进]]
