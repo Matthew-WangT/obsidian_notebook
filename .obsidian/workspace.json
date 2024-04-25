@@ -37,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Tricks/git相关.md",
+                "file": "理论学习/⛳动力学.md",
                 "mode": "source",
                 "source": false
               }
@@ -49,7 +49,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/仿真&调试/新机器人调试流程.md",
+                "file": "人形机器人/源码阅读/🏂WBC.md",
                 "mode": "source",
                 "source": false
               }
@@ -61,7 +61,19 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Tricks/Some Scripts.md",
+                "file": "人形机器人/源码阅读/🌟OCS2源码阅读.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "384bc640e5ee7d9b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
                 "mode": "source",
                 "source": false
               }
@@ -97,7 +109,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "zsh",
+                "query": "computeBaseKinematicsFromCentroidalModel",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -134,7 +146,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Tricks/Some Scripts.md",
+                "file": "人形机器人/源码阅读/🌟OCS2源码阅读.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -151,7 +163,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Tricks/Some Scripts.md",
+                "file": "人形机器人/源码阅读/🌟OCS2源码阅读.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -174,7 +186,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Tricks/Some Scripts.md"
+                "file": "人形机器人/源码阅读/🌟OCS2源码阅读.md"
               }
             }
           }
@@ -198,10 +210,19 @@
   "active": "b534367fdcde0ae7",
   "lastOpenFiles": [
     "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
+    "人形机器人/源码阅读/🌟OCS2源码阅读.md",
+    "Tricks/Some Scripts.md",
+    "理论学习/⛳动力学.md",
+    "人形机器人/源码阅读/🏂WBC.md",
+    "人形机器人/工具/some API in pinocchio.md",
+    "Tricks/git相关.md",
+    "人形机器人/仿真&调试/🚶Walk Like Human.md",
+    "人形机器人/文献阅读/🐕‍🦺【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation.md",
+    "人形机器人/文献阅读/👣步态分析.md",
     "人形机器人/仿真&调试/新机器人调试流程.md",
+    "人形机器人/pic/mpc计算频率.png",
     "人形机器人/仿真&调试/调试.md",
     "人形机器人/仿真&调试/人形机器人库安装.md",
-    "人形机器人/仿真&调试/🚶Walk Like Human.md",
     "基础知识/chap16-其它的工具与技术.md",
     "基础知识/chap15-模板.md",
     "基础知识/chap11-泛型算法与Lambda表达式.md",
@@ -213,16 +234,8 @@
     "人形机器人/工具/drake课程学习.md",
     "人形机器人/源码阅读/🕴代码风格.md",
     "人形机器人/工具/pinocchio概念.md",
-    "人形机器人/文献阅读/🐕‍🦺【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation.md",
-    "Tricks/git相关.md",
-    "理论学习/⛳动力学.md",
     "人形机器人/工具/OCS2学习.md",
-    "人形机器人/源码阅读/🌟OCS2源码阅读.md",
-    "Tricks/Some Scripts.md",
     "Tricks/docker相关.md",
-    "人形机器人/仿真&调试/状态估计调试寄录.md",
-    "人形机器人/源码阅读/新库编写注意事项.md",
-    "人形机器人/源码阅读/🏂WBC.md",
     "基础知识/pic/vector-by-vetor.png",
     "人形机器人/pic/设计步态序列.jpg",
     "人形机器人/pic/站立期.png",
@@ -233,7 +246,6 @@
     "Pasted image 20240408113007.png",
     "人形机器人/pic/equation-constraint.png",
     "人形机器人/仿真&调试/pic/ocs2_ros_rqt.png",
-    "人形机器人/仿真&调试/pic/dynamixel_1.png",
     "人形机器人/仿真&调试/pic",
     "基础知识/矩阵计算",
     "运动规划学习/optimal-control-lecture-notes/figs",

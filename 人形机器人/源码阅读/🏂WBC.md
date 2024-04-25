@@ -1,3 +1,4 @@
+#  WBC实现
   WBC only considers the current moment. The WBC optimization task is expressed in the following form according to qpOASES:  
 $$
 
@@ -54,3 +55,33 @@ For equality constrained task, we have $A_{qp} = A,lbA=b, ubA=b$
 For non-equality constrained task, we have $A_{qp} = D,lbA=-\infty, ubA=f$
   
 The stacking of tasks is defined as the concatenation of the matrices $A$, $b$, $D$, and $f$. Once multiple tasks are stacked, the parameters of the QP problem are obtained using the aforementioned formula. The qpOASES solver is then used to solve the problem.
+
+# 改进
+由于质心雅阁比的时间倒数很难确认，所以我们使用质心动量
+质心动量的公式如下：
+$$
+h_{G}=A_{G}(q)\dot{q}
+$$
+对等式两边进行求导，可得：
+$$
+\dot{h}_{G}=A_{G}(q)\ddot{q}+\dot{A}_{G}(q,\dot{q})\dot{q}
+$$
+也即：
+$$
+A_{G}(q)\ddot{q}=\dot{h}_{G} - \dot{A}_{G}(q,\dot{q})\dot{q}
+$$
+其中$\ddot{q}$是优化变量，整理成$\left(A, b, D, f\right)$ 形式，有：
+$$
+\begin{array}{l}
+A=&A_{G}(q) \\
+b=&\dot{h}_{G}^{*}+k_{p}(h_{G}^{*}-h_{G})- \dot{A}_{G}(q,\dot{q})\dot{q} \\
+D=&0 \\
+f=&0
+\end{array}
+$$
+其中，$\dot{h}_{G}^{*}=0$(mpc没有计算质心动量率过来)，$h_{G}^{*}$为mpc计算得到的质心动量，其余量为测量量，质心动量矩阵（CMM）的时间导数$\dot{A}_{G}(q,\dot{q})$据当前的测量的配置和速度向量计算，在pinocchio中基于dccrba计算。
+
+> Note：需要注意h的归一化问题
+
+
+

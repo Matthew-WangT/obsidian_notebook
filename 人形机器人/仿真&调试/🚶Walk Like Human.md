@@ -164,3 +164,12 @@ Contact friction parameters for dynamically generated contact pairs. The first n
 	- 踝关节解算程序
 	- PID参数
 	- 预定义的手臂关节角,整理为KuavoSetting类
+# 0425-进展
+- 调试出一套较为稳定的walk/trot/jump参数，经测试，接触力追踪项不可或缺，否则运动效果较差
+- 经测试，centroidalModelType参数改为0（即全质心动力学）后跳跃效果有显著提高，但行走时效果较差，稳定性降低
+- 上述稳定性问题可能与质心task的错误有关，目前通院方面也在着手修改，主要在于不太清楚在pinocchio中如何计算质心雅可比的时间导数
+- 测试mpc线程设置与求解频率的关系，以期找到最合适的设置
+- ![[mpc计算频率.png]]
+- 完善huamnoid_interface_drake包，可以基于此类获得全部参数
+# 0426-
+- [ ] 质心动量task
