@@ -49,7 +49,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/源码阅读/🏂WBC.md",
+                "file": "人形机器人/仿真&调试/🚶Walk Like Human.md",
                 "mode": "source",
                 "source": false
               }
@@ -73,14 +73,14 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/工具/some API in pinocchio.md",
+                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
                 "mode": "source",
                 "source": false
               }
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -109,7 +109,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "computeBaseKinematicsFromCentroidalModel",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -146,7 +146,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "人形机器人/源码阅读/🏂WBC.md",
+                "file": "人形机器人/源码阅读/🌟OCS2源码阅读.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -163,7 +163,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "人形机器人/源码阅读/🏂WBC.md",
+                "file": "人形机器人/源码阅读/🌟OCS2源码阅读.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -186,7 +186,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/源码阅读/🏂WBC.md"
+                "file": "人形机器人/源码阅读/🌟OCS2源码阅读.md"
               }
             }
           }
@@ -207,18 +207,18 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "524af5545f93ec3d",
+  "active": "b534367fdcde0ae7",
   "lastOpenFiles": [
-    "人形机器人/工具/some API in pinocchio.md",
     "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
+    "人形机器人/源码阅读/🌟OCS2源码阅读.md",
+    "人形机器人/工具/some API in pinocchio.md",
+    "人形机器人/仿真&调试/🚶Walk Like Human.md",
+    "人形机器人/源码阅读/🏂WBC.md",
     "人形机器人/工具/some API in drake.md",
     "人形机器人/工具/pinocchio概念.md",
-    "人形机器人/源码阅读/🌟OCS2源码阅读.md",
     "Tricks/Some Scripts.md",
     "理论学习/⛳动力学.md",
-    "人形机器人/源码阅读/🏂WBC.md",
     "Tricks/git相关.md",
-    "人形机器人/仿真&调试/🚶Walk Like Human.md",
     "人形机器人/文献阅读/🐕‍🦺【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation.md",
     "人形机器人/文献阅读/👣步态分析.md",
     "人形机器人/仿真&调试/新机器人调试流程.md",
