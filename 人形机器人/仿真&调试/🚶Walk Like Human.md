@@ -172,4 +172,20 @@ Contact friction parameters for dynamically generated contact pairs. The first n
 - ![[mpc计算频率.png]]
 - 完善huamnoid_interface_drake包，可以基于此类获得全部参数
 # 0426-进展
-- [x] 质心动量task[[🏂WBC#改进]]
+- [x] 质心动量task[[🏂WBC#质心Task改进]]
+
+# 0427-进展
+
+```bash
+sudo apt install ros-noetic-xacro
+```
+
+# 月小结
+有了上个月的探索和积累，对ocs2更加熟悉，因此进行这个月的任务相对轻松不少。
+完成的任务有：
+-  mpc单腿四个接触点轨迹优化
+- 改进行走轨迹优化实现脚跟着地脚尖离地
+- 实现接近直腿行走的轨迹优化
+- 拟人步态仿真调通
+- 调试mujoco
+- 调试mpc、wbc
