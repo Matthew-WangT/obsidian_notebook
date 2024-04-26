@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/仿真&调试/🚶Walk Like Human.md",
+                "file": "理论学习/⛳动力学.md",
                 "mode": "source",
                 "source": false
               }
@@ -169,7 +169,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "人形机器人/仿真&调试/🚶Walk Like Human.md",
+                "file": "理论学习/⛳动力学.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -186,7 +186,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "人形机器人/仿真&调试/🚶Walk Like Human.md",
+                "file": "理论学习/⛳动力学.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -209,7 +209,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/仿真&调试/🚶Walk Like Human.md"
+                "file": "理论学习/⛳动力学.md"
               }
             }
           }
@@ -232,13 +232,15 @@
   },
   "active": "78ef60988566f31c",
   "lastOpenFiles": [
+    "人形机器人/工具/Drake概念.md",
+    "理论学习/⛳动力学.md",
+    "人形机器人/工具/drake课程学习.md",
+    "人形机器人/仿真&调试/🚶Walk Like Human.md",
     "人形机器人/源码阅读/🏂WBC.md",
     "Tricks/Some Scripts.md",
-    "人形机器人/仿真&调试/🚶Walk Like Human.md",
     "人形机器人/工具/OCS2学习.md",
     "人形机器人/源码阅读/🌟OCS2源码阅读.md",
     "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
-    "理论学习/⛳动力学.md",
     "人形机器人/工具/some API in pinocchio.md",
     "人形机器人/工具/some API in drake.md",
     "人形机器人/工具/pinocchio概念.md",
@@ -257,8 +259,6 @@
     "基础知识/矩阵计算/😼矩阵求导.md",
     "基础知识/矩阵计算/分块矩阵.md",
     "基础知识/矩阵计算/矩阵分解.md",
-    "人形机器人/工具/drake课程学习.md",
-    "人形机器人/源码阅读/🕴代码风格.md",
     "基础知识/pic/vector-by-vetor.png",
     "人形机器人/pic/设计步态序列.jpg",
     "人形机器人/pic/站立期.png",
