@@ -25,7 +25,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/源码阅读/🏂WBC.md",
+                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
                 "mode": "source",
                 "source": false
               }
@@ -133,7 +133,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "feat",
+                "query": "tag:#updateStateWithSimQV方法",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -171,7 +171,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "人形机器人/源码阅读/🏂WBC.md",
+                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -188,7 +188,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "人形机器人/源码阅读/🏂WBC.md",
+                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -211,7 +211,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/源码阅读/🏂WBC.md"
+                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md"
               }
             }
           }
@@ -232,17 +232,20 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "e7a4401743640742",
+  "active": "18a2952f279fa77d",
   "lastOpenFiles": [
+    "人形机器人/源码阅读/🌟OCS2源码阅读.md",
+    "人形机器人/源码阅读/状态估计.md",
+    "人形机器人/源码阅读/新库编写注意事项.md",
+    "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
+    "人形机器人/源码阅读/🏂WBC.md",
     "Tricks/git相关.md",
     "理论学习/⛳动力学.md",
     "人形机器人/工具/Drake概念.md",
     "人形机器人/工具/drake课程学习.md",
     "人形机器人/仿真&调试/🚶Walk Like Human.md",
-    "人形机器人/源码阅读/🏂WBC.md",
     "Tricks/Some Scripts.md",
     "人形机器人/工具/OCS2学习.md",
-    "人形机器人/源码阅读/🌟OCS2源码阅读.md",
     "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
     "人形机器人/工具/some API in pinocchio.md",
     "人形机器人/工具/some API in drake.md",
@@ -258,9 +261,6 @@
     "基础知识/chap11-泛型算法与Lambda表达式.md",
     "基础知识/Chap10-序列与关联容器.md",
     "基础知识/C++11：代码优化与工程级应用.md",
-    "基础知识/矩阵计算/😼矩阵求导.md",
-    "基础知识/矩阵计算/分块矩阵.md",
-    "基础知识/矩阵计算/矩阵分解.md",
     "基础知识/pic/vector-by-vetor.png",
     "人形机器人/pic/设计步态序列.jpg",
     "人形机器人/pic/站立期.png",
