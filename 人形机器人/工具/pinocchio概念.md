@@ -1,7 +1,7 @@
 # data
 refer:[pinocchio: DataTpl](https://gepettoweb.laas.fr/doc/stack-of-tasks/pinocchio/master/doxygen-html/structpinocchio_1_1DataTpl.html#a261c90e67030338171ff9d1cc2fe2188)
 
-- `Ag`: Centroidal Momentum Matrix.
+- `Ag`: Centroidal Momentum Matrix.linear在前
 - `dAg`: Centroidal Momentum Matrix Time Variation.
 - `dhg`: Centroidal momentum time derivative.
 - `g`: Vector of generalized gravity (dim model.nv).
