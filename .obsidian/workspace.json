@@ -85,7 +85,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "基础知识/chap12-类.md",
+                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
                 "mode": "source",
                 "source": false
               }
@@ -170,7 +170,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "基础知识/chap12-类.md",
+                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -187,7 +187,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "基础知识/chap12-类.md",
+                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -210,7 +210,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "基础知识/chap12-类.md"
+                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md"
               }
             }
           }
@@ -233,15 +233,20 @@
   },
   "active": "b534367fdcde0ae7",
   "lastOpenFiles": [
-    "Tricks/git相关.md",
+    "人形机器人/仿真&调试/状态估计调试寄录.md",
+    "人形机器人/仿真&调试/调试.md",
+    "人形机器人/仿真&调试/人形机器人库安装.md",
+    "人形机器人/仿真&调试/新机器人调试流程.md",
     "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
+    "人形机器人/源码阅读/状态估计.md",
+    "基础知识/chap12-类.md",
+    "Tricks/git相关.md",
     "人形机器人/工具/OCS2学习.md",
     "人形机器人/源码阅读/🌟OCS2源码阅读.md",
     "人形机器人/源码阅读/🏂WBC.md",
     "人形机器人/工具/pinocchio概念.md",
     "人形机器人/工具/some API in pinocchio.md",
     "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
-    "人形机器人/源码阅读/状态估计.md",
     "人形机器人/源码阅读/新库编写注意事项.md",
     "理论学习/⛳动力学.md",
     "人形机器人/工具/Drake概念.md",
@@ -251,15 +256,10 @@
     "人形机器人/工具/some API in drake.md",
     "人形机器人/文献阅读/🐕‍🦺【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation.md",
     "人形机器人/文献阅读/👣步态分析.md",
-    "人形机器人/仿真&调试/新机器人调试流程.md",
     "人形机器人/pic/mpc计算频率.png",
-    "人形机器人/仿真&调试/调试.md",
-    "人形机器人/仿真&调试/人形机器人库安装.md",
     "基础知识/chap16-其它的工具与技术.md",
     "基础知识/chap15-模板.md",
     "基础知识/chap11-泛型算法与Lambda表达式.md",
-    "基础知识/Chap10-序列与关联容器.md",
-    "基础知识/C++11：代码优化与工程级应用.md",
     "基础知识/pic/vector-by-vetor.png",
     "人形机器人/pic/设计步态序列.jpg",
     "人形机器人/pic/站立期.png",
