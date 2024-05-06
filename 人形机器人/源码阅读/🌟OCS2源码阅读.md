@@ -216,7 +216,7 @@ struct Gait {
 ## GaitSchedule.h
 
 
-## insertModeSequenceTemplate
+### insertModeSequenceTemplate
 > Used to insert a new user defined logic in the given time period.
 
 
