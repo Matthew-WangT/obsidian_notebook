@@ -199,3 +199,38 @@ p(h)=\left\lbrace
 $$
 
 * where $\mu > 0$, and$\delta \in R$ are user defined parameters.
+
+# 关于Gait
+## Gait.h
+定义了Gait这一结构体
+```cpp
+struct Gait {
+  /** time for one gait cycle*/
+  scalar_t duration;
+  /** points in (0.0, 1.0) along the gait cycle where the contact mode changes, size N-1 */
+  std::vector<scalar_t> eventPhases;
+  /** sequence of contact modes, size: N */
+  std::vector<size_t> modeSequence;
+};
+```
+## GaitSchedule.h
+
+
+## insertModeSequenceTemplate
+> Used to insert a new user defined logic in the given time period.
+
+
+
+## ModeSchedule
+> Defines a sequence of N modes, separated by N-1 event times
+
+```cpp
+ModeSchedule(std::vector<scalar_t> eventTimesInput, std::vector<size_t> modeSequenceInput);
+```
+## ModeSequenceTemplate.h
+> 步态模板
+
+### toGait
+把modeSequenceTemplate转换为Gait，时间归一化为\[0,1) +时间周期,modeSequence直接赋值
+
+
