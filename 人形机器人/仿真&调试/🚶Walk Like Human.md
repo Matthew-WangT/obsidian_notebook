@@ -189,3 +189,9 @@ sudo apt install ros-noetic-xacro
 - 拟人步态仿真调通
 - 调试mujoco
 - 调试mpc、wbc
+
+# 完善拟人步态与步态规划
+## 分析
+[[👣步态分析#3. 根据行走速度设置脚后跟抬起角度]]
+## 实现
+
