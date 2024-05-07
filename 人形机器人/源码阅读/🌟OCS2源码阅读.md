@@ -228,7 +228,7 @@ struct Gait {
 ModeSchedule(std::vector<scalar_t> eventTimesInput, std::vector<size_t> modeSequenceInput);
 ```
 ## ModeSequenceTemplate.h
-> 步态模板
+> ModeSequenceTemplate describes a periodic sequence of modes. It is defined by switching times (size N+1), where the first time is 0, and the last time denotes the period of the cycle modeSequence (size N), indicating the mode between the switching times.
 
 ### toGait
 把modeSequenceTemplate转换为Gait，时间归一化为\[0,1) +时间周期,modeSequence直接赋值
