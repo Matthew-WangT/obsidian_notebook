@@ -25,7 +25,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/仿真&调试/🚶Walk Like Human.md",
+                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
                 "mode": "source",
                 "source": false
               }
@@ -145,7 +145,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "怪异",
+                "query": "docker",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -162,7 +162,8 @@
               "state": {}
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -182,7 +183,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "人形机器人/仿真&调试/🚶Walk Like Human.md",
+                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -199,7 +200,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "人形机器人/仿真&调试/🚶Walk Like Human.md",
+                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -222,7 +223,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/仿真&调试/🚶Walk Like Human.md"
+                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md"
               }
             }
           }
@@ -245,8 +246,8 @@
   },
   "active": "e7a4401743640742",
   "lastOpenFiles": [
-    "人形机器人/文献阅读/👣步态分析.md",
     "人形机器人/仿真&调试/🚶Walk Like Human.md",
+    "人形机器人/文献阅读/👣步态分析.md",
     "人形机器人/源码阅读/状态估计.md",
     "人形机器人/源码阅读/新库编写注意事项.md",
     "人形机器人/源码阅读/🤖plantIK.md",
