@@ -32,18 +32,6 @@
             }
           },
           {
-            "id": "b1dc6d187f546332",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "人形机器人/文献阅读/👣步态分析.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
             "id": "cb6f98fff5088377",
             "type": "leaf",
             "state": {
@@ -92,24 +80,12 @@
             }
           },
           {
-            "id": "b534367fdcde0ae7",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "人形机器人/工具/💫OCS2概要.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
             "id": "384bc640e5ee7d9b",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
+                "file": "人形机器人/源码阅读/🌟OCS2源码阅读.md",
                 "mode": "source",
                 "source": false
               }
@@ -162,8 +138,7 @@
               "state": {}
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -246,8 +221,11 @@
   },
   "active": "e7a4401743640742",
   "lastOpenFiles": [
-    "人形机器人/仿真&调试/🚶Walk Like Human.md",
     "人形机器人/文献阅读/👣步态分析.md",
+    "人形机器人/源码阅读/🌟OCS2源码阅读.md",
+    "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
+    "理论学习/⛳动力学.md",
+    "人形机器人/仿真&调试/🚶Walk Like Human.md",
     "人形机器人/源码阅读/状态估计.md",
     "人形机器人/源码阅读/新库编写注意事项.md",
     "人形机器人/源码阅读/🤖plantIK.md",
@@ -258,13 +236,10 @@
     "人形机器人/仿真&调试/人形机器人库安装.md",
     "人形机器人/仿真&调试/调试.md",
     "人形机器人/源码阅读/🏂WBC.md",
-    "人形机器人/源码阅读/🌟OCS2源码阅读.md",
     "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
     "Tricks/Some Scripts.md",
-    "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
     "人形机器人/工具/动作捕捉设备.md",
     "理论学习/机器人学中的优化.md",
-    "理论学习/⛳动力学.md",
     "基础知识/矩阵计算/😼矩阵求导.md",
     "Tricks/CMake常用变量.md",
     "Tricks/docker相关.md",
