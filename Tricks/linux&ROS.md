@@ -102,3 +102,9 @@ sudo apt-get update && sudo apt-get install indicator-multiload
 ```bash
 chsh --shell /bin/zsh root
 ```
+
+# 关于DISPALY变量
+`DISPLAY`环境变量的格式通常为`host:display.screen`，其中：
+- `host`指的是运行X服务器（图形显示服务）的主机名或IP地址。如果为空，表示X服务器运行在本地机器上。
+- `display`是X服务器的编号，通常从0开始。在大多数情况下，一个物理显示器对应一个X服务器。
+- `screen`是指定在物理显示器上的特定屏幕，大多数情况下这个值为0，因为大多数X服务器只有一个屏幕。

@@ -13,7 +13,7 @@ docker run --privileged -it -e DISPLAY=$DISPLAY
 ```shell
 export DISPLAY=:0
 ```
-
+[[linux&ROS#关于DISPALY变量]]
 # wsl里的docker挂掉了？
 在wsl里面执行：
 ```bash
