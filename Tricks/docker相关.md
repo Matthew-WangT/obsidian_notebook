@@ -78,3 +78,41 @@ docker run -t -i --device=/dev/ttyUSB0 ubuntu bash
 ```zsh
 docker run -t -i --privileged -v /dev/bus/usb:/dev/bus/usb ubuntu bash
 ```
+
+# 典型
+
+``` shell
+#!/bin/bash
+xhost +
+
+SCRIPT_DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )"
+PARENT_DIR="$(dirname "$SCRIPT_DIR")"
+mkdir -p "$PARENT_DIR/.ccache"
+
+CONTAINER_NAME="kuavo_container"
+IMAGE_NAME="kuavo_mpc_wbc_img:0.3"
+
+if [[ $(docker ps -q -f ancestor=${IMAGE_NAME}) ]]; then
+    echo "Container based on image '${IMAGE_NAME}' is already running."
+    echo "Exec into container '$CONTAINER_NAME' ..."
+    docker exec -it $CONTAINER_NAME zsh
+else
+    docker run -it --net host \
+        --name $CONTAINER_NAME \
+        --privileged \
+        -v /dev:/dev \
+        -v "$PARENT_DIR/.ccache:/root/.ccache" \
+        -v "${HOME}/kuavo_ws:/root/kuavo_ws" \
+        -v "${HOME}/.config/lejuconfig:/root/.config/lejuconfig" \
+        -v "${HOME}/.ssh:/root/.ssh" \
+        -v "${HOME}/.zsh_history:/root/.zsh_history" \
+        --group-add=dialout \
+        --ulimit rtprio=99 \
+        --cap-add=sys_nice \
+        -e DISPLAY=$DISPLAY \
+        --volume="/tmp/.X11-unix:/tmp/.X11-unix:rw" \
+        ${IMAGE_NAME} \
+        zsh
+fi
+```
+
