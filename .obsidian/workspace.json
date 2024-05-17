@@ -92,7 +92,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -121,7 +121,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "CMAKE_ASM_COMPILER",
+                "query": "ros_remote",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -138,7 +138,8 @@
               "state": {}
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -158,7 +159,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Tricks/Some Scripts.md",
+                "file": "理论学习/⛳动力学.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -175,7 +176,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Tricks/Some Scripts.md",
+                "file": "理论学习/⛳动力学.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -198,7 +199,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Tricks/Some Scripts.md"
+                "file": "理论学习/⛳动力学.md"
               }
             }
           }
@@ -207,7 +208,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -219,15 +220,15 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "83f1527b6a8478ce",
+  "active": "b7779a7e89674bc5",
   "lastOpenFiles": [
+    "Tricks/Some Scripts.md",
+    "首次打开虚拟机必读操作步骤.md",
     "Tricks/docker相关.md",
     "Tricks/git相关.md",
-    "Tricks/Some Scripts.md",
     "Tricks/linux&ROS.md",
     "理论学习/⛳动力学.md",
     "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
-    "首次打开虚拟机必读操作步骤.md",
     "人形机器人/仿真&调试/🚶Walk Like Human.md",
     "人形机器人/文献阅读/👣步态分析.md",
     "人形机器人/源码阅读/🏂WBC.md",
