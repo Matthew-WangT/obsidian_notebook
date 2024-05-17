@@ -116,3 +116,20 @@ else
 fi
 ```
 
+```shell
+docker run -it --net host \
+        --name kuavo_dev \
+        --privileged \
+        -v /dev:/dev \
+        -v "${HOME}/.oh-my-zsh:/root/.oh-my-zsh" \
+        -v "${HOME}/.zshrc:/root/.zshrc" \
+        -v "${HOME}/.ssh:/root/.ssh" \
+        -v "${HOME}/.zsh_history:/root/.zsh_history" \
+        --group-add=dialout \
+        --ulimit rtprio=99 \
+        --cap-add=sys_nice \
+        -e DISPLAY=$DISPLAY \
+        --volume="/tmp/.X11-unix:/tmp/.X11-unix:rw" \
+        fishros2/ros:noetic-desktop-full  \
+        /bin/bash 
+```
