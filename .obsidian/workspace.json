@@ -121,7 +121,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "ros_remote",
+                "query": "tag:#条件数",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -138,7 +138,8 @@
               "state": {}
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -221,9 +222,11 @@
   },
   "active": "524af5545f93ec3d",
   "lastOpenFiles": [
-    "人形机器人/文献阅读/🐕‍🦺【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation.md",
+    "理论学习/机器人学中的优化.md",
     "人形机器人/文献阅读/Constraint Handling in Continuous-Time DDP-Based Model Predictive Control (ICRA 2021 Presentation).md",
+    "Pasted image 20240520120104.png",
     "理论学习/⛳动力学.md",
+    "人形机器人/文献阅读/🐕‍🦺【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation.md",
     "Tricks/Some Scripts.md",
     "首次打开虚拟机必读操作步骤.md",
     "Tricks/docker相关.md",
@@ -245,8 +248,6 @@
     "人形机器人/仿真&调试/调试.md",
     "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
     "人形机器人/工具/动作捕捉设备.md",
-    "理论学习/机器人学中的优化.md",
-    "基础知识/矩阵计算/😼矩阵求导.md",
     "人形机器人/pic/mpc计算频率.png",
     "基础知识/pic/vector-by-vetor.png",
     "人形机器人/pic/设计步态序列.jpg",
@@ -257,7 +258,6 @@
     "人形机器人/未命名",
     "Pasted image 20240408113007.png",
     "人形机器人/pic/equation-constraint.png",
-    "人形机器人/仿真&调试/pic/ocs2_ros_rqt.png",
     "人形机器人/仿真&调试/pic",
     "基础知识/矩阵计算",
     "运动规划学习/optimal-control-lecture-notes/figs",
