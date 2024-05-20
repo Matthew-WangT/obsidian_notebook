@@ -138,8 +138,7 @@
               "state": {}
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -222,8 +221,10 @@
   },
   "active": "524af5545f93ec3d",
   "lastOpenFiles": [
-    "理论学习/机器人学中的优化.md",
     "人形机器人/文献阅读/Constraint Handling in Continuous-Time DDP-Based Model Predictive Control (ICRA 2021 Presentation).md",
+    "人形机器人/源码阅读/🌟OCS2源码阅读.md",
+    "人形机器人/仿真&调试/🚶Walk Like Human.md",
+    "理论学习/机器人学中的优化.md",
     "Pasted image 20240520120104.png",
     "理论学习/⛳动力学.md",
     "人形机器人/文献阅读/🐕‍🦺【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation.md",
@@ -233,10 +234,8 @@
     "Tricks/git相关.md",
     "Tricks/linux&ROS.md",
     "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
-    "人形机器人/仿真&调试/🚶Walk Like Human.md",
     "人形机器人/文献阅读/👣步态分析.md",
     "人形机器人/源码阅读/🏂WBC.md",
-    "人形机器人/源码阅读/🌟OCS2源码阅读.md",
     "人形机器人/源码阅读/状态估计.md",
     "人形机器人/源码阅读/新库编写注意事项.md",
     "人形机器人/源码阅读/🤖plantIK.md",
