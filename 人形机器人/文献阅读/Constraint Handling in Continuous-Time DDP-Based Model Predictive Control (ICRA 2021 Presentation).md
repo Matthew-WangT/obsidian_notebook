@@ -41,9 +41,14 @@ $$
 $$
 \begin{array}{r}{p_{3}(h,\nu,\rho)=\sum_{i=1}^{n_{ineq}}{\frac{\nu_{i}}{\rho}}\psi\left({\frac{\rho h_{i}}{\nu_{i}}}\right)}\end{array}
 $$
-拉格朗日乘子更新率
+拉格朗日乘子更新：
+ - PHR
 $$
-
+\nu_{i_{k+1}}=\operatorname*{max}\left\{\nu_{i_{k}}-\alpha h_{i_{k+1}},\left(1-{\frac{\alpha}{\rho}}\right)\cdot\nu_{i_{k}}\right\}
+$$
+- Smooth PHR
+$$
+\nu_{i_{k+1}}=-\nu_{i_{k}}\psi^{\prime}\biggl(\frac{\alpha h_{i_{k+1}}}{\nu_{i_{k-}}}\biggr)
 $$
 
 # 框架 - 受约束SLQ-MPC
