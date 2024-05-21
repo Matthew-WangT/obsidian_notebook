@@ -85,7 +85,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/仿真&调试/ik求解时间过长.md",
+                "file": "人形机器人/仿真&调试/【问题排查】ik求解时间过长.md",
                 "mode": "source",
                 "source": false
               }
@@ -170,7 +170,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "人形机器人/仿真&调试/ik求解时间过长.md",
+                "file": "人形机器人/仿真&调试/【问题排查】ik求解时间过长.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -187,7 +187,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "人形机器人/仿真&调试/ik求解时间过长.md",
+                "file": "人形机器人/仿真&调试/【问题排查】ik求解时间过长.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -210,7 +210,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/仿真&调试/ik求解时间过长.md"
+                "file": "人形机器人/仿真&调试/【问题排查】ik求解时间过长.md"
               }
             }
           }
@@ -233,8 +233,13 @@
   },
   "active": "15b949321afc3e2e",
   "lastOpenFiles": [
+    "人形机器人/仿真&调试/pic/排查-limit-100.png",
+    "人形机器人/仿真&调试/【问题排查】ik求解时间过长.md",
+    "人形机器人/仿真&调试/pic/排查-不同输入耗时.jpg",
+    "人形机器人/仿真&调试/状态估计调试寄录.md",
+    "人形机器人/pic/Pasted image 20231216182558.png",
+    "人形机器人/pic/Pasted image 20240520120104.png",
     "人形机器人/文献阅读/🐕‍🦺【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation.md",
-    "人形机器人/仿真&调试/ik求解时间过长.md",
     "人形机器人/仿真&调试/🚧KUAVO-OCS2中的约束处理.md",
     "人形机器人/源码阅读/🌟OCS2源码阅读.md",
     "人形机器人/文献阅读/Constraint Handling in Continuous-Time DDP-Based Model Predictive Control (ICRA 2021 Presentation).md",
@@ -254,22 +259,16 @@
     "人形机器人/源码阅读/🕴代码风格.md",
     "人形机器人/源码阅读/🤖plantIK.md",
     "人形机器人/文献阅读/👣步态分析.md",
-    "人形机器人/仿真&调试/状态估计调试寄录.md",
     "人形机器人/仿真&调试/新机器人调试流程.md",
     "人形机器人/仿真&调试/人形机器人库安装.md",
     "基础知识/矩阵计算/😼矩阵求导.md",
-    "理论学习/机器人学中的优化.md",
-    "Pasted image 20240520120104.png",
     "人形机器人/pic/mpc计算频率.png",
     "基础知识/pic/vector-by-vetor.png",
     "人形机器人/pic/设计步态序列.jpg",
     "人形机器人/pic/站立期.png",
     "人形机器人/pic/GaitComMove.png",
     "人形机器人/pic/AboutWalking.png",
-    "人形机器人/pic/GaitCycle.png",
     "人形机器人/未命名",
-    "Pasted image 20240408113007.png",
-    "人形机器人/pic/equation-constraint.png",
     "人形机器人/仿真&调试/pic",
     "基础知识/矩阵计算",
     "运动规划学习/optimal-control-lecture-notes/figs",
