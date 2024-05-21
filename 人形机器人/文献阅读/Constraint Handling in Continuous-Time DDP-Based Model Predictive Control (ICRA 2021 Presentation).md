@@ -7,11 +7,11 @@ $$
 
 Perturbed Unconstrained Problem
 $$
-\operatorname*{min}_{x}~f(z)+\sum_{i=1}^{n+\varepsilon}{\frac{\rho}{2}}\cdot||g_{i}||^{2}+\sum_{i=1}^{n+\varepsilon_{i}}-\mu\ln(h_{i}|)
+\operatorname*{min}_{x}~f(z)+\sum_{i=1}^{n+\varepsilon}{\frac{\rho}{2}}\cdot||g_{i}||^{2}+\sum_{i=1}^{n+\varepsilon_{i}}-\mu\ln(h_{i})
 $$
 > Relaxed problem approaches original problem for large values of the penalty parameter and small values of the barrier parameter
 $$
-\begin{array}{l}{{{\cal H}\approx\nabla^{2}{\cal L}+\sum_{i=1}^{n e}\rho\nabla g_{i}\nabla g_{i}^{T}+\sum_{i=1}^{n o s t}\frac{\mu}{\hbar_{i}^{2}}\nabla h_{i}\nabla h_{i}\nabla h_{i}^{i}\mathbf{\nabla}}}\\ {{\qquad\qquad\qquad}}\end{array}
+\begin{array}{l}{{{\cal H}\approx\nabla^{2}{\cal L}+\sum_{i=1}^{n e}\rho\nabla g_{i}\nabla g_{i}^{T}+\sum_{i=1}^{ineq}\frac{\mu}{\hbar_{i}^{2}}\nabla h_{i}\nabla h_{i}^T }}\\ \end{array}
 $$
 
 这会导致Hessian矩阵的 #条件数 较大，导致收敛困难
@@ -20,7 +20,7 @@ $$
 - 将对数障碍函数与一个外部二次惩罚组合起来， 消除了可行区域边界处的奇点。
 - Allow for infeasible iterates
 
-可能会出现下面的问题：
+某些参数下可能会出现下面的问题：
 1. Hessian矩阵病态(stiff barrier)
 2. Tightened Constraints + Shifted Minimizer(conservative barrier)
 3. Constraint Violation(overly relaxed barrier)
