@@ -231,10 +231,11 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "15b949321afc3e2e",
+  "active": "f916d0a759a2bda0",
   "lastOpenFiles": [
-    "人形机器人/仿真&调试/pic/排查-limit-100.png",
+    "人形机器人/仿真&调试/pic/排查-相同输入耗时.png",
     "人形机器人/仿真&调试/【问题排查】ik求解时间过长.md",
+    "人形机器人/仿真&调试/pic/排查-limit-100.png",
     "人形机器人/仿真&调试/pic/排查-不同输入耗时.jpg",
     "人形机器人/仿真&调试/状态估计调试寄录.md",
     "人形机器人/pic/Pasted image 20231216182558.png",
@@ -267,7 +268,6 @@
     "人形机器人/pic/设计步态序列.jpg",
     "人形机器人/pic/站立期.png",
     "人形机器人/pic/GaitComMove.png",
-    "人形机器人/pic/AboutWalking.png",
     "人形机器人/未命名",
     "人形机器人/仿真&调试/pic",
     "基础知识/矩阵计算",
