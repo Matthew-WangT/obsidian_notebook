@@ -3,7 +3,7 @@
 	- 零速度约束：二次惩罚约束（ddp）
 	- NormalVelocityConstraint：投影方法
 - 软约束：
-	- Self-collision avoidance constraint（可去除）
+	- Self-collision avoidance constraint（RBF）
 	- 摩擦锥（RBF）
 
 # 参考
