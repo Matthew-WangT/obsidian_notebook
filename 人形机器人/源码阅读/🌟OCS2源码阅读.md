@@ -233,4 +233,5 @@ ModeSchedule(std::vector<scalar_t> eventTimesInput, std::vector<size_t> modeSequ
 ### toGait
 把modeSequenceTemplate转换为Gait，时间归一化为\[0,1) +时间周期,modeSequence直接赋值
 
+# Ocs2Core
 

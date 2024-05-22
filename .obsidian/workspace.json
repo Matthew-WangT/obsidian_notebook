@@ -73,7 +73,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/仿真&调试/🚧KUAVO-OCS2中的约束处理.md",
+                "file": "人形机器人/源码阅读/🌟OCS2源码阅读.md",
                 "mode": "source",
                 "source": false
               }
@@ -85,7 +85,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/仿真&调试/【问题排查】ik求解时间过长.md",
+                "file": "人形机器人/文献阅读/Constraint Handling in Continuous-Time DDP-Based Model Predictive Control (ICRA 2021 Presentation).md",
                 "mode": "source",
                 "source": false
               }
@@ -104,7 +104,7 @@
             }
           }
         ],
-        "currentTab": 6
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -170,7 +170,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "人形机器人/仿真&调试/【问题排查】ik求解时间过长.md",
+                "file": "人形机器人/源码阅读/🌟OCS2源码阅读.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -187,7 +187,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "人形机器人/仿真&调试/【问题排查】ik求解时间过长.md",
+                "file": "人形机器人/源码阅读/🌟OCS2源码阅读.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -210,7 +210,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/仿真&调试/【问题排查】ik求解时间过长.md"
+                "file": "人形机器人/源码阅读/🌟OCS2源码阅读.md"
               }
             }
           }
@@ -231,21 +231,21 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "f916d0a759a2bda0",
+  "active": "524af5545f93ec3d",
   "lastOpenFiles": [
-    "人形机器人/仿真&调试/pic/排查-相同输入耗时.png",
+    "人形机器人/仿真&调试/🚧KUAVO-OCS2中的约束处理.md",
+    "Tricks/Some Scripts.md",
+    "理论学习/⛳动力学.md",
+    "人形机器人/文献阅读/Constraint Handling in Continuous-Time DDP-Based Model Predictive Control (ICRA 2021 Presentation).md",
     "人形机器人/仿真&调试/【问题排查】ik求解时间过长.md",
+    "人形机器人/仿真&调试/pic/排查-相同输入耗时.png",
     "人形机器人/仿真&调试/pic/排查-limit-100.png",
     "人形机器人/仿真&调试/pic/排查-不同输入耗时.jpg",
     "人形机器人/仿真&调试/状态估计调试寄录.md",
     "人形机器人/pic/Pasted image 20231216182558.png",
     "人形机器人/pic/Pasted image 20240520120104.png",
     "人形机器人/文献阅读/🐕‍🦺【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation.md",
-    "人形机器人/仿真&调试/🚧KUAVO-OCS2中的约束处理.md",
     "人形机器人/源码阅读/🌟OCS2源码阅读.md",
-    "人形机器人/文献阅读/Constraint Handling in Continuous-Time DDP-Based Model Predictive Control (ICRA 2021 Presentation).md",
-    "理论学习/⛳动力学.md",
-    "Tricks/Some Scripts.md",
     "Tricks/docker相关.md",
     "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
     "人形机器人/仿真&调试/🚶Walk Like Human.md",
