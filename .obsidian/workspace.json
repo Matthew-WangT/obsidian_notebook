@@ -133,7 +133,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "rbf",
+                "query": "tag:#little定律",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -150,7 +150,8 @@
               "state": {}
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -233,8 +234,9 @@
   },
   "active": "524af5545f93ec3d",
   "lastOpenFiles": [
-    "人形机器人/源码阅读/🌟OCS2源码阅读.md",
+    "基础知识/编程.md",
     "人形机器人/功能开发/添加 mpc 的单个 policy 在plotjuggle中可视化的功能.md",
+    "人形机器人/源码阅读/🌟OCS2源码阅读.md",
     "人形机器人/功能开发",
     "人形机器人/仿真&调试/🚧KUAVO-OCS2中的约束处理.md",
     "Tricks/Some Scripts.md",
@@ -264,7 +266,6 @@
     "人形机器人/文献阅读/👣步态分析.md",
     "人形机器人/仿真&调试/新机器人调试流程.md",
     "人形机器人/仿真&调试/人形机器人库安装.md",
-    "基础知识/矩阵计算/😼矩阵求导.md",
     "人形机器人/pic/mpc计算频率.png",
     "基础知识/pic/vector-by-vetor.png",
     "人形机器人/pic/设计步态序列.jpg",
