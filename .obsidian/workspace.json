@@ -85,7 +85,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/仿真&调试/调试.md",
+                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
                 "mode": "source",
                 "source": false
               }
@@ -121,7 +121,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "urdf",
+                "query": "四元",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -159,7 +159,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "人形机器人/仿真&调试/调试.md",
+                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -176,7 +176,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "人形机器人/仿真&调试/调试.md",
+                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -199,7 +199,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/仿真&调试/调试.md"
+                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md"
               }
             }
           }
@@ -223,6 +223,9 @@
   "active": "384bc640e5ee7d9b",
   "lastOpenFiles": [
     "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
+    "人形机器人/仿真&调试/新机器人调试流程.md",
+    "人形机器人/工具/动作捕捉设备.md",
+    "人形机器人/仿真&调试/调试.md",
     "人形机器人/仿真&调试/mpc精度问题.md",
     "Tricks/CMake常用变量.md",
     "人形机器人/仿真&调试/🚧KUAVO-OCS2中的约束处理.md",
@@ -230,10 +233,8 @@
     "人形机器人/工具/some API in drake.md",
     "人形机器人/功能开发/添加 mpc 的单个 policy 在plotjuggle中可视化的功能.md",
     "人形机器人/仿真&调试/状态估计调试寄录.md",
-    "人形机器人/仿真&调试/新机器人调试流程.md",
     "人形机器人/工具/💫OCS2概要.md",
     "人形机器人/仿真&调试/人形机器人库安装.md",
-    "人形机器人/仿真&调试/调试.md",
     "人形机器人/仿真&调试/🚶Walk Like Human.md",
     "人形机器人/源码阅读/🌟OCS2源码阅读.md",
     "人形机器人/文献阅读/Constraint Handling in Continuous-Time DDP-Based Model Predictive Control (ICRA 2021 Presentation).md",
@@ -253,7 +254,6 @@
     "人形机器人/pic/Pasted image 20240520120104.png",
     "人形机器人/文献阅读/🐕‍🦺【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation.md",
     "人形机器人/源码阅读/新库编写注意事项.md",
-    "人形机器人/文献阅读/ocs2_Crocoddyl 代码调研.md",
     "人形机器人/pic/mpc计算频率.png",
     "基础知识/pic/vector-by-vetor.png",
     "人形机器人/pic/设计步态序列.jpg",
