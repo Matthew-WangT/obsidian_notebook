@@ -85,14 +85,14 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
+                "file": "人形机器人/源码阅读/🌟OCS2源码阅读.md",
                 "mode": "source",
                 "source": false
               }
             }
           }
         ],
-        "currentTab": 6
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -220,7 +220,7 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "384bc640e5ee7d9b",
+  "active": "e7a4401743640742",
   "lastOpenFiles": [
     "人形机器人/源码阅读/🌟OCS2源码阅读.md",
     "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
