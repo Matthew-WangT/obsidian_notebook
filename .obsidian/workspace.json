@@ -49,7 +49,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Tricks/Some Scripts.md",
+                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
                 "mode": "source",
                 "source": false
               }
@@ -121,7 +121,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "zsh",
+                "query": "kuavo",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -159,7 +159,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Tricks/Some Scripts.md",
+                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -176,7 +176,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Tricks/Some Scripts.md",
+                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -199,7 +199,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Tricks/Some Scripts.md"
+                "file": "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md"
               }
             }
           }
@@ -222,14 +222,15 @@
   },
   "active": "83f1527b6a8478ce",
   "lastOpenFiles": [
+    "人形机器人/文献阅读/👣步态分析.md",
     "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
     "Tricks/docker相关.md",
+    "人形机器人/仿真&调试/状态估计调试寄录.md",
+    "Tricks/Some Scripts.md",
     "人形机器人/文献阅读/ocs2_Crocoddyl 代码调研.md",
     "人形机器人/文献阅读/A Unified MPC Framework wujiayang.md",
-    "人形机器人/文献阅读/👣步态分析.md",
     "人形机器人/文献阅读/🐕‍🦺【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation.md",
     "人形机器人/仿真&调试/mpc精度问题.md",
-    "人形机器人/仿真&调试/状态估计调试寄录.md",
     "人形机器人/仿真&调试/新机器人调试流程.md",
     "人形机器人/仿真&调试/调试.md",
     "人形机器人/仿真&调试/🚧KUAVO-OCS2中的约束处理.md",
@@ -247,7 +248,6 @@
     "人形机器人/工具/drake课程学习.md",
     "人形机器人/工具/Drake概念.md",
     "人形机器人/工具/some API in pinocchio.md",
-    "Tricks/Some Scripts.md",
     "人形机器人/功能开发",
     "人形机器人/仿真&调试/pic/排查-相同输入耗时.png",
     "人形机器人/仿真&调试/pic/排查-不同输入耗时.jpg",
