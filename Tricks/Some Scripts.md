@@ -179,3 +179,34 @@ export CXX="ccache g++"
 ```bash
 -DCMAKE_ASM_COMPILER=/usr/bin/as
 ```
+
+# Vscode-Ros调试
+## launch.json demo
+
+```json
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "ROS: highdynamic Node",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/devel/lib/dynamic_biped/highlyDynamicRobot_node",
+            "cwd": "${workspaceFolder}",
+            "MIMode": "gdb",
+            "miDebuggerPath": "/usr/bin/gdb",
+            "environment": [
+                {
+                    "name": "LD_LIBRARY_PATH",
+                    "value": "/opt/ros/noetic/lib:${workspaceFolder}/devel/lib:${env.LD_LIBRARY_PATH}"
+                },
+                {
+                    "name": "ROS_PACKAGE_PATH",
+                    "value": "/opt/ros/noetic/share:${workspaceFolder}/src:${env.ROS_PACKAGE_PATH}"
+                }
+            ],
+        }
+    ]
+}
+```
+
