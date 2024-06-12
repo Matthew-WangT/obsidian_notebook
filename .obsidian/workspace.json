@@ -56,6 +56,16 @@
             }
           },
           {
+            "id": "e5ae58575216489b",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.6.3"
+              }
+            }
+          },
+          {
             "id": "b7779a7e89674bc5",
             "type": "leaf",
             "state": {
@@ -92,7 +102,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -220,7 +230,7 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "83f1527b6a8478ce",
+  "active": "e5ae58575216489b",
   "lastOpenFiles": [
     "人形机器人/文献阅读/👣步态分析.md",
     "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
