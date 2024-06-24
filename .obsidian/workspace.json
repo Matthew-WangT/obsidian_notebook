@@ -61,7 +61,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/仿真&调试/调试.md",
+                "file": "Tricks/Some Scripts.md",
                 "mode": "source",
                 "source": false
               }
@@ -170,7 +170,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "人形机器人/仿真&调试/调试.md",
+                "file": "Tricks/Some Scripts.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -187,7 +187,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "人形机器人/仿真&调试/调试.md",
+                "file": "Tricks/Some Scripts.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -210,7 +210,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/仿真&调试/调试.md"
+                "file": "Tricks/Some Scripts.md"
               }
             }
           }
@@ -233,15 +233,15 @@
   },
   "active": "e5ae58575216489b",
   "lastOpenFiles": [
+    "Tricks/linux&ROS.md",
+    "Tricks/git相关.md",
+    "人形机器人/仿真&调试/调试.md",
     "人形机器人/仿真&调试/🚧KUAVO-OCS2中的约束处理.md",
     "Tricks/docker相关.md",
-    "Tricks/linux&ROS.md",
     "Tricks/Some Scripts.md",
-    "人形机器人/仿真&调试/调试.md",
     "人形机器人/源码阅读/🌟OCS2源码阅读.md",
     "人形机器人/文献阅读/🐕‍🦺【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation.md",
     "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
-    "Tricks/git相关.md",
     "人形机器人/仿真&调试/新机器人调试流程.md",
     "人形机器人/文献阅读/👣步态分析.md",
     "人形机器人/仿真&调试/状态估计调试寄录.md",
