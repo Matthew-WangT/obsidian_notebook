@@ -73,7 +73,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Tricks/docker相关.md",
+                "file": "人形机器人/工具/💫OCS2概要.md",
                 "mode": "source",
                 "source": false
               }
@@ -109,7 +109,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "kuavo_container",
+                "query": "ocs2",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -146,7 +146,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Tricks/docker相关.md",
+                "file": "人形机器人/工具/💫OCS2概要.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -163,7 +163,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Tricks/docker相关.md",
+                "file": "人形机器人/工具/💫OCS2概要.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -186,7 +186,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Tricks/docker相关.md"
+                "file": "人形机器人/工具/💫OCS2概要.md"
               }
             }
           }
@@ -207,11 +207,11 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "384bc640e5ee7d9b",
+  "active": "f916d0a759a2bda0",
   "lastOpenFiles": [
-    "Tricks/linux&ROS.md",
-    "Tricks/docker相关.md",
     "人形机器人/源码阅读/🌟OCS2源码阅读.md",
+    "Tricks/docker相关.md",
+    "Tricks/linux&ROS.md",
     "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
     "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
     "理论学习/⛳动力学.md",
