@@ -73,24 +73,14 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Tricks/linux&ROS.md",
+                "file": "人形机器人/工具/💫OCS2概要.md",
                 "mode": "source",
                 "source": false
               }
             }
-          },
-          {
-            "id": "8925f9b58d4ebea0",
-            "type": "leaf",
-            "state": {
-              "type": "release-notes",
-              "state": {
-                "currentVersion": "1.6.5"
-              }
-            }
           }
         ],
-        "currentTab": 6
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -119,7 +109,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "nmap",
+                "query": "precompu",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -157,7 +147,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Tricks/linux&ROS.md",
+                "file": "人形机器人/工具/💫OCS2概要.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -174,7 +164,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Tricks/linux&ROS.md",
+                "file": "人形机器人/工具/💫OCS2概要.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -197,7 +187,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Tricks/linux&ROS.md"
+                "file": "人形机器人/工具/💫OCS2概要.md"
               }
             }
           }
@@ -218,12 +208,12 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "8925f9b58d4ebea0",
+  "active": "384bc640e5ee7d9b",
   "lastOpenFiles": [
-    "人形机器人/工具/💫OCS2概要.md",
     "人形机器人/源码阅读/🌟OCS2源码阅读.md",
-    "Tricks/docker相关.md",
     "Tricks/linux&ROS.md",
+    "人形机器人/工具/💫OCS2概要.md",
+    "Tricks/docker相关.md",
     "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
     "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
     "理论学习/⛳动力学.md",
