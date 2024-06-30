@@ -71,12 +71,8 @@
             "id": "384bc640e5ee7d9b",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "人形机器人/工具/💫OCS2概要.md",
-                "mode": "source",
-                "source": false
-              }
+              "type": "graph",
+              "state": {}
             }
           }
         ],
@@ -126,8 +122,7 @@
               "state": {}
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -147,7 +142,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "人形机器人/工具/💫OCS2概要.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -164,7 +158,6 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "人形机器人/工具/💫OCS2概要.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -186,9 +179,7 @@
             "type": "leaf",
             "state": {
               "type": "outline",
-              "state": {
-                "file": "人形机器人/工具/💫OCS2概要.md"
-              }
+              "state": {}
             }
           }
         ],
@@ -211,8 +202,11 @@
   "active": "384bc640e5ee7d9b",
   "lastOpenFiles": [
     "人形机器人/源码阅读/🌟OCS2源码阅读.md",
-    "Tricks/linux&ROS.md",
+    "人形机器人/文献阅读/ocs2_Crocoddyl原理调研.md",
+    "人形机器人/仿真&调试/新机器人调试流程.md",
+    "人形机器人/文献阅读/👣步态分析.md",
     "人形机器人/工具/💫OCS2概要.md",
+    "Tricks/linux&ROS.md",
     "Tricks/docker相关.md",
     "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
     "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
@@ -232,11 +226,8 @@
     "Tricks/git相关.md",
     "人形机器人/仿真&调试/调试.md",
     "人形机器人/仿真&调试/🚧KUAVO-OCS2中的约束处理.md",
-    "人形机器人/仿真&调试/新机器人调试流程.md",
-    "人形机器人/文献阅读/👣步态分析.md",
     "人形机器人/仿真&调试/状态估计调试寄录.md",
     "人形机器人/文献阅读/ocs2_Crocoddyl 代码调研.md",
-    "人形机器人/文献阅读/A Unified MPC Framework wujiayang.md",
     "人形机器人/功能开发",
     "人形机器人/仿真&调试/pic/排查-相同输入耗时.png",
     "人形机器人/仿真&调试/pic/排查-不同输入耗时.jpg",

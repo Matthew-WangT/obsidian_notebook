@@ -163,7 +163,7 @@ $$
 
 $$
 L_{A} = \frac{\mu}{2} h^2.
-$$ 
+$$
 - where $\mu$ is the scale.
 
 ### DoubleSidedPenalty
