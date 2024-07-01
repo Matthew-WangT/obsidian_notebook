@@ -71,8 +71,12 @@
             "id": "384bc640e5ee7d9b",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {}
+              "type": "markdown",
+              "state": {
+                "file": "基础知识/矩阵计算/分块矩阵.md",
+                "mode": "source",
+                "source": false
+              }
             }
           }
         ],
@@ -142,7 +146,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Tricks/git相关.md",
+                "file": "基础知识/矩阵计算/分块矩阵.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -159,7 +163,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Tricks/git相关.md",
+                "file": "基础知识/矩阵计算/分块矩阵.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -182,7 +186,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Tricks/git相关.md"
+                "file": "基础知识/矩阵计算/分块矩阵.md"
               }
             }
           }
