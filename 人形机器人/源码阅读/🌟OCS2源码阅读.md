@@ -236,3 +236,7 @@ ModeSchedule(std::vector<scalar_t> eventTimesInput, std::vector<size_t> modeSequ
 
 # Ocs2Core
 
+# Reference
+SwitchedModelReferenceManager类中，SwitchedModelReferenceManager类的父类关系为：
+`SwitchedModelReferenceManager>ReferenceManager>ReferenceManagerInterface`
+RosReferenceManager类的父类关系为： `RosReferenceManager>ReferenceManagerDecorator>ReferenceManagerInterface`
