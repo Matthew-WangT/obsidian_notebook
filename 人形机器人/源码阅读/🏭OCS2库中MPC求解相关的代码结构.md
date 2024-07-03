@@ -7,6 +7,7 @@ MPC有一个抽象类，所有类型的MPC都是其派生类，并重载`calcula
 ## 1.2 Solver类
 不同的MPC都有与类型相对应的求解器类，并共同派生于SolverBase抽象类。每计算一次MPC前，都调用Run方法，其中`preRun`和`runImpl`为虚函数，`runImpl`需要在派生类里重写，但是`preRun`不必【DDP重写了该方法，但这是不必要的】。
 ![[mpc_solver.png]]
+
 # 2. 参数设置
 - OptimalControlProblem设置完成，开始计算后，（源码版本）无法直接修改控制参数。引入Reference Manager 和Solver Synchronized Modules，保证迭代的完整性，并且实时更新。 
 - 访问最优控制参数（成本、约束、动力学等），应按照以下方法： 
@@ -18,14 +19,20 @@ MPC中，每个同步模块应该只有一个实例。
 参考管理接口采用ReferenceManagerInterface基类，修饰类decorator class有： 
 `ReferenceManagerRos`：扩展到ROS通信； LoopshapingReferenceManager：扩展到环形最优问题。 ReferenceManagerInterface为目标轨迹和切换系统的模式序列建立了一个通用接口，COS2求解器在迭代之前调用preSolverRun()。 避免preSolverRun()函数进行复杂操作。尽量在不同线程中处理参数并保存在缓冲区内存BufferedValue，通过地址交换实现数据参数更新。 
 ![[ReferenceManager继承关系.png]]
-## 2.2 求解器同步模块Solver Synchronized Modules
+## 2.2 ⏱求解器同步模块Solver Synchronized Modules
 求解器同步模块适用于通用应用程序，只有两个纯虚函数preSolverRun（迭代前使用）和postSolverRun（迭代后使用）。preSolverRun()函数可以访问最新更新的ReferenceManagerInterface。postSolverRun()可以访问MPC的结果。
 避免preSolverRun()和postSolverRun()函数进行复杂操作。尽量在不同线程中处理参数并保存在缓冲区内存BufferedValue，通过地址交换实现数据参数更新。
 当前MPC仅包含一个`GaitReciever`这一继承自求解器同步模块的子类，用于接收足端步态序列，并在`preSolverRun`方法中做简单的逻辑处理。
 二者都会通过调用参考管理器接口SwitchedModelReferenceManager对目标位置、步态以及足端轨迹进行设置或调整，下图是参考管理器的一些关键成员变量和成员函数。
 ![][reference类图.jpg]
 
-# 3. 
+## 2.3 mpc-mrt类
+下图给出了在一次完整的mpc调用中，mpc、mrt和interface类的关系。
+![[mpc节点.png]]
+## 2.4 总体框架
+下图给出了MPC_BASE、SolverBase、ReferenceManager之间的关系。
+
+![[MPC求解调用关系.png]]
 
 # 4. 关于新增手臂接口
 ## 4.1 目标
