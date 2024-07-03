@@ -1,5 +1,12 @@
-# MPC求解
-MPC有一个抽象类，所有的DDP
+# 1. MPC求解
+
+## 1.1 MPC类
+MPC有一个抽象类，所有类型的MPC都是其派生类，并重载`calculateController`方法，该方法调用求解器的run函数，并判断是否使用冷启动。当使用Ros时，在mpc_ros_interface类中的关于观测的回调函数中调用`calculateController`方法。
+![[mpc_base.png]]
+
+## 1.2 Solver类
+不同的MPC都有与类型相对应的求解器类，并共同派生于
+![[mpc_solver.png]]
 # 参数设置
 - OptimalControlProblem设置完成，开始计算后，（源码版本）无法直接修改控制参数。引入Reference Manager 和Solver Synchronized Modules，保证迭代的完整性，并且实时更新。 
 - 访问最优控制参数（成本、约束、动力学等），应按照以下方法： 

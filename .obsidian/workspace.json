@@ -185,10 +185,14 @@
   },
   "active": "384bc640e5ee7d9b",
   "lastOpenFiles": [
+    "人形机器人/源码阅读/mpc求解/mpc_solver.png",
+    "人形机器人/源码阅读/OCS2库中MPC求解相关的代码结构.md",
+    "人形机器人/源码阅读/mpc求解",
+    "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
+    "人形机器人/源码阅读/mpc求解/mpc_base.png",
     "人形机器人/文献阅读/A Unified MPC Framework.md",
     "人形机器人/文献阅读/👣步态分析.md",
     "人形机器人/工具/💫OCS2概要.md",
-    "人形机器人/源码阅读/OCS2库中MPC求解相关的代码结构.md",
     "人形机器人/源码阅读/🌟OCS2源码阅读.md",
     "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
     "人形机器人/仿真&调试/🚧KUAVO-OCS2中的约束处理.md",
@@ -197,7 +201,6 @@
     "人形机器人/仿真&调试/新机器人调试流程.md",
     "Tricks/linux&ROS.md",
     "Tricks/docker相关.md",
-    "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
     "理论学习/⛳动力学.md",
     "其他/KNT首次打开虚拟机必读操作步骤.md",
     "其他/KNT源码阅读⭐⭐⭐.md",
@@ -211,7 +214,6 @@
     "工具技能学习",
     "人形机器人/文献阅读/🐕‍🦺【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation.md",
     "Tricks/Some Scripts.md",
-    "Tricks/git相关.md",
     "人形机器人/功能开发",
     "人形机器人/仿真&调试/pic/排查-相同输入耗时.png",
     "人形机器人/仿真&调试/pic/排查-不同输入耗时.jpg",
@@ -221,15 +223,12 @@
     "基础知识/pic/vector-by-vetor.png",
     "人形机器人/pic/设计步态序列.jpg",
     "人形机器人/pic/站立期.png",
-    "人形机器人/pic/GaitComMove.png",
-    "人形机器人/pic/AboutWalking.png",
     "人形机器人/未命名",
     "人形机器人/仿真&调试/pic",
     "基础知识/矩阵计算",
     "运动规划学习/optimal-control-lecture-notes/figs",
     "运动规划学习/optimal-control-lecture-notes/LICENSE",
     "运动规划学习/optimal-control-lecture-notes",
-    "Tricks/IROS.2018.8593885.pdf",
-    "Tricks/未确认 409910.crdownload"
+    "Tricks/IROS.2018.8593885.pdf"
   ]
 }
