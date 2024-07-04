@@ -37,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/源码阅读/🏭OCS2库中MPC求解相关的代码结构.md",
+                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
                 "mode": "source",
                 "source": false
               }
@@ -122,7 +122,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "人形机器人/源码阅读/🏭OCS2库中MPC求解相关的代码结构.md",
+                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -139,7 +139,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "人形机器人/源码阅读/🏭OCS2库中MPC求解相关的代码结构.md",
+                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -162,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/源码阅读/🏭OCS2库中MPC求解相关的代码结构.md"
+                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md"
               }
             }
           }
@@ -185,21 +185,21 @@
   },
   "active": "384bc640e5ee7d9b",
   "lastOpenFiles": [
+    "人形机器人/源码阅读/🌟OCS2源码阅读.md",
+    "人形机器人/源码阅读/mpc/mpc节点.png",
+    "人形机器人/源码阅读/mpc/mpc_solver.png",
+    "人形机器人/源码阅读/mpc/mpc_base.png",
+    "人形机器人/工具/💫OCS2概要.md",
+    "人形机器人/源码阅读/🏭OCS2库中MPC求解相关的代码结构.md",
     "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
     "人形机器人/源码阅读/🕴代码风格.md",
     "人形机器人/源码阅读/新库编写注意事项.md",
     "人形机器人/源码阅读/状态估计.md",
-    "人形机器人/源码阅读/🏭OCS2库中MPC求解相关的代码结构.md",
-    "人形机器人/工具/💫OCS2概要.md",
-    "人形机器人/源码阅读/🌟OCS2源码阅读.md",
     "人形机器人/源码阅读/mpc/MPC求解调用关系.png",
-    "人形机器人/源码阅读/mpc/mpc节点.png",
     "人形机器人/源码阅读/mpc/reference类图.jpg",
     "未命名.md",
     "人形机器人/源码阅读/mpc/ReferenceManager继承关系.png",
-    "人形机器人/源码阅读/mpc/mpc_solver.png",
     "人形机器人/源码阅读/mpc",
-    "人形机器人/源码阅读/mpc/mpc_base.png",
     "人形机器人/文献阅读/A Unified MPC Framework.md",
     "人形机器人/文献阅读/👣步态分析.md",
     "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
@@ -217,7 +217,6 @@
     "FastPlanner⭐⭐.md",
     "L6-基于软约束和硬约束的轨迹优化.md",
     "工具技能学习/Ceres.md",
-    "理论学习/自动驾驶理论知识.md",
     "工具技能学习",
     "人形机器人/功能开发",
     "人形机器人/仿真&调试/pic/排查-相同输入耗时.png",
