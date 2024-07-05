@@ -85,7 +85,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "pinocchio",
+                "query": "st6ate",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -102,7 +102,8 @@
               "state": {}
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -183,7 +184,7 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "384bc640e5ee7d9b",
+  "active": "18a2952f279fa77d",
   "lastOpenFiles": [
     "人形机器人/源码阅读/🌟OCS2源码阅读.md",
     "人形机器人/源码阅读/mpc/mpc节点.png",
