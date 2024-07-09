@@ -13,3 +13,7 @@ refer:[pinocchio: DataTpl](https://gepettoweb.laas.fr/doc/stack-of-tasks/pinocch
 - `com`: 子树的质心。所以$com[0]$代表整个机器人的质心。
 - `dFda`: 力相对于关节加速度的变化。
 - `dHdq`: 空间动量相对于关节构型的变化。
+- `oMf`: 一个向量，其中包含了所有这些操作框架相对于世界坐标系的绝对位置和方向
+
+
+
