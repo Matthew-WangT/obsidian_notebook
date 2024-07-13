@@ -49,7 +49,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Tricks/linux&ROS.md",
+                "file": "Tricks/Some Scripts.md",
                 "mode": "source",
                 "source": false
               }
@@ -85,7 +85,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "wifi",
+                "query": "fishros",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -123,7 +123,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Tricks/linux&ROS.md",
+                "file": "Tricks/Some Scripts.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -140,7 +140,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Tricks/linux&ROS.md",
+                "file": "Tricks/Some Scripts.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -163,7 +163,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Tricks/linux&ROS.md"
+                "file": "Tricks/Some Scripts.md"
               }
             }
           }
@@ -186,9 +186,10 @@
   },
   "active": "0fe242c8168e8988",
   "lastOpenFiles": [
+    "Tricks/docker相关.md",
+    "Tricks/linux&ROS.md",
     "人形机器人/文献阅读/🐕‍🦺【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation.md",
     "人形机器人/工具/💫OCS2概要.md",
-    "Tricks/linux&ROS.md",
     "Tricks/git相关.md",
     "人形机器人/源码阅读/🏂WBC.md",
     "人形机器人/源码阅读/🌟OCS2源码阅读.md",
@@ -198,7 +199,6 @@
     "人形机器人/源码阅读/🤖plantIK.md",
     "人形机器人/源码阅读/新库编写注意事项.md",
     "Tricks/CMake常用变量.md",
-    "Tricks/docker相关.md",
     "Tricks/Some Scripts.md",
     "其他/KNT首次打开虚拟机必读操作步骤.md",
     "人形机器人/工具/pinocchio概念.md",
