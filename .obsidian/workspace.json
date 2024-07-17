@@ -49,7 +49,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/源码阅读/🌟OCS2源码阅读.md",
+                "file": "人形机器人/琐事/ros话题.md",
                 "mode": "source",
                 "source": false
               }
@@ -122,7 +122,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "人形机器人/源码阅读/🌟OCS2源码阅读.md",
+                "file": "人形机器人/琐事/ros话题.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -139,7 +139,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "人形机器人/源码阅读/🌟OCS2源码阅读.md",
+                "file": "人形机器人/琐事/ros话题.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -162,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/源码阅读/🌟OCS2源码阅读.md"
+                "file": "人形机器人/琐事/ros话题.md"
               }
             }
           }
@@ -185,6 +185,9 @@
   },
   "active": "0fe242c8168e8988",
   "lastOpenFiles": [
+    "人形机器人/源码阅读/🌟OCS2源码阅读.md",
+    "人形机器人/琐事/ros话题.md",
+    "人形机器人/琐事",
     "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
     "人形机器人/仿真&调试/🚧KUAVO-OCS2中的约束处理.md",
     "Tricks/Some Scripts.md",
@@ -194,7 +197,6 @@
     "人形机器人/工具/💫OCS2概要.md",
     "Tricks/git相关.md",
     "人形机器人/源码阅读/🏂WBC.md",
-    "人形机器人/源码阅读/🌟OCS2源码阅读.md",
     "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
     "人形机器人/源码阅读/🏭OCS2库中MPC求解相关的代码结构.md",
     "人形机器人/源码阅读/🕴代码风格.md",
@@ -210,7 +212,6 @@
     "人形机器人/仿真&调试/mpc精度问题.md",
     "人形机器人/工具/动作捕捉设备.md",
     "人形机器人/工具/Drake概念.md",
-    "人形机器人/文献阅读/ocs2_Crocoddyl 代码调研.md",
     "人形机器人/源码阅读/mpc/mpc节点.png",
     "人形机器人/源码阅读/mpc/mpc_solver.png",
     "人形机器人/源码阅读/mpc/mpc_base.png",
@@ -224,7 +225,6 @@
     "人形机器人/仿真&调试/pic/排查-不同输入耗时.jpg",
     "人形机器人/仿真&调试/pic/排查-limit-100.png",
     "人形机器人/pic/Pasted image 20240520120104.png",
-    "人形机器人/未命名",
     "人形机器人/仿真&调试/pic",
     "基础知识/矩阵计算",
     "运动规划学习/optimal-control-lecture-notes/figs",
