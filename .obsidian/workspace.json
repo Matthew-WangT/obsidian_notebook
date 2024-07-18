@@ -37,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/工具/pinocchio概念.md",
+                "file": "人形机器人/琐事/ros话题.md",
                 "mode": "source",
                 "source": false
               }
@@ -49,14 +49,14 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/琐事/ros话题.md",
+                "file": "人形机器人/源码阅读/🌟OCS2源码阅读.md",
                 "mode": "source",
                 "source": false
               }
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -85,7 +85,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "fishros",
+                "query": "add",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -183,28 +183,28 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "0fe242c8168e8988",
+  "active": "384bc640e5ee7d9b",
   "lastOpenFiles": [
-    "人形机器人/pic/ocs2话题.png",
     "人形机器人/工具/pinocchio概念.md",
-    "人形机器人/琐事/ros话题.md",
-    "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
     "人形机器人/源码阅读/🌟OCS2源码阅读.md",
+    "人形机器人/工具/💫OCS2概要.md",
+    "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
+    "人形机器人/琐事/ros话题.md",
+    "Tricks/git相关.md",
+    "Tricks/CMake常用变量.md",
+    "Tricks/docker相关.md",
+    "Tricks/Some Scripts.md",
+    "Tricks/linux&ROS.md",
+    "人形机器人/pic/ocs2话题.png",
     "人形机器人/琐事",
     "人形机器人/仿真&调试/🚧KUAVO-OCS2中的约束处理.md",
-    "Tricks/Some Scripts.md",
-    "Tricks/docker相关.md",
-    "Tricks/linux&ROS.md",
     "人形机器人/文献阅读/🐕‍🦺【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation.md",
-    "人形机器人/工具/💫OCS2概要.md",
-    "Tricks/git相关.md",
     "人形机器人/源码阅读/🏂WBC.md",
     "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
     "人形机器人/源码阅读/🏭OCS2库中MPC求解相关的代码结构.md",
     "人形机器人/源码阅读/🕴代码风格.md",
     "人形机器人/源码阅读/🤖plantIK.md",
     "人形机器人/源码阅读/新库编写注意事项.md",
-    "Tricks/CMake常用变量.md",
     "其他/KNT首次打开虚拟机必读操作步骤.md",
     "人形机器人/源码阅读/状态估计.md",
     "人形机器人/仿真&调试/人形机器人库安装.md",
