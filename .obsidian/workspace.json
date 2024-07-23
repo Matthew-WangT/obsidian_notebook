@@ -54,19 +54,9 @@
                 "source": false
               }
             }
-          },
-          {
-            "id": "c292c8bf779b5355",
-            "type": "leaf",
-            "state": {
-              "type": "release-notes",
-              "state": {
-                "currentVersion": "1.6.7"
-              }
-            }
           }
         ],
-        "currentTab": 4
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -95,7 +85,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "docker run",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -112,8 +102,7 @@
               "state": {}
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -194,7 +183,7 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "c292c8bf779b5355",
+  "active": "f916d0a759a2bda0",
   "lastOpenFiles": [
     "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
     "Tricks/linux&ROS.md",
