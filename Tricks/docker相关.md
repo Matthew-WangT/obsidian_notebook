@@ -133,3 +133,23 @@ docker run -it --net host \
         fishros2/ros:noetic-desktop-full  \
         /bin/bash 
 ```
+
+# 配置代理
+1. 创建一个新的配置文件 `/etc/systemd/system/docker.service.d/http-proxy.conf`：
+```bash
+sudo mkdir -p /etc/systemd/system/docker.service.d
+sudo touch /etc/systemd/system/docker.service.d/http-proxy.conf`
+```
+    
+2. 编辑 `http-proxy.conf` 文件，添加以下内容来设置 HTTP 和 HTTPS 代理：
+```bash 
+[Service]
+Environment="HTTP_PROXY=http://127.0.0.1:7890/"
+Environment="HTTPS_PROXY=http://127.0.0.1:7890/"
+Environment="NO_PROXY=localhost,127.0.0.1,.example.com"
+```
+请将 `http://127.0.0.1:7890` 为代理服务器地址 。    
+3. 应用配置更改并重启 Docker 服务：
+```bash
+sudo systemctl daemon-reload sudo systemctl restart docker
+```
