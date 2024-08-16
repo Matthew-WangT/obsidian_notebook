@@ -16,4 +16,6 @@ refer:[pinocchio: DataTpl](https://gepettoweb.laas.fr/doc/stack-of-tasks/pinocch
 - `oMf`: 一个向量，其中包含了所有这些操作框架相对于世界坐标系的绝对位置和方向
 
 
+# 安装&&源码构建
+https://stack-of-tasks.github.io/pinocchio/download.html
 
