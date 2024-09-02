@@ -49,7 +49,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Tricks/git相关.md",
+                "file": "人形机器人/文献阅读/Constraint Handling in Continuous-Time DDP-Based Model Predictive Control (ICRA 2021 Presentation).md",
                 "mode": "source",
                 "source": false
               }
@@ -122,7 +122,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Tricks/git相关.md",
+                "file": "人形机器人/文献阅读/Constraint Handling in Continuous-Time DDP-Based Model Predictive Control (ICRA 2021 Presentation).md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -139,7 +139,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Tricks/git相关.md",
+                "file": "人形机器人/文献阅读/Constraint Handling in Continuous-Time DDP-Based Model Predictive Control (ICRA 2021 Presentation).md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -162,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Tricks/git相关.md"
+                "file": "人形机器人/文献阅读/Constraint Handling in Continuous-Time DDP-Based Model Predictive Control (ICRA 2021 Presentation).md"
               }
             }
           }
@@ -185,6 +185,7 @@
   },
   "active": "0fe242c8168e8988",
   "lastOpenFiles": [
+    "Tricks/git相关.md",
     "理论学习/优化.md",
     "理论学习/机器人学中的优化.md",
     "人形机器人/工具/pinocchio概念.md",
@@ -196,7 +197,6 @@
     "人形机器人/工具/some API in drake.md",
     "人形机器人/工具/some API in pinocchio.md",
     "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
-    "Tricks/git相关.md",
     "Tricks/linux&ROS.md",
     "conflict-files-obsidian-git.md",
     "人形机器人/琐事/ros话题.md",
