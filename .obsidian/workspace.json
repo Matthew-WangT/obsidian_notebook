@@ -49,7 +49,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/文献阅读/Constraint Handling in Continuous-Time DDP-Based Model Predictive Control (ICRA 2021 Presentation).md",
+                "file": "Tricks/CMake常用变量.md",
                 "mode": "source",
                 "source": false
               }
@@ -85,7 +85,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "casadi",
+                "query": "--install",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -102,7 +102,8 @@
               "state": {}
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -122,7 +123,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "人形机器人/文献阅读/Constraint Handling in Continuous-Time DDP-Based Model Predictive Control (ICRA 2021 Presentation).md",
+                "file": "Tricks/CMake常用变量.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -139,7 +140,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "人形机器人/文献阅读/Constraint Handling in Continuous-Time DDP-Based Model Predictive Control (ICRA 2021 Presentation).md",
+                "file": "Tricks/CMake常用变量.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -162,7 +163,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/文献阅读/Constraint Handling in Continuous-Time DDP-Based Model Predictive Control (ICRA 2021 Presentation).md"
+                "file": "Tricks/CMake常用变量.md"
               }
             }
           }
@@ -185,24 +186,27 @@
   },
   "active": "0fe242c8168e8988",
   "lastOpenFiles": [
+    "运动规划学习/FastPlanner.md",
+    "其他/KNT首次打开虚拟机必读操作步骤.md",
+    "Tricks/linux&ROS.md",
+    "Tricks/Some Scripts.md",
+    "Tricks/CMake常用变量.md",
+    "人形机器人/仿真&调试/人形机器人库安装.md",
+    "人形机器人/仿真&调试/新机器人调试流程.md",
     "Tricks/git相关.md",
+    "Tricks/docker相关.md",
+    "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
+    "人形机器人/文献阅读/Constraint Handling in Continuous-Time DDP-Based Model Predictive Control (ICRA 2021 Presentation).md",
     "理论学习/优化.md",
     "理论学习/机器人学中的优化.md",
     "人形机器人/工具/pinocchio概念.md",
-    "Tricks/Some Scripts.md",
-    "人形机器人/仿真&调试/人形机器人库安装.md",
-    "Tricks/docker相关.md",
-    "Tricks/CMake常用变量.md",
     "人形机器人/文献阅读/🐕‍🦺【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation.md",
     "人形机器人/工具/some API in drake.md",
     "人形机器人/工具/some API in pinocchio.md",
-    "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
-    "Tricks/linux&ROS.md",
     "conflict-files-obsidian-git.md",
     "人形机器人/琐事/ros话题.md",
     "人形机器人/源码阅读/🌟OCS2源码阅读.md",
     "人形机器人/仿真&调试/调试.md",
-    "其他/KNT首次打开虚拟机必读操作步骤.md",
     "人形机器人/工具/💫OCS2概要.md",
     "人形机器人/pic/ocs2话题.png",
     "人形机器人/琐事",
@@ -210,9 +214,6 @@
     "人形机器人/源码阅读/🏂WBC.md",
     "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
     "人形机器人/源码阅读/🏭OCS2库中MPC求解相关的代码结构.md",
-    "人形机器人/源码阅读/🕴代码风格.md",
-    "人形机器人/源码阅读/🤖plantIK.md",
-    "人形机器人/源码阅读/新库编写注意事项.md",
     "人形机器人/源码阅读/mpc/mpc节点.png",
     "人形机器人/源码阅读/mpc/mpc_solver.png",
     "人形机器人/源码阅读/mpc/mpc_base.png",
