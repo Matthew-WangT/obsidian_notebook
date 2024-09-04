@@ -113,3 +113,9 @@ chsh --shell /bin/zsh root
 ```bash
 sudo nmcli dev wifi connect "motion_capture_asus_5G" password "motion_capture"
 ```
+
+# 忘记wifi
+
+```bash
+
+```
