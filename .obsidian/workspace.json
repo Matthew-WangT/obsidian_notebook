@@ -49,7 +49,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
+                "file": "Tricks/docker相关.md",
                 "mode": "source",
                 "source": false
               }
@@ -85,7 +85,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "docker run",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -122,7 +122,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
+                "file": "Tricks/docker相关.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -139,7 +139,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
+                "file": "Tricks/docker相关.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -162,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md"
+                "file": "Tricks/docker相关.md"
               }
             }
           }
@@ -175,44 +175,44 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "switcher:打开快速切换": false,
-      "graph:查看关系图谱": false,
-      "canvas:新建白板": false,
-      "daily-notes:打开/创建今天的日记": false,
-      "templates:插入模板": false,
-      "command-palette:打开命令面板": false
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
     }
   },
   "active": "0fe242c8168e8988",
   "lastOpenFiles": [
-    "理论学习/机器人学中的优化.md",
-    "其他/KNT源码阅读⭐⭐⭐.md",
-    "人形机器人/工具/💫OCS2概要.md",
-    "人形机器人/工具/动作捕捉设备.md",
-    "人形机器人/工具/some API in pinocchio.md",
-    "人形机器人/工具/some API in drake.md",
-    "人形机器人/工具/pinocchio概念.md",
-    "人形机器人/工具/drake课程学习.md",
-    "人形机器人/工具/Drake概念.md",
-    "人形机器人/功能开发/添加 mpc 的单个 policy 在plotjuggle中可视化的功能.md",
-    "人形机器人/文献阅读/🐕‍🦺【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation.md",
-    "运动规划学习/四足规控.md",
-    "运动规划学习/数学概念.md",
-    "人形机器人/源码阅读/状态估计.md",
-    "人形机器人/源码阅读/新库编写注意事项.md",
-    "人形机器人/源码阅读/🤖plantIK.md",
-    "人形机器人/源码阅读/🕴代码风格.md",
-    "人形机器人/文献阅读/A Unified MPC Framework.md",
-    "人形机器人/文献阅读/A Unified MPC Framework wujiayang.md",
-    "人形机器人/文献阅读/ocs2_Crocoddyl 代码调研.md",
-    "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
+    "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
+    "理论学习/优化.md",
+    "Tricks/linux&ROS.md",
+    "Tricks/Some Scripts.md",
+    "conflict-files-obsidian-git.md",
+    "人形机器人/琐事/ros话题.md",
     "人形机器人/源码阅读/🌟OCS2源码阅读.md",
-    "人形机器人/文献阅读/Zero Dynamics, Pendulum Models, and Angular Momentum in Feedback Control of Bipedal Locomotion.md",
-    "人形机器人/文献阅读/Constraint Handling in Continuous-Time DDP-Based Model Predictive Control (ICRA 2021 Presentation).md",
+    "人形机器人/文献阅读/🐕‍🦺【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation.md",
+    "人形机器人/仿真&调试/调试.md",
+    "其他/KNT首次打开虚拟机必读操作步骤.md",
+    "人形机器人/工具/pinocchio概念.md",
+    "人形机器人/工具/💫OCS2概要.md",
+    "Tricks/git相关.md",
     "Tricks/CMake常用变量.md",
     "Tricks/docker相关.md",
     "人形机器人/pic/ocs2话题.png",
     "人形机器人/琐事",
+    "人形机器人/仿真&调试/🚧KUAVO-OCS2中的约束处理.md",
+    "人形机器人/源码阅读/🏂WBC.md",
+    "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
+    "人形机器人/源码阅读/🏭OCS2库中MPC求解相关的代码结构.md",
+    "人形机器人/源码阅读/🕴代码风格.md",
+    "人形机器人/源码阅读/🤖plantIK.md",
+    "人形机器人/源码阅读/新库编写注意事项.md",
+    "人形机器人/源码阅读/状态估计.md",
+    "人形机器人/仿真&调试/人形机器人库安装.md",
+    "人形机器人/仿真&调试/新机器人调试流程.md",
+    "人形机器人/仿真&调试/状态估计调试寄录.md",
     "人形机器人/源码阅读/mpc/mpc节点.png",
     "人形机器人/源码阅读/mpc/mpc_solver.png",
     "人形机器人/源码阅读/mpc/mpc_base.png",
