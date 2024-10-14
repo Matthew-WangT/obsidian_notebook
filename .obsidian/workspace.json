@@ -73,7 +73,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/源码阅读/🏭OCS2库中MPC求解相关的代码结构.md",
+                "file": "人形机器人/功能开发/搬箱子.md",
                 "mode": "source",
                 "source": false
               }
@@ -146,7 +146,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "人形机器人/源码阅读/🏭OCS2库中MPC求解相关的代码结构.md",
+                "file": "人形机器人/功能开发/搬箱子.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -163,7 +163,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "人形机器人/源码阅读/🏭OCS2库中MPC求解相关的代码结构.md",
+                "file": "人形机器人/功能开发/搬箱子.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -186,7 +186,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/源码阅读/🏭OCS2库中MPC求解相关的代码结构.md"
+                "file": "人形机器人/功能开发/搬箱子.md"
               }
             }
           }
@@ -209,8 +209,8 @@
   },
   "active": "eb8fbe27727d204e",
   "lastOpenFiles": [
-    "人形机器人/源码阅读/🤖plantIK.md",
     "人形机器人/源码阅读/🏭OCS2库中MPC求解相关的代码结构.md",
+    "人形机器人/源码阅读/🤖plantIK.md",
     "人形机器人/功能开发/手臂接口.md",
     "人形机器人/源码阅读/🌟OCS2源码阅读.md",
     "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
