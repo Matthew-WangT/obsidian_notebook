@@ -73,7 +73,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/功能开发/搬箱子.md",
+                "file": "人形机器人/源码阅读/🌟OCS2源码阅读.md",
                 "mode": "source",
                 "source": false
               }
@@ -109,7 +109,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "an uni",
+                "query": "rbd",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -126,7 +126,8 @@
               "state": {}
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -146,7 +147,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "人形机器人/功能开发/搬箱子.md",
+                "file": "人形机器人/源码阅读/🌟OCS2源码阅读.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -163,7 +164,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "人形机器人/功能开发/搬箱子.md",
+                "file": "人形机器人/源码阅读/🌟OCS2源码阅读.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -186,7 +187,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/功能开发/搬箱子.md"
+                "file": "人形机器人/源码阅读/🌟OCS2源码阅读.md"
               }
             }
           }
@@ -209,6 +210,7 @@
   },
   "active": "eb8fbe27727d204e",
   "lastOpenFiles": [
+    "人形机器人/功能开发/搬箱子.md",
     "人形机器人/源码阅读/🏭OCS2库中MPC求解相关的代码结构.md",
     "人形机器人/源码阅读/🤖plantIK.md",
     "人形机器人/功能开发/手臂接口.md",
@@ -225,7 +227,6 @@
     "人形机器人/工具/💫OCS2概要.md",
     "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
     "理论学习/⛳动力学.md",
-    "人形机器人/功能开发/搬箱子.md",
     "人形机器人/仿真&调试/【问题排查】ik求解时间过长.md",
     "人形机器人/仿真&调试/mpc精度问题.md",
     "Tricks/linux&ROS.md",
