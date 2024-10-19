@@ -91,3 +91,5 @@ $$
 ## 验证
 - 编写完毕后，仅靠该项机器人会跌倒，但将centroidalModelType换为全质心动力学后,仅靠质心动力学task即可维持机器人正常站立，初步验证了该方法的正确性。
 - 分支：matthew/dev/wbc-add-CM-task
+
+# 质心相关Task
