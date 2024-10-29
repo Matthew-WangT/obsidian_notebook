@@ -67,12 +67,14 @@
             "id": "ce86fe2d49bf9eb4",
             "type": "leaf",
             "state": {
-              "type": "release-notes",
+              "type": "markdown",
               "state": {
-                "currentVersion": "1.7.4"
+                "file": "工具技能学习/行为树学习.md",
+                "mode": "source",
+                "source": false
               },
               "icon": "lucide-file",
-              "title": "Release Notes 1.7.4"
+              "title": "行为树学习"
             }
           },
           {
@@ -176,7 +178,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
+                "file": "工具技能学习/行为树学习.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -186,7 +188,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "📊OCS2 MPC移植 的反向链接列表"
+              "title": "行为树学习 的反向链接列表"
             }
           },
           {
@@ -195,12 +197,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
+                "file": "工具技能学习/行为树学习.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "📊OCS2 MPC移植 的出链列表"
+              "title": "行为树学习 的出链列表"
             }
           },
           {
@@ -222,10 +224,10 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md"
+                "file": "工具技能学习/行为树学习.md"
               },
               "icon": "lucide-list",
-              "title": "📊OCS2 MPC移植 的大纲"
+              "title": "行为树学习 的大纲"
             }
           }
         ],
