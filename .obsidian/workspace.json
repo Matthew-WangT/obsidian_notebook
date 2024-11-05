@@ -97,16 +97,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/工具/some API in pinocchio.md",
+                "file": "人形机器人/功能开发/近期案例搬箱子.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "some API in pinocchio"
+              "title": "近期案例搬箱子"
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 6
       }
     ],
     "direction": "vertical"
@@ -224,10 +224,10 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Tricks/linux&ROS.md"
+                "file": "人形机器人/功能开发/近期案例搬箱子.md"
               },
               "icon": "lucide-list",
-              "title": "linux&ROS 的大纲"
+              "title": "近期案例搬箱子 的大纲"
             }
           }
         ],
@@ -247,8 +247,10 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "ce86fe2d49bf9eb4",
+  "active": "eb8fbe27727d204e",
   "lastOpenFiles": [
+    "人形机器人/工具/some API in pinocchio.md",
+    "Tricks/linux&ROS.md",
     "Tricks/git相关.md",
     "Tricks/docker相关.md",
     "Tricks/Some Scripts.md",
@@ -273,8 +275,6 @@
     "运动规划学习/FastPlanner代码核心公式推导.md",
     "FastPlanner⭐⭐.md",
     "运动规划学习/FastPlanner.md",
-    "运动规划学习/优化方法.md",
-    "运动规划学习/优化器.md",
     "人形机器人/pic/ocs2话题.png",
     "人形机器人/琐事",
     "人形机器人/源码阅读/mpc/mpc节点.png",
