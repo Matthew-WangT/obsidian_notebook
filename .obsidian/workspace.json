@@ -104,9 +104,21 @@
               "icon": "lucide-file",
               "title": "近期案例搬箱子"
             }
+          },
+          {
+            "id": "33791b5206a85c0a",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.7.5"
+              },
+              "icon": "lucide-file",
+              "title": "Release Notes 1.7.5"
+            }
           }
         ],
-        "currentTab": 6
+        "currentTab": 7
       }
     ],
     "direction": "vertical"
@@ -247,7 +259,7 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "eb8fbe27727d204e",
+  "active": "33791b5206a85c0a",
   "lastOpenFiles": [
     "人形机器人/工具/some API in pinocchio.md",
     "Tricks/linux&ROS.md",
