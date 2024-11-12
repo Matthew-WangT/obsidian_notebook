@@ -111,12 +111,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/功能开发/近期案例搬箱子.md",
+                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "近期案例搬箱子"
+              "title": "📊OCS2 MPC移植"
             }
           }
         ],
@@ -151,7 +151,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "rbd",
+                "query": "rbdocs",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -238,10 +238,10 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/功能开发/近期案例搬箱子.md"
+                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md"
               },
               "icon": "lucide-list",
-              "title": "近期案例搬箱子 的大纲"
+              "title": "📊OCS2 MPC移植 的大纲"
             }
           }
         ],
@@ -263,8 +263,14 @@
   },
   "active": "33791b5206a85c0a",
   "lastOpenFiles": [
-    "人形机器人/功能开发/手臂接口.md",
+    "人形机器人/仿真&调试/【问题排查】ik求解时间过长.md",
+    "人形机器人/工具/pinocchio概念.md",
+    "人形机器人/工具/动作捕捉设备.md",
+    "人形机器人/工具/💫OCS2概要.md",
+    "人形机器人/源码阅读/🏭OCS2库中MPC求解相关的代码结构.md",
+    "人形机器人/源码阅读/🌟OCS2源码阅读.md",
     "人形机器人/功能开发/近期案例搬箱子.md",
+    "人形机器人/功能开发/手臂接口.md",
     "人形机器人/工具/some API in pinocchio.md",
     "Tricks/linux&ROS.md",
     "Tricks/git相关.md",
@@ -276,7 +282,6 @@
     "人形机器人/功能开发/添加 mpc 的单个 policy 在plotjuggle中可视化的功能.md",
     "人形机器人/仿真&调试/状态估计调试寄录.md",
     "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
-    "人形机器人/源码阅读/🌟OCS2源码阅读.md",
     "人形机器人/文献阅读/Zero Dynamics, Pendulum Models, and Angular Momentum in Feedback Control of Bipedal Locomotion.md",
     "人形机器人/文献阅读/ToLearn List.md",
     "人形机器人/文献阅读/ocs2_Crocoddyl原理调研.md",
@@ -284,11 +289,6 @@
     "人形机器人/文献阅读/Constraint Handling in Continuous-Time DDP-Based Model Predictive Control (ICRA 2021 Presentation).md",
     "人形机器人/文献阅读/A Unified MPC Framework wujiayang.md",
     "人形机器人/文献阅读/👣步态分析.md",
-    "人形机器人/文献阅读/🐕‍🦺【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation.md",
-    "运动规划学习/L5-Minimum Snap.md",
-    "运动规划学习/L4-KinoDynamics.md",
-    "运动规划学习/FastPlanner代码核心公式推导.md",
-    "FastPlanner⭐⭐.md",
     "人形机器人/pic/ocs2话题.png",
     "人形机器人/琐事",
     "人形机器人/源码阅读/mpc/mpc节点.png",
