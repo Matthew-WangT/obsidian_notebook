@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/功能开发/近期案例搬箱子.md",
+                "file": "运动规划学习/FastPlanner.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "近期案例搬箱子"
+              "title": "FastPlanner"
             }
           }
         ]
@@ -139,10 +139,10 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/功能开发/近期案例搬箱子.md"
+                "file": "运动规划学习/FastPlanner.md"
               },
               "icon": "lucide-list",
-              "title": "近期案例搬箱子 的大纲"
+              "title": "FastPlanner 的大纲"
             }
           }
         ],
@@ -164,9 +164,17 @@
   },
   "active": "eb8fbe27727d204e",
   "lastOpenFiles": [
+    "运动规划学习/Btraj.md",
+    "理论学习/机器人学中的优化.md",
+    "理论学习/自动驾驶理论知识.md",
+    "理论学习/优化.md",
+    "运动规划学习/FastPlanner代码核心公式推导.md",
+    "运动规划学习/L4-KinoDynamics.md",
+    "运动规划学习/L5-Minimum Snap.md",
+    "运动规划学习/L6-基于软约束和硬约束的轨迹优化⭐⭐.md",
+    "人形机器人/功能开发/近期案例搬箱子.md",
     "Tricks/Some Scripts.md",
     "Tricks/linux&ROS.md",
-    "人形机器人/功能开发/近期案例搬箱子.md",
     "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
     "人形机器人/文献阅读/🐕‍🦺【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation.md",
     "人形机器人/仿真&调试/【问题排查】ik求解时间过长.md",
@@ -182,14 +190,6 @@
     "人形机器人/文献阅读/A Unified MPC Framework.md",
     "人形机器人/琐事/ros话题.md",
     "人形机器人/琐事/遥操作版本定型.md",
-    "人形机器人/功能开发/添加 mpc 的单个 policy 在plotjuggle中可视化的功能.md",
-    "人形机器人/仿真&调试/状态估计调试寄录.md",
-    "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
-    "人形机器人/文献阅读/Zero Dynamics, Pendulum Models, and Angular Momentum in Feedback Control of Bipedal Locomotion.md",
-    "人形机器人/文献阅读/ToLearn List.md",
-    "人形机器人/文献阅读/ocs2_Crocoddyl原理调研.md",
-    "人形机器人/文献阅读/ocs2_Crocoddyl 代码调研.md",
-    "人形机器人/文献阅读/Constraint Handling in Continuous-Time DDP-Based Model Predictive Control (ICRA 2021 Presentation).md",
     "人形机器人/pic/ocs2话题.png",
     "人形机器人/琐事",
     "人形机器人/源码阅读/mpc/mpc节点.png",
