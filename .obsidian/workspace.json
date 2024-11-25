@@ -22,6 +22,18 @@
             }
           },
           {
+            "id": "44b1c9b0aa7e4126",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.7.7"
+              },
+              "icon": "lucide-file",
+              "title": "Release Notes 1.7.7"
+            }
+          },
+          {
             "id": "f33cf56aebb353d9",
             "type": "leaf",
             "state": {
@@ -35,7 +47,8 @@
               "title": "🏂WBC"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -152,11 +165,9 @@
             "type": "leaf",
             "state": {
               "type": "outline",
-              "state": {
-                "file": "人形机器人/仿真&调试/📊OCS2 MPC移植.md"
-              },
+              "state": {},
               "icon": "lucide-list",
-              "title": "📊OCS2 MPC移植 的大纲"
+              "title": "大纲"
             }
           }
         ],
@@ -176,7 +187,7 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "eb8fbe27727d204e",
+  "active": "44b1c9b0aa7e4126",
   "lastOpenFiles": [
     "人形机器人/功能开发/近期案例搬箱子.md",
     "人形机器人/源码阅读/🏂WBC.md",
