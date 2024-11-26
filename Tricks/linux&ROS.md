@@ -119,3 +119,64 @@ sudo nmcli dev wifi connect "motion_capture_asus_5G" password "motion_capture"
 ```bash
 
 ```
+
+# adb安装apk
+
+```bash
+sudo usermod -aG plugdev $USER
+```
+
+### 1. 检查用户组
+
+确保你的用户在 `plugdev` 组中。你可以使用以下命令检查：
+```bash
+groups
+```
+如果你没有看到 `plugdev`，可以通过以下命令将用户添加到 `plugdev` 组：
+```bash
+sudo usermod -aG plugdev $USER
+```
+然后重新登录以使更改生效。
+
+### 2. 检查 udev 规则
+
+确保你的系统中有正确的 udev 规则来允许 `adb` 访问设备。你可以通过以下步骤检查和创建这些规则：
+#### 2.1 创建或编辑 udev 规则文件
+
+创建一个新的 udev 规则文件，或者编辑现有的规则文件：
+```bash
+sudo nano /etc/udev/rules.d/51-android.rules
+```
+#### 2.2 添加规则
+在文件中添加以下内容（根据你的设备供应商 ID 进行调整）：
+```bash
+SUBSYSTEM=="usb", ATTR{idVendor}=="xxxx", MODE="0666", GROUP="plugdev"
+```
+其中 `xxxx` 是你的设备供应商 ID。你可以通过以下命令找到设备的供应商 ID：
+```bash
+lsusb
+```
+你会看到类似以下的输出：
+```bash
+Bus 001 Device 002: ID 18d1:4ee7 Google Inc.
+```
+在这个例子中，`18d1` 是供应商 ID。
+#### 2.3 重新加载 udev 规则
+保存文件并退出编辑器，然后重新加载 udev 规则：
+```bash
+sudo udevadm control --reload-rules
+sudo udevadm trigger
+```
+### 3. 重启 adb 服务
+有时，重启 `adb` 服务可以解决问题：
+
+```bash
+adb kill-server
+adb start-server
+```
+### 4. 重新连接设备
+
+断开并重新连接你的 Android 设备，然后再次尝试使用 `adb` 命令：
+```bash
+adb devices
+```
