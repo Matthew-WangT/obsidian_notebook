@@ -52,7 +52,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "input",
+                "query": "debugin",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -73,7 +73,8 @@
               "title": "书签"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -162,7 +163,7 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "f33cf56aebb353d9",
+  "active": "18a2952f279fa77d",
   "lastOpenFiles": [
     "人形机器人/仿真&调试/🚧KUAVO-OCS2中的约束处理.md",
     "人形机器人/功能开发/提高足式机器人全身操作效率.md",
