@@ -52,7 +52,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "debugin",
+                "query": "条件数",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -73,7 +73,8 @@
               "title": "书签"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -164,13 +165,15 @@
   },
   "active": "f33cf56aebb353d9",
   "lastOpenFiles": [
+    "理论学习/机器人学中的优化.md",
+    "人形机器人/文献阅读/Constraint Handling in Continuous-Time DDP-Based Model Predictive Control (ICRA 2021 Presentation).md",
+    "人形机器人/源码阅读/🏂WBC.md",
     "人形机器人/源码阅读/🏭OCS2库中MPC求解相关的代码结构.md",
     "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
     "人形机器人/源码阅读/🌟OCS2源码阅读.md",
     "人形机器人/工具/💫OCS2概要.md",
     "人形机器人/功能开发/提高足式机器人全身操作效率.md",
     "人形机器人/仿真&调试/🚧KUAVO-OCS2中的约束处理.md",
-    "人形机器人/源码阅读/🏂WBC.md",
     "人形机器人/仿真&调试/调试.md",
     "人形机器人/仿真&调试/🚶Walk Like Human.md",
     "人形机器人/仿真&调试/【问题排查】ik求解时间过长.md",
@@ -188,8 +191,6 @@
     "Tricks/linux&ROS.md",
     "Tricks/Some Scripts.md",
     "人形机器人/功能开发/添加 mpc 的单个 policy 在plotjuggle中可视化的功能.md",
-    "人形机器人/功能开发/手臂接口.md",
-    "其他/KNT首次打开虚拟机必读操作步骤.md",
     "人形机器人/pic/ocs2话题.png",
     "人形机器人/琐事",
     "人形机器人/源码阅读/mpc/mpc节点.png",
