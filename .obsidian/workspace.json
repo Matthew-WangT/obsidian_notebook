@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "运动规划学习/FastPlanner.md",
+                "file": "运动规划学习/FastPlanner代码核心公式推导.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "FastPlanner"
+              "title": "FastPlanner代码核心公式推导"
             }
           }
         ]
@@ -139,10 +139,10 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "运动规划学习/FastPlanner.md"
+                "file": "运动规划学习/FastPlanner代码核心公式推导.md"
               },
               "icon": "lucide-list",
-              "title": "FastPlanner 的大纲"
+              "title": "FastPlanner代码核心公式推导 的大纲"
             }
           }
         ],
@@ -164,6 +164,8 @@
   },
   "active": "f33cf56aebb353d9",
   "lastOpenFiles": [
+    "运动规划学习/FastPlanner.md",
+    "L6-基于软约束和硬约束的轨迹优化.md",
     "人形机器人/源码阅读/状态估计.md",
     "人形机器人/源码阅读/新库编写注意事项.md",
     "人形机器人/源码阅读/🤖plantIK.md",
@@ -188,8 +190,6 @@
     "人形机器人/仿真&调试/mpc精度问题.md",
     "人形机器人/仿真&调试/状态估计调试寄录.md",
     "人形机器人/仿真&调试/新机器人调试流程.md",
-    "人形机器人/仿真&调试/人形机器人库安装.md",
-    "人形机器人/仿真&调试/调试.md",
     "人形机器人/pic/ocs2话题.png",
     "人形机器人/琐事",
     "人形机器人/源码阅读/mpc/mpc节点.png",
