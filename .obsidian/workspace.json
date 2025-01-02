@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "运动规划学习/FastPlanner代码核心公式推导.md",
+                "file": "人形机器人/功能开发/近期案例搬箱子.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "FastPlanner代码核心公式推导"
+              "title": "近期案例搬箱子"
             }
           }
         ]
@@ -139,10 +139,10 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "运动规划学习/FastPlanner代码核心公式推导.md"
+                "file": "人形机器人/功能开发/近期案例搬箱子.md"
               },
               "icon": "lucide-list",
-              "title": "FastPlanner代码核心公式推导 的大纲"
+              "title": "近期案例搬箱子 的大纲"
             }
           }
         ],
@@ -164,16 +164,17 @@
   },
   "active": "f33cf56aebb353d9",
   "lastOpenFiles": [
-    "运动规划学习/FastPlanner.md",
-    "L6-基于软约束和硬约束的轨迹优化.md",
+    "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
+    "人形机器人/源码阅读/🌟OCS2源码阅读.md",
     "人形机器人/源码阅读/状态估计.md",
     "人形机器人/源码阅读/新库编写注意事项.md",
     "人形机器人/源码阅读/🤖plantIK.md",
-    "人形机器人/源码阅读/🕴代码风格.md",
     "人形机器人/源码阅读/🏭OCS2库中MPC求解相关的代码结构.md",
+    "L6-基于软约束和硬约束的轨迹优化.md",
+    "运动规划学习/FastPlanner代码核心公式推导.md",
+    "运动规划学习/FastPlanner.md",
+    "人形机器人/源码阅读/🕴代码风格.md",
     "人形机器人/源码阅读/🏂WBC.md",
-    "人形机器人/源码阅读/🌟OCS2源码阅读.md",
-    "人形机器人/源码阅读/⭐⭐⭐kuavo_opensource等源码阅读.md",
     "人形机器人/琐事/ros话题.md",
     "人形机器人/琐事/遥操作版本定型.md",
     "人形机器人/功能开发/添加 mpc 的单个 policy 在plotjuggle中可视化的功能.md",
@@ -189,7 +190,6 @@
     "人形机器人/工具/💫OCS2概要.md",
     "人形机器人/仿真&调试/mpc精度问题.md",
     "人形机器人/仿真&调试/状态估计调试寄录.md",
-    "人形机器人/仿真&调试/新机器人调试流程.md",
     "人形机器人/pic/ocs2话题.png",
     "人形机器人/琐事",
     "人形机器人/源码阅读/mpc/mpc节点.png",
