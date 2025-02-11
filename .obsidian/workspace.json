@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/功能开发/近期案例搬箱子.md",
+                "file": "人形机器人/项目管理/算法部门工作流程.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "近期案例搬箱子"
+              "title": "算法部门工作流程"
             }
           }
         ]
@@ -140,13 +140,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/功能开发/近期案例搬箱子.md",
+                "file": "人形机器人/项目管理/算法部门工作流程.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "近期案例搬箱子 的大纲"
+              "title": "算法部门工作流程 的大纲"
             }
           }
         ],
@@ -168,6 +168,9 @@
   },
   "active": "f33cf56aebb353d9",
   "lastOpenFiles": [
+    "人形机器人/功能开发/近期案例搬箱子.md",
+    "人形机器人/项目管理/算法部门工作流程.md",
+    "人形机器人/项目管理",
     "人形机器人/仿真&调试/新机器人调试流程.md",
     "人形机器人/仿真&调试/🚶Walk Like Human.md",
     "FastPlanner⭐⭐.md",
@@ -178,7 +181,6 @@
     "人形机器人/源码阅读/🏂WBC.md",
     "人形机器人/仿真&调试/【问题排查】ik求解时间过长.md",
     "人形机器人/文献阅读/A Unified MPC Framework.md",
-    "人形机器人/功能开发/近期案例搬箱子.md",
     "人形机器人/功能开发/2025年计划.md",
     "运动规划学习/FastPlanner代码核心公式推导.md",
     "基础知识/矩阵计算/😼矩阵求导.md",
@@ -193,7 +195,6 @@
     "人形机器人/功能开发/手臂接口.md",
     "人形机器人/功能开发/提高足式机器人全身操作效率.md",
     "人形机器人/工具/some API in pinocchio.md",
-    "人形机器人/工具/some API in drake.md",
     "人形机器人/pic/ocs2话题.png",
     "人形机器人/琐事",
     "人形机器人/源码阅读/mpc/mpc节点.png",
@@ -212,7 +213,6 @@
     "基础知识/矩阵计算",
     "运动规划学习/optimal-control-lecture-notes/figs",
     "运动规划学习/optimal-control-lecture-notes/LICENSE",
-    "运动规划学习/optimal-control-lecture-notes",
-    "Tricks/IROS.2018.8593885.pdf"
+    "运动规划学习/optimal-control-lecture-notes"
   ]
 }
