@@ -135,6 +135,7 @@ docker run -it --net host \
 ```
 
 # 配置代理
+## docker本身的代理
 1. 创建一个新的配置文件 `/etc/systemd/system/docker.service.d/http-proxy.conf`：
 ```bash
 sudo mkdir -p /etc/systemd/system/docker.service.d
@@ -153,3 +154,10 @@ Environment="NO_PROXY=localhost,127.0.0.1,.example.com"
 ```bash
 sudo systemctl daemon-reload sudo systemctl restart docker
 ```
+## build时默认不会使用梯子，需要配置使用梯子以提速：
+```bash
+export DOCKER_BUILD_ARG_HTTP_PROXY="http://127.0.0.1:7890"
+export DOCKER_BUILD_ARG_HTTPS_PROXY="http://127.0.0.1:7890"
+
+alias docker-build='docker build --build-arg HTTP_PROXY=$DOCKER_BUILD_ARG_HTTP_PROXY --build-arg HTTPS_PROXY=$
+
