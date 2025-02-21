@@ -20,8 +20,21 @@
               "icon": "lucide-file",
               "title": "RBF box约束分析"
             }
+          },
+          {
+            "id": "3843083cf91a766f",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.8.7"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.8.7"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -140,13 +153,12 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/仿真&调试/RBF box约束分析.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "RBF box约束分析 的大纲"
+              "title": "大纲"
             }
           }
         ],
@@ -166,7 +178,7 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "f916d0a759a2bda0",
+  "active": "3843083cf91a766f",
   "lastOpenFiles": [
     "人形机器人/仿真&调试/pic/rbf_box1.png",
     "人形机器人/仿真&调试/pic/rbf_box2.png",
