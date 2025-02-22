@@ -53,7 +53,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "zsh",
+                "query": "fishros",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -74,7 +74,8 @@
               "title": "书签"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -166,13 +167,13 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "f916d0a759a2bda0",
+  "active": "d8ef988f320e4236",
   "lastOpenFiles": [
+    "Tricks/docker相关.md",
+    "Tricks/Some Scripts.md",
     "Tricks/linux&ROS.md",
     "人形机器人/仿真&调试/调试.md",
-    "Tricks/docker相关.md",
     "运动规划学习/FastPlanner.md",
-    "Tricks/Some Scripts.md",
     "人形机器人/仿真&调试/人形机器人库安装.md",
     "理论学习/⛳动力学.md",
     "人形机器人/仿真&调试/RBF box约束分析.md",
