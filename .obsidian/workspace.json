@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Tricks/Some Scripts.md",
+                "file": "Tricks/docker相关.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Some Scripts"
+              "title": "docker相关"
             }
           }
         ]
@@ -53,7 +53,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "ishros",
+                "query": "CMM",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -74,8 +74,7 @@
               "title": "书签"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -141,13 +140,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Tricks/Some Scripts.md",
+                "file": "Tricks/docker相关.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Some Scripts 的大纲"
+              "title": "docker相关 的大纲"
             }
           }
         ],
@@ -169,12 +168,15 @@
   },
   "active": "f33cf56aebb353d9",
   "lastOpenFiles": [
+    "人形机器人/仿真&调试/调试.md",
+    "人形机器人/仿真&调试/人形机器人库安装.md",
+    "理论学习/⛳动力学.md",
+    "Tricks/Some Scripts.md",
     "Tricks/docker相关.md",
     "人形机器人/仿真&调试/RBF box约束分析.md",
     "人形机器人/仿真&调试/pic/rbf_box1.png",
     "人形机器人/仿真&调试/pic/rbf_box2.png",
     "人形机器人/源码阅读/🌟OCS2源码阅读.md",
-    "Tricks/Some Scripts.md",
     "人形机器人/项目管理/上半年规划.md",
     "人形机器人/功能开发/近期案例搬箱子.md",
     "人形机器人/文献阅读&调研/未命名.md",
@@ -195,8 +197,6 @@
     "基础知识/📓定理、算法推导与证明.md",
     "人形机器人/琐事/ros话题.md",
     "人形机器人/文献阅读&调研/👣步态分析.md",
-    "人形机器人/仿真&调试/状态估计调试寄录.md",
-    "人形机器人/仿真&调试/人形机器人库安装.md",
     "人形机器人/pic/ocs2话题.png",
     "人形机器人/琐事",
     "人形机器人/源码阅读/mpc/mpc节点.png",
