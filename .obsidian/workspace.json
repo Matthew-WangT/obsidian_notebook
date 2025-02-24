@@ -53,7 +53,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "fishros",
+                "query": "zsh",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
