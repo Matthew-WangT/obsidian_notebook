@@ -20,8 +20,21 @@
               "icon": "lucide-file",
               "title": "行为树学习"
             }
+          },
+          {
+            "id": "c348f2e8a70f59cd",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.8.9"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.8.9"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -141,13 +154,12 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "工具技能学习/行为树学习.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "行为树学习 的大纲"
+              "title": "大纲"
             }
           }
         ],
@@ -167,7 +179,7 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "d8ef988f320e4236",
+  "active": "c348f2e8a70f59cd",
   "lastOpenFiles": [
     "人形机器人/源码阅读/⭐⭐⭐🏭OCS2库中MPC求解相关的代码结构.md",
     "Tricks/docker相关.md",
