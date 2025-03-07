@@ -13,28 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "工具技能学习/行为树学习.md",
+                "file": "基础知识/矩阵计算/矩阵分解.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "行为树学习"
-            }
-          },
-          {
-            "id": "c348f2e8a70f59cd",
-            "type": "leaf",
-            "state": {
-              "type": "release-notes",
-              "state": {
-                "currentVersion": "1.8.9"
-              },
-              "icon": "lucide-book-up",
-              "title": "Release Notes 1.8.9"
+              "title": "矩阵分解"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -87,8 +74,7 @@
               "title": "书签"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -154,12 +140,13 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "基础知识/矩阵计算/矩阵分解.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "大纲"
+              "title": "矩阵分解 的大纲"
             }
           }
         ],
@@ -179,8 +166,9 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "c348f2e8a70f59cd",
+  "active": "d8ef988f320e4236",
   "lastOpenFiles": [
+    "理论学习/⛳动力学.md",
     "人形机器人/源码阅读/⭐⭐⭐🏭OCS2库中MPC求解相关的代码结构.md",
     "Tricks/docker相关.md",
     "人形机器人/源码阅读/kuavo_opensource等源码阅读.md",
@@ -190,7 +178,6 @@
     "人形机器人/仿真&调试/调试.md",
     "运动规划学习/FastPlanner.md",
     "人形机器人/仿真&调试/人形机器人库安装.md",
-    "理论学习/⛳动力学.md",
     "人形机器人/仿真&调试/RBF box约束分析.md",
     "人形机器人/仿真&调试/pic/rbf_box1.png",
     "人形机器人/仿真&调试/pic/rbf_box2.png",
