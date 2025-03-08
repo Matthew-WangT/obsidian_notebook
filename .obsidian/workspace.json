@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "基础知识/矩阵计算/矩阵分解.md",
+                "file": "理论学习/⛳动力学.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "矩阵分解"
+              "title": "⛳动力学"
             }
           }
         ]
@@ -140,13 +140,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "基础知识/矩阵计算/矩阵分解.md",
+                "file": "理论学习/⛳动力学.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "矩阵分解 的大纲"
+              "title": "⛳动力学 的大纲"
             }
           }
         ],
@@ -168,8 +168,8 @@
   },
   "active": "d8ef988f320e4236",
   "lastOpenFiles": [
-    "基础知识/矩阵计算/分块矩阵.md",
     "基础知识/矩阵计算/矩阵分解.md",
+    "基础知识/矩阵计算/分块矩阵.md",
     "理论学习/⛳动力学.md",
     "人形机器人/源码阅读/⭐⭐⭐🏭OCS2库中MPC求解相关的代码结构.md",
     "Tricks/docker相关.md",
