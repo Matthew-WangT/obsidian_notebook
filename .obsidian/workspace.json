@@ -13,12 +13,10 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "理论学习/⛳动力学.md",
+                "file": "理论学习/RL.md",
                 "mode": "source",
                 "source": false
-              },
-              "icon": "lucide-file",
-              "title": "⛳动力学"
+              }
             }
           }
         ]
@@ -40,11 +38,8 @@
             "state": {
               "type": "file-explorer",
               "state": {
-                "sortOrder": "alphabetical",
-                "autoReveal": false
-              },
-              "icon": "lucide-folder-closed",
-              "title": "文件列表"
+                "sortOrder": "alphabetical"
+              }
             }
           },
           {
@@ -59,9 +54,7 @@
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical"
-              },
-              "icon": "lucide-search",
-              "title": "搜索"
+              }
             }
           },
           {
@@ -69,9 +62,7 @@
             "type": "leaf",
             "state": {
               "type": "bookmarks",
-              "state": {},
-              "icon": "lucide-bookmark",
-              "title": "书签"
+              "state": {}
             }
           }
         ]
@@ -94,7 +85,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "人形机器人/文献阅读/A Unified MPC Framework.md",
+                "file": "理论学习/RL.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -102,9 +93,7 @@
                 "searchQuery": "",
                 "backlinkCollapsed": false,
                 "unlinkedCollapsed": true
-              },
-              "icon": "links-coming-in",
-              "title": "A Unified MPC Framework 的反向链接列表"
+              }
             }
           },
           {
@@ -113,12 +102,10 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "人形机器人/文献阅读/A Unified MPC Framework.md",
+                "file": "理论学习/RL.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
-              },
-              "icon": "links-going-out",
-              "title": "A Unified MPC Framework 的出链列表"
+              }
             }
           },
           {
@@ -129,9 +116,7 @@
               "state": {
                 "sortOrder": "frequency",
                 "useHierarchy": true
-              },
-              "icon": "lucide-tags",
-              "title": "标签"
+              }
             }
           },
           {
@@ -140,13 +125,8 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "理论学习/⛳动力学.md",
-                "followCursor": false,
-                "showSearch": false,
-                "searchQuery": ""
-              },
-              "icon": "lucide-list",
-              "title": "⛳动力学 的大纲"
+                "file": "理论学习/RL.md"
+              }
             }
           }
         ],
@@ -166,11 +146,12 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "d8ef988f320e4236",
+  "active": "f916d0a759a2bda0",
   "lastOpenFiles": [
+    "理论学习/⛳动力学.md",
+    "理论学习/RL.md",
     "基础知识/矩阵计算/矩阵分解.md",
     "基础知识/矩阵计算/分块矩阵.md",
-    "理论学习/⛳动力学.md",
     "人形机器人/源码阅读/⭐⭐⭐🏭OCS2库中MPC求解相关的代码结构.md",
     "Tricks/docker相关.md",
     "人形机器人/源码阅读/kuavo_opensource等源码阅读.md",
@@ -196,7 +177,6 @@
     "Tricks/CMake常用变量.md",
     "人形机器人/源码阅读/🏂WBC.md",
     "人形机器人/仿真&调试/【问题排查】ik求解时间过长.md",
-    "人形机器人/文献阅读&调研/A Unified MPC Framework.md",
     "人形机器人/pic/ocs2话题.png",
     "人形机器人/琐事",
     "人形机器人/源码阅读/mpc/mpc节点.png",
