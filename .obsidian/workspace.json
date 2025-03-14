@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Tricks/linux&ROS.md",
+                "file": "人形机器人/功能开发/零点标定.md",
                 "mode": "source",
                 "source": false
               }
@@ -65,8 +65,7 @@
               "state": {}
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -86,7 +85,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Tricks/linux&ROS.md",
+                "file": "人形机器人/功能开发/零点标定.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -103,7 +102,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Tricks/linux&ROS.md",
+                "file": "人形机器人/功能开发/零点标定.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -126,7 +125,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Tricks/linux&ROS.md"
+                "file": "人形机器人/功能开发/零点标定.md"
               }
             }
           }
@@ -149,6 +148,8 @@
   },
   "active": "fbb8b36bca93e2fd",
   "lastOpenFiles": [
+    "Tricks/linux&ROS.md",
+    "人形机器人/功能开发/零点标定.md",
     "理论学习/RL.md",
     "理论学习/⛳动力学.md",
     "基础知识/矩阵计算/矩阵分解.md",
@@ -158,7 +159,6 @@
     "人形机器人/源码阅读/kuavo_opensource等源码阅读.md",
     "人形机器人/功能开发/提高足式机器人全身操作效率.md",
     "Tricks/Some Scripts.md",
-    "Tricks/linux&ROS.md",
     "人形机器人/仿真&调试/调试.md",
     "运动规划学习/FastPlanner.md",
     "人形机器人/仿真&调试/人形机器人库安装.md",
@@ -177,7 +177,6 @@
     "L6-基于软约束和硬约束的轨迹优化.md",
     "Tricks/CMake常用变量.md",
     "人形机器人/源码阅读/🏂WBC.md",
-    "人形机器人/仿真&调试/【问题排查】ik求解时间过长.md",
     "人形机器人/pic/ocs2话题.png",
     "人形机器人/琐事",
     "人形机器人/源码阅读/mpc/mpc节点.png",
