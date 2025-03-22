@@ -74,8 +74,7 @@
               "title": "书签"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -167,7 +166,7 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "d8ef988f320e4236",
+  "active": "f916d0a759a2bda0",
   "lastOpenFiles": [
     "运动规划学习/优化方法.md",
     "运动规划学习/optimal-control-lecture-notes/03-05optimization.md",
