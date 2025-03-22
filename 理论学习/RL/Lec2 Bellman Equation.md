@@ -1,4 +1,4 @@
-# 学习目标
+# Target
 - 核心概念：状态值 state value
 - 基础工具：贝尔曼公式
 # Motivating example 
@@ -7,7 +7,6 @@
 $$
 v=y+\gamma Pv
 $$
-
 # State Value(all called state-value function)
 考虑下列单步过程：
 $$
@@ -28,4 +27,7 @@ Remarks:
 - 是一个策略$\pi$的函数
 - 表达状态的价值
 Q：return和state-value的区别？
-A：state-value是所有从某个状态值触发得到的returns的均值.如果所有的$$
+A：state-value是所有从某个状态值触发得到的returns的均值.如果所有的$\pi(a|s),p(r|s,a),p(s'|s,a)$是确定的，那么状态值与return相等。
+
+
+# Bellman equation: Derivation
