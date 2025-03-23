@@ -17,6 +17,7 @@ $$
 - 最有策略是非确定性的还是确定性的？
 - 如何获得最有策略？
 ## BOE
+### Intro
 Bellman optimality equation(elementwise form):
 $$
 \begin{array}{rl}
@@ -40,8 +41,78 @@ $$
 [P_{\pi}]_{s,s'}=p(s'|s)\triangleq \sum_{a}\pi(a|s)p(s'|s,a)
 $$
 where $\max_{\pi}$ is performed elementwise.
-BOE is `tricky` yet `elegant`!
+### Maxmization on the right-hand side
+#BOE is `tricky` yet `elegant`!
 - Why elegant?它用一种优雅的方式描述了最有策略和最优状态值的关系。
 - Why tricky?There is a maximization on the right-hand side, which may not be straightforward to see how to compute.
 问题：
-- 算法：
+- 算法：如何求解？
+- 存在性：等式是否有解？
+- 唯一性：解是否唯一？
+- 最优性：how is it related to optimal policy?
+Fix $v'(s)$ first and solve $\pi$:
+$$
+\begin{array}{rl}
+v(s)&=\max_{\pi}\sum_{a}\pi(a|s)\left( \sum_{r}p(r|s,a)r+\gamma \sum_{s'}p(s'|s,a)v(s') \right) \\
+&=\max_{\pi}\sum_{a}\pi(a|s)q(s,a)
+\end{array}
+$$
+> Exaple (How to solve $\max_{\pi}\sum_{a}\pi(a|s)q(s,a)$
+	假设$q_{1},q_{2},q_{3}\in\mathbb{R}$已知。找到最优的$c_{1}^*,c_{2}^*,c_{3}^*$:
+$$
+\max_{c_{1},c_{2},c_{3}}c_{1}q_{1}+c_{2}q_{2}+c_{3}q_{3}
+$$
+	where $c_{1}+c_{2}+c_{3}=1$ and $c_{1},c_{2},c_{3}\ge 0$.
+	假设$q_{3}\geq 1,q_{2}$.那么，最优解就是$c_{3}^*=1$, $c_{1}^*=c_{2}^*=0$. 这是因为对于任意的$c_{1}+c_{2}+c_{3}$，都有$q_{3}=(c_{1}+c_{2}+c_{3})q_{3}\ge c_{1}q_{1}+c_{2}q_{2}+c_{3}q_{3}$
+
+受上述例子的启发，考虑到$\sum_{a}\pi(a|s)=1$，我们可以得到：
+$$
+\max_{\pi}\sum_{a}\pi(a|s)q(s,a)=\max_{a\in\mathcal{A}(s)}q(s,a)
+$$
+where the optimality is achieved when
+$$
+\pi(a|s)=\left\{ \begin{align}
+&1 \ \ a=a^* \\
+&0 \ \ a\neq a^*
+\end{align}\right.
+$$
+where $a^*=\arg \max_{a}q(s,a)$.
+### Rewrite as $v=f(v)$ 
+The #BOE is $v=\max_{\pi}(r_{\pi}+\gamma P_{\pi}v)$. Let
+$$
+f(v):=\max_{\pi}(r_{\pi}+\gamma P_{\pi}v)
+$$
+Then, 贝尔曼最优公式变为：
+$$
+v=f(v)
+$$
+where
+$$
+[f(v)]_{s}=\max_{\pi}\sum_{a}\pi(a|s)q(s,a), \forall s\in S
+$$
+Next, how to solve the equation?
+### Contraction mapping theorem
+一些概念：
+- 不动点：$x\in \mathcal{X}$ 是$f：X\to X$的一个不动点，如果：
+$$
+f(x)=x
+$$
+- 压缩映射（或压缩函数）：$f$ is a contraction mapping if
+$$
+\mid\mid f(x_{1})-f(x_{2}) \mid\mid \le\gamma\mid\mid x_{1}-x_{2}\mid\mid
+$$
+where $\gamma\in(0,1)$.
+- $\gamma$ 必须严格小于1，这样很多极限例如$\gamma^k\to 0$ as $k\to 0$ hold.
+- Here $\mid\mid \cdot \mid\mid$ can be any vector norm.
+# Analyzing optimal policies
+- 什么因素决定最优策略？
+- 可以从 #BOE 中清晰看出：
+$$
+v(s)=\max_{\pi}\sum_{a}\pi(a|s)\left( \sum_{r}p(r|s,a)r+\gamma \sum_{s'}p(s'|s,a)v(s') \right)
+$$
+- 这里有三个因素：
+	- Reward design: $r$
+	- System model: $p(s'|s,a),p(r|s,a)$
+	- Discount rate: $\gamma$
+	- $v(s),v(s'),\pi(a|s)$ 都是未知的需要求解
+- 
