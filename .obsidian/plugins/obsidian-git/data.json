@@ -1,8 +1,8 @@
 {
   "commitMessage": "vault backup: {{date}}",
   "commitDateFormat": "YYYY-MM-DD HH:mm:ss",
-  "autoSaveInterval": 120,
-  "autoPushInterval": 240,
+  "autoSaveInterval": 60,
+  "autoPushInterval": 60,
   "autoPullInterval": 30,
   "autoPullOnBoot": true,
   "disablePush": false,
