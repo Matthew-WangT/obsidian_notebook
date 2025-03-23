@@ -22,7 +22,7 @@
             }
           },
           {
-            "id": "cb1c2c166440e667",
+            "id": "0737e2c149c050f4",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -181,12 +181,14 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "cb1c2c166440e667",
+  "active": "0737e2c149c050f4",
   "lastOpenFiles": [
-    "理论学习/RL/Lec1 Basic Concepts.md",
+    "pic/Pasted image 20250323202737.png",
     "理论学习/RL/Lec2 Bellman Equation.md",
-    "理论学习/Diffusion.md",
     "理论学习/RL学习.md",
+    "pic/bellman-eq-iter-solve-proof.png",
+    "理论学习/RL/Lec1 Basic Concepts.md",
+    "理论学习/Diffusion.md",
     "理论学习/🤖RL论文.md",
     "理论学习/RL",
     "理论学习/自动驾驶理论知识.md",
@@ -209,7 +211,6 @@
     "人形机器人/功能开发/提高足式机器人全身操作效率.md",
     "人形机器人/功能开发/手臂接口.md",
     "人形机器人/源码阅读/🏂WBC.md",
-    "人形机器人/源码阅读/🤖plantIK.md",
     "人形机器人/仿真&调试/pic/rbf_box1.png",
     "人形机器人/仿真&调试/pic/rbf_box2.png",
     "人形机器人/项目管理",
@@ -220,11 +221,9 @@
     "人形机器人/源码阅读/mpc/mpc_base.png",
     "人形机器人/源码阅读/mpc/MPC求解调用关系.png",
     "人形机器人/源码阅读/mpc/reference类图.jpg",
-    "人形机器人/源码阅读/mpc/ReferenceManager继承关系.png",
     "人形机器人/源码阅读/mpc",
     "工具技能学习",
     "人形机器人/功能开发",
-    "人形机器人/仿真&调试/pic/排查-相同输入耗时.png",
     "人形机器人/仿真&调试/pic",
     "基础知识/矩阵计算",
     "运动规划学习/optimal-control-lecture-notes/figs",

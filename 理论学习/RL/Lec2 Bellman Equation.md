@@ -92,7 +92,43 @@ v_{\pi}(s)=r_{\pi}(s)+\gamma \sum_{s'}p_{\pi}(s'|s)v_{\pi}(s')
 $$
 - where
 $$
-r_{\pi}(s)\triangleq\sum_{a}\pi(a|s)\sum_{r}p(r|s,a)r,\ p_{\pi}(s'|s)\triangleq \sum_{a}\pi(a|s)p(s'|s,a)
+\begin{array}{rl}
+r_{\pi}(s)&\triangleq\sum_{a}\pi(a|s)\sum_{r}p(r|s,a)r \\
+p_{\pi}(s'|s)&\triangleq \sum_{a}\pi(a|s)p(s'|s,a)
+\end{array}
 $$
-- 假设状态可以被
-    
+- 假设状态可以被indexed为$s_{i}(i=1,\dots,n)$.
+- 对于状态$s_{i}$，贝尔曼公式为：
+$$
+v_{\pi}(s_{i})=r_{\pi}(s_{i})+\gamma \sum_{s_{j}}p_{\pi}(s_{j}|s_{i})v_{\pi}(s_{j})
+$$- 把所有状态的等式放到一起，重写为矩阵-向量形式：
+$$
+v_{\pi}=r_{\pi}+\gamma P_{\pi}v_{\pi}
+$$
+- 其中
+- $v_{\pi}=[v_{\pi}(s_{i}),\dots,v_{\pi}(s_{n})]^T\in\mathbb{R}^n$
+- $r_{\pi}=[r_{\pi}(s_{1}),\dots,r_{\pi}(s_{n})]^T\in\mathbb{R}^n$
+- $P_{\pi}\in\mathbb{R}^{n \times n}$，其中$[P_{\pi}]_{ij}=p_{\pi}(s_{j}|s_{i})$是状态转移矩阵
+# Bellman equation: Solve the state value
+为什么要求解状态值？
+- 给定一个策略，找到其相应的状态值称为`policy evaluation`（策略评价）！这是RL中的基础问题。这也是找到更好策略的基础。
+- 理解如何求解贝尔曼公式非常重要
+## 求解
+### 闭式解
+- 贝尔曼公式的闭式解为：
+$$
+v_{\pi}=(I-\gamma P_{\pi})^{-1}r_{\pi}
+$$
+
+- 事实上，需要使用数值计算工具来计算矩阵的逆
+- 能否避免求逆操作吗？回答是肯定的，通过迭代算法来实现
+### 迭代求解
+$$
+v_{k+1}=r_{\pi}+\gamma P_{\pi}v_{k}
+$$
+This algorithm leads to a sequence $\{v_{0},v_{1},v_{2},\dots\}$. We can show that
+$$
+v_{k}\to v_{\pi}=(I-\gamma P_{\pi})^{-1}r_{\pi},\ k \to \infty
+$$
+证明如下：
+![[bellman-eq-iter-solve-proof.png]]
