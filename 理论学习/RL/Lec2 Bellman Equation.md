@@ -132,3 +132,51 @@ v_{k}\to v_{\pi}=(I-\gamma P_{\pi})^{-1}r_{\pi},\ k \to \infty
 $$
 证明如下：
 ![[bellman-eq-iter-solve-proof.png]]
+
+# Action value
+state value->action value:
+- State value: 一个智能体从某一状态开始能获得的平均return
+- Action Value：一个智能体从某一状态开始并采取某一action能获得的平均return
+为什么我们关心action-value？因为我们想知道哪一个行为更好。action-value会被经常用到
+## 定义
+$$
+q_{\pi}(s,a)=\mathbb{E}[G_{t}|S_{t}=s,A_{t}=a]
+$$
+- $q_{\pi}(s,a)$是关于状态-行为对的函数
+- $q_{\pi}(s,a)$依赖于策略$\pi$
+It follows from the properties of conditional expectation that
+$$
+\mathbb{E}[G_{t}|S_{t}=s]=\sum_{a}\mathbb{E}[G_{t}|S_{t}=s,A_{t}=a]\pi(a|s)
+$$
+其中，$\mathbb{E}[G_{t}|S_{t}=s]=v_{\pi}(s)$，因此
+$$
+v_{\pi}(s)=\sum_{a}\pi(a|s)q_{\pi}(s,a) \tag{1}
+$$
+Recall that
+$$
+v_{\pi}(s)=\sum_{a}\pi(a|s)\left[ \sum_{r}p(r|s,a)r+\gamma \sum_{s'}p(s'|s,a)v_{\pi}(s')\right]
+$$
+那么：
+$$
+q_{\pi}(s,a)=\sum_{r}p(r|s,a)r+\gamma \sum_{s'}p(s'|s,a)v_{\pi}(s') \tag{2}
+$$
+公式(1)和(2)属于一枚硬币的两面：
+- (1)展示了如何从行为值获取状态值
+- (2)展示了如何从状态值获取行为值
+
+# Summary
+关节概念和结论：
+- State Value: $v_{\pi}(s)=\mathbb{E}[G_{t}|S_{t}=s]$
+- Action value: $q_{\pi}(s,a)=\mathbb{E}[G_{t}|S_{t}=s,A_{t}=a]$
+- The Bellman equation(elementwise form) :
+$$
+\begin{array}{rl}
+v_{\pi}(s)&=\sum_{a}\pi(a|s)\left[ \sum_{r}p(r|s,a)r+\gamma \sum_{s'}p(s'|s,a)v_{\pi}(s')\right] \\
+&=\sum_{a}\pi(a|s)q_{\pi}(s,a)
+\end{array}
+$$
+- The Bellman equation(matrix-vector form) :
+$$
+v_{\pi}=r_{\pi}+\gamma P_{\pi}v_{\pi}
+$$
+- 如何求解贝尔曼公式：closed-form solution, iterative solution
