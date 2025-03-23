@@ -44,9 +44,9 @@ $$eig(Ad|_{\theta=0})=1\pm 0.313i\to unstable$$
 		- $x_{k+1}=x_k+\frac{h}{6}(k_1+2k_2+2k_3+k_4)$
 - Euler vs. RK4
 Euler:
-![[Pasted image 20230128122548.png]]
+![[attachments/EulerInterPlot.png]]
 RK4:
-![[Pasted image 20230128122530.png]]
+![[attachments/RK4InterPlot.png]]
   - Take Away Messages
 	  - accuracy win=>额外的计算成本
 	  - Even sophisticated integrator have issues =>always sanity check

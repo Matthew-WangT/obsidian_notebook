@@ -1,9 +1,16 @@
-OP面临的挑战：
-![[Pasted image 20230116104823.png]]
-课程的内容：
-![[Pasted image 20230116105250.png]]
-安排：
-![[Pasted image 20230116113902.png]]
+- OP面临的挑战：
+	- Dealing with contact (legged locomotion, manipulation, etc.)
+	- Bridging the gap between model-based control and RL
+	- Making RL more data efficient byincorporating prior knowledge
+	- Safety guarantees for uncertain nonlinear systems
+	- Dealing with other (possibly adversarial) agents
+- 课程的内容：
+	- Optimization-based control techniques
+	- Focus on robotics applications over theory
+	- Homeworks(~4)focused on algorithm implementation
+	- Course project in groups of 1-5 (do something cool!)
+- 安排：
+	- 略
 ## 控制仿射系统（Control Affine System）：
 $$\dot{x}=f_o(x)+B(x)u$$
 大部分系统可以写成这种形式，如单摆：
@@ -39,6 +46,6 @@ A point where the system will ”remain at rest“：
 $$\dot{x}=f(x,u)=0$$
 - 第一个控制问题：能否移动平衡点？
 ### 平衡点稳定性（Stability of Equilibria）
-$$\frac{\partial f}{\partial x}<0->稳定,\frac{\partial f}{\partial x}>0->不稳定$$
+$$\frac{\partial f}{\partial x}<0\to稳定,\frac{\partial f}{\partial x}>0\to不稳定$$
 对于高维的情况，$\frac{\partial f}{\partial x}$是雅各比矩阵的形式，我们可以看特征值的实部。
-$$Re\left[eig(\frac{\partial f}{\partial x})\right]<0->稳定,否则不稳定$$
+$$Re\left[eig(\frac{\partial f}{\partial x})\right]<0\to稳定,否则不稳定$$
