@@ -13,7 +13,13 @@ Denoise内部实际上做的事情：
 ## Stable Diffusion
 ### Framework
 文字->Text Encoder->生成模型
-```mermaid
-flowchart LR
-a-->b
-```
+
+[[../Excalidraw/Drawing 2025-03-24 14.51.45.excalidraw|Drawing 2025-03-24 14.51.45.excalidraw]]
+
+- 文字的encoder的size非常重要
+- diffusion的size相对不那么重要
+### Frechet inception Distance(FID)
+用于衡量生成图片与原始图片的特征差异度，越小越好
+
+### CLIP
+![[attachments/clip.png]]
