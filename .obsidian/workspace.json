@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "理论学习/🌟🌟🌟RL学习.md",
+                "file": "理论学习/Diffusion.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "🌟🌟🌟RL学习"
+              "title": "Diffusion"
             }
           },
           {
@@ -50,7 +50,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -157,7 +157,9 @@
               "type": "tag",
               "state": {
                 "sortOrder": "frequency",
-                "useHierarchy": true
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-tags",
               "title": "标签"
@@ -169,13 +171,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "理论学习/RL/Lec2 Bellman Equation.md",
+                "file": "理论学习/Diffusion.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Lec2 Bellman Equation 的大纲"
+              "title": "Diffusion 的大纲"
             }
           }
         ],
@@ -192,15 +194,22 @@
       "canvas:新建白板": false,
       "daily-notes:打开/创建今天的日记": false,
       "templates:插入模板": false,
-      "command-palette:打开命令面板": false
+      "command-palette:打开命令面板": false,
+      "obsidian-git:Open Git source control": false,
+      "mermaid-tools:Open Mermaid Toolbar": false
     }
   },
-  "active": "0b12e18d2d980193",
+  "active": "36121a980ea335fc",
   "lastOpenFiles": [
+    "pic/DDPM.png",
+    "理论学习/Diffusion.md",
+    "pic/Diffusion-03.png",
+    "pic/Diffusion-02.png",
+    "pic/Diffusion-01.png",
     "pic/Pasted image 20250324114922.png",
-    "理论学习/RL/Lec3 Bellman Optimality Equation.md",
-    "理论学习/RL/Lec2 Bellman Equation.md",
     "理论学习/🌟🌟🌟RL学习.md",
+    "理论学习/RL/Lec2 Bellman Equation.md",
+    "理论学习/RL/Lec3 Bellman Optimality Equation.md",
     "运动规划学习/optimal-control-lecture-notes/07-08LQR.md",
     "理论学习/🤖RL论文.md",
     "运动规划学习/optimal-control-lecture-notes/06control.md",
@@ -214,7 +223,6 @@
     "人形机器人/源码阅读/🏂WBC.md",
     "理论学习/机器人学中的优化.md",
     "理论学习/自动驾驶理论知识.md",
-    "理论学习/Diffusion.md",
     "理论学习/优化.md",
     "基础知识/Chap10-序列与关联容器.md",
     "pic/Pasted image 20250323202737.png",
@@ -231,11 +239,6 @@
     "人形机器人/项目管理",
     "人形机器人/pic/ocs2话题.png",
     "人形机器人/琐事",
-    "人形机器人/源码阅读/mpc/mpc节点.png",
-    "人形机器人/源码阅读/mpc/mpc_solver.png",
-    "人形机器人/源码阅读/mpc/mpc_base.png",
-    "人形机器人/源码阅读/mpc/MPC求解调用关系.png",
-    "人形机器人/源码阅读/mpc/reference类图.jpg",
     "人形机器人/源码阅读/mpc",
     "工具技能学习",
     "人形机器人/功能开发",
