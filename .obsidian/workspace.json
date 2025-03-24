@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "理论学习/RL/Lec3 Bellman Optimality Equation.md",
+                "file": "理论学习/RL/Lec2 Bellman Equation.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Lec3 Bellman Optimality Equation"
+              "title": "Lec2 Bellman Equation"
             }
           }
         ],
@@ -169,13 +169,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "理论学习/RL/Lec3 Bellman Optimality Equation.md",
+                "file": "理论学习/RL/Lec2 Bellman Equation.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Lec3 Bellman Optimality Equation 的大纲"
+              "title": "Lec2 Bellman Equation 的大纲"
             }
           }
         ],
@@ -197,8 +197,9 @@
   },
   "active": "0b12e18d2d980193",
   "lastOpenFiles": [
-    "理论学习/RL/Lec2 Bellman Equation.md",
+    "pic/Pasted image 20250324114922.png",
     "理论学习/RL/Lec3 Bellman Optimality Equation.md",
+    "理论学习/RL/Lec2 Bellman Equation.md",
     "理论学习/🌟🌟🌟RL学习.md",
     "运动规划学习/optimal-control-lecture-notes/07-08LQR.md",
     "理论学习/🤖RL论文.md",
@@ -225,7 +226,6 @@
     "基础知识/矩阵计算/矩阵分解.md",
     "基础知识/矩阵计算/分块矩阵.md",
     "基础知识/矩阵计算/😼矩阵求导.md",
-    "运动规划学习/FastPlanner.md",
     "人形机器人/仿真&调试/pic/rbf_box1.png",
     "人形机器人/仿真&调试/pic/rbf_box2.png",
     "人形机器人/项目管理",
