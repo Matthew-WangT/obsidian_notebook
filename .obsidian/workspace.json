@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Tricks/docker相关.md",
+                "file": "理论学习/RL/Lec3 Bellman Optimality Equation.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "docker相关"
+              "title": "Lec3 Bellman Optimality Equation"
             }
           }
         ],
@@ -157,13 +157,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Tricks/docker相关.md",
+                "file": "理论学习/RL/Lec3 Bellman Optimality Equation.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "docker相关 的大纲"
+              "title": "Lec3 Bellman Optimality Equation 的大纲"
             }
           },
           {
@@ -197,6 +197,9 @@
   },
   "active": "58d6f9e10918c0eb",
   "lastOpenFiles": [
+    "理论学习/🌟🌟🌟RL学习.md",
+    "理论学习/🤖RL论文.md",
+    "Tricks/docker相关.md",
     "理论学习/RL/Lec2 Bellman Equation.md",
     "理论学习/RL/Lec1 Basic Concepts.md",
     "人形机器人/功能开发/attachments/R3-cali-nlopt-vis.png",
@@ -218,10 +221,8 @@
     "pic/Diffusion-03.png",
     "pic/Diffusion-02.png",
     "pic/Diffusion-01.png",
-    "理论学习/🌟🌟🌟RL学习.md",
     "理论学习/RL/Lec3 Bellman Optimality Equation.md",
     "运动规划学习/optimal-control-lecture-notes/07-08LQR.md",
-    "理论学习/🤖RL论文.md",
     "运动规划学习/optimal-control-lecture-notes/06control.md",
     "运动规划学习/optimal-control-lecture-notes/01dynamics.md",
     "运动规划学习/四足规控.md",
