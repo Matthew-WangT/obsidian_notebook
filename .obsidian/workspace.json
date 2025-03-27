@@ -35,8 +35,7 @@
               "title": "Lec3 Bellman Optimality Equation"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -68,7 +67,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "pinocchio",
+                "query": "条件数",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -89,7 +88,8 @@
               "title": "书签"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -157,13 +157,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "理论学习/RL/Lec3 Bellman Optimality Equation.md",
+                "file": "人形机器人/功能开发/⭐零点标定.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Lec3 Bellman Optimality Equation 的大纲"
+              "title": "⭐零点标定 的大纲"
             }
           },
           {
@@ -195,15 +195,17 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "58d6f9e10918c0eb",
+  "active": "91fdea45134e9806",
   "lastOpenFiles": [
+    "理论学习/机器人学中的优化.md",
+    "人形机器人/功能开发/⭐零点标定.md",
+    "理论学习/RL/Lec3 Bellman Optimality Equation.md",
     "理论学习/🌟🌟🌟RL学习.md",
     "理论学习/🤖RL论文.md",
     "Tricks/docker相关.md",
     "理论学习/RL/Lec2 Bellman Equation.md",
     "理论学习/RL/Lec1 Basic Concepts.md",
     "人形机器人/功能开发/attachments/R3-cali-nlopt-vis.png",
-    "人形机器人/功能开发/⭐零点标定.md",
     "人形机器人/功能开发/attachments/R3-cali-vis.png",
     "理论学习/Diffusion.md",
     "人形机器人/功能开发/attachments/R2-cali-vis.png",
@@ -221,7 +223,6 @@
     "pic/Diffusion-03.png",
     "pic/Diffusion-02.png",
     "pic/Diffusion-01.png",
-    "理论学习/RL/Lec3 Bellman Optimality Equation.md",
     "运动规划学习/optimal-control-lecture-notes/07-08LQR.md",
     "运动规划学习/optimal-control-lecture-notes/06control.md",
     "运动规划学习/optimal-control-lecture-notes/01dynamics.md",
@@ -232,7 +233,6 @@
     "人形机器人/源码阅读/⭐⭐⭐🏭OCS2库中MPC求解相关的代码结构.md",
     "人形机器人/源码阅读/🌟OCS2源码阅读.md",
     "人形机器人/源码阅读/🏂WBC.md",
-    "理论学习/机器人学中的优化.md",
     "理论学习/优化.md",
     "基础知识/Chap10-序列与关联容器.md",
     "理论学习/RL",
