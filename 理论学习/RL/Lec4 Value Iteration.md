@@ -28,7 +28,8 @@ $$
 $$
 这里，$a_{k}^*(s)=\arg \max_{a}q_{k}(a,s)$.$\pi_{k+1}$被称为`greedy policy`,因为它简单地选择最大的q值.
 ## Procedure summary
-$v_{k}(s)\to q_{k}(s,a)\to gre$
+$v_{k}(s)\to q_{k}(s,a)\to \text{greedy policy }\pi_{k+1}(a|s)\to v_{k+1}=\max_{a}q_{k}(s,a)$.
+
 # Policy iteration algorithm
 
 # Truncated policy iteration algorithm
