@@ -27,16 +27,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "理论学习/RL/Lec4 Value Iteration.md",
+                "file": "理论学习/RL/Lec3 Bellman Optimality Equation.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Lec4 Value Iteration"
+              "title": "Lec3 Bellman Optimality Equation"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -68,7 +67,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "pinocchio",
+                "query": "零点",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -157,13 +156,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "理论学习/RL/Lec4 Value Iteration.md",
+                "file": "人形机器人/功能开发/⭐零点标定.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Lec4 Value Iteration 的大纲"
+              "title": "⭐零点标定 的大纲"
             }
           },
           {
@@ -185,6 +184,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "obsidian-excalidraw-plugin:新建绘图文件": false,
       "switcher:打开快速切换": false,
       "graph:查看关系图谱": false,
       "canvas:新建白板": false,
@@ -194,34 +194,37 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "58d6f9e10918c0eb",
+  "active": "91fdea45134e9806",
   "lastOpenFiles": [
-    "理论学习/RL/Lec3 Bellman Optimality Equation.md",
+    "人形机器人/功能开发/attachments/0.003噪声-200数据量-小关节范围-lgbfs.png",
+    "人形机器人/功能开发/attachments/0.003噪声-200数据量-小关节范围-mma.png",
+    "人形机器人/功能开发/attachments/0.003噪声-200数据量-小关节范围-ipopt.png",
+    "人形机器人/功能开发/⭐零点标定.md",
+    "人形机器人/功能开发/attachments/0.003噪声-200数据量-大关节范围-ipopt.jpg",
+    "人形机器人/功能开发/attachments/0噪声-nlopt-mma.png",
+    "人形机器人/功能开发/attachments/gazebo仿真数据.jpg",
+    "人形机器人/功能开发/attachments/0噪声-ipopt.png",
     "理论学习/RL/Lec4 Value Iteration.md",
+    "人形机器人/功能开发/近期案例搬箱子.md",
+    "理论学习/机器人学中的优化.md",
+    "理论学习/RL/Lec3 Bellman Optimality Equation.md",
+    "理论学习/🌟🌟🌟RL学习.md",
+    "理论学习/🤖RL论文.md",
+    "Tricks/docker相关.md",
     "理论学习/RL/Lec2 Bellman Equation.md",
     "理论学习/RL/Lec1 Basic Concepts.md",
     "人形机器人/功能开发/attachments/R3-cali-nlopt-vis.png",
-    "人形机器人/功能开发/⭐零点标定.md",
     "人形机器人/功能开发/attachments/R3-cali-vis.png",
     "理论学习/Diffusion.md",
     "人形机器人/功能开发/attachments/R2-cali-vis.png",
-    "人形机器人/功能开发/attachments/R2-cali-result.png",
-    "人形机器人/功能开发/attachments/R2-cali-ori.png",
     "人形机器人/功能开发/attachments",
-    "理论学习/attachments/clip.png",
     "理论学习/attachments",
     "理论学习/自动驾驶理论知识.md",
     "Excalidraw/Drawing 2025-03-24 14.51.45.excalidraw.md",
     "未命名.canvas",
     "Excalidraw/Drawing 2025-03-24 15.11.36.excalidraw.md",
     "Excalidraw",
-    "pic/DDPM.png",
-    "pic/Diffusion-03.png",
-    "pic/Diffusion-02.png",
-    "pic/Diffusion-01.png",
-    "理论学习/🌟🌟🌟RL学习.md",
     "运动规划学习/optimal-control-lecture-notes/07-08LQR.md",
-    "理论学习/🤖RL论文.md",
     "运动规划学习/optimal-control-lecture-notes/06control.md",
     "运动规划学习/optimal-control-lecture-notes/01dynamics.md",
     "运动规划学习/四足规控.md",
@@ -231,12 +234,8 @@
     "人形机器人/源码阅读/⭐⭐⭐🏭OCS2库中MPC求解相关的代码结构.md",
     "人形机器人/源码阅读/🌟OCS2源码阅读.md",
     "人形机器人/源码阅读/🏂WBC.md",
-    "理论学习/机器人学中的优化.md",
     "理论学习/优化.md",
-    "基础知识/Chap10-序列与关联容器.md",
     "理论学习/RL",
-    "基础知识/📓定理、算法推导与证明.md",
-    "基础知识/矩阵计算/矩阵分解.md",
     "人形机器人/项目管理",
     "人形机器人/琐事",
     "人形机器人/源码阅读/mpc",
