@@ -33,10 +33,17 @@ $v_{k}(s)\to q_{k}(s,a)\to \text{greedy policy }\pi_{k+1}(a|s)\to v_{k+1}=\max_{
 # Policy iteration algorithm
 给定随机初始策略$\pi_{0}$.
 Step 1: Policy evaluation(PE)
+计算$\pi_{k}$的状态值。
 $$
 v_{\pi_{k}}=r_{\pi_{k}}+\gamma P_{\pi_{k}}v_{\pi_{k}}
 $$
 Step 2: policy improvement(PI)
-
+$$
+\pi_{k+1}=\arg \max_{\pi}(r_{\pi}+\gamma P_{\pi}v_{\pi_{k}})
+$$
+The maximization is componentwise.
 # Truncated policy iteration algorithm
+是上述两个算法的推广。
+
+
 
