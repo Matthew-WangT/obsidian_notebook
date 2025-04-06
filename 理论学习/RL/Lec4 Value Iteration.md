@@ -44,6 +44,15 @@ $$
 The maximization is componentwise.
 # Truncated policy iteration algorithm
 是上述两个算法的推广。
+对比两个算法：
+
+|           | Policy iteration algorithm                                   | Value iteration algorithm | Comments |
+| --------- | ------------------------------------------------------------ | ------------------------- | -------- |
+| 1)Policy: | $\pi_{0}$                                                    | N/A                       |          |
+| 2)Value:  | $v_{\pi_{0}}=r_{\pi_{0}}+\gamma P_{\pi_{0}}v_{\pi_{0}}$      | $v_{0}:=v_{\pi_{0}}$      |          |
+| 3)Policy: | $\pi_{1}=\arg \max_{\pi}(r_{\pi}+\gamma P_{\pi}v_{\pi_{0}})$ |                           |          |
+| 4)Value:  |                                                              |                           |          |
+| 5)Policy: |                                                              |                           |          |
 
 
 
