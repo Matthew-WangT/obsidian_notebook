@@ -46,13 +46,17 @@ The maximization is componentwise.
 是上述两个算法的推广。
 对比两个算法：
 
-|           | Policy iteration algorithm                                   | Value iteration algorithm | Comments |
-| --------- | ------------------------------------------------------------ | ------------------------- | -------- |
-| 1)Policy: | $\pi_{0}$                                                    | N/A                       |          |
-| 2)Value:  | $v_{\pi_{0}}=r_{\pi_{0}}+\gamma P_{\pi_{0}}v_{\pi_{0}}$      | $v_{0}:=v_{\pi_{0}}$      |          |
-| 3)Policy: | $\pi_{1}=\arg \max_{\pi}(r_{\pi}+\gamma P_{\pi}v_{\pi_{0}})$ |                           |          |
-| 4)Value:  |                                                              |                           |          |
-| 5)Policy: |                                                              |                           |          |
+|           | Policy iteration algorithm                                   | Value iteration algorithm                                  | Comments                                                  |
+| --------- | ------------------------------------------------------------ | ---------------------------------------------------------- | --------------------------------------------------------- |
+| 1)Policy: | $\pi_{0}$                                                    | N/A                                                        |                                                           |
+| 2)Value:  | $v_{\pi_{0}}=r_{\pi_{0}}+\gamma P_{\pi_{0}}v_{\pi_{0}}$      | $v_{0}:=v_{\pi_{0}}$                                       |                                                           |
+| 3)Policy: | $\pi_{1}=\arg \max_{\pi}(r_{\pi}+\gamma P_{\pi}v_{\pi_{0}})$ | $\pi_{1}=\arg \max_{\pi}(r_{\pi}+\gamma P_{\pi}v_{0})$     | 两个策略一样                                                    |
+| 4)Value:  | $v_{\pi_{1}}=r_{\pi_{1}}+\gamma P_{\pi_{0}}v_{\pi_{1}}$      | $v_{\pi_{1}}=r_{\pi_{1}}+\gamma P_{\pi_{0}}v_{0}$          | $v_{\pi_{1}}\ge v_{1}$ since $v_{\pi_{1}}\ge v_{\pi_{0}}$ |
+| 5)Policy: | $\pi_{2}=\arg \max_{\pi}(r_{\pi}+\gamma P_{\pi}v_{\pi_{1}})$ | $\pi_{2}^{'}=\arg \max_{\pi}(r_{\pi}+\gamma P_{\pi}v_{1})$ |                                                           |
+| ...       | ...                                                          | ...                                                        |                                                           |
+ 第4步变得不一样：
+ - 策略迭代会使用迭代算法
+ - 值迭代只是一步迭代
 
-
+Truncated policy iteration algorithm就是在
 
