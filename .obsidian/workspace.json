@@ -13,15 +13,44 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Tricks/docker相关.md",
+                "file": "人形机器人/功能开发/⭐零点标定.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "docker相关"
+              "title": "⭐零点标定"
+            }
+          },
+          {
+            "id": "58d6f9e10918c0eb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "理论学习/🌟🌟🌟RL学习.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "🌟🌟🌟RL学习"
+            }
+          },
+          {
+            "id": "9fb58ff96f642ed4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "理论学习/RL/Lec6 Stochastic Approximation and Stochastic Gradient Descent.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Lec6 Stochastic Approximation and Stochastic Gradient Descent"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -53,7 +82,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "`generate_compile_commands",
+                "query": "pinocchio",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -113,12 +142,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Tricks/docker相关.md",
+                "file": "人形机器人/文献阅读/A Unified MPC Framework.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "docker相关 的出链列表"
+              "title": "A Unified MPC Framework 的出链列表"
             }
           },
           {
@@ -142,13 +171,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Tricks/docker相关.md",
+                "file": "理论学习/RL/Lec6 Stochastic Approximation and Stochastic Gradient Descent.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "docker相关 的大纲"
+              "title": "Lec6 Stochastic Approximation and Stochastic Gradient Descent 的大纲"
             }
           },
           {
@@ -170,40 +199,26 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "obsidian-excalidraw-plugin:新建绘图文件": false,
       "switcher:打开快速切换": false,
       "graph:查看关系图谱": false,
       "canvas:新建白板": false,
       "daily-notes:打开/创建今天的日记": false,
       "templates:插入模板": false,
       "command-palette:打开命令面板": false,
-      "obsidian-git:Open Git source control": false,
-      "templater-obsidian:Templater": false
+      "obsidian-git:Open Git source control": false
     }
   },
-  "active": "91fdea45134e9806",
+  "active": "9fb58ff96f642ed4",
   "lastOpenFiles": [
-    "Tricks/linux&ROS.md",
+    "templator/note.md",
+    "templator",
+    "理论学习/🌟🌟🌟RL学习.md",
     "理论学习/RL/Lec6 Stochastic Approximation and Stochastic Gradient Descent.md",
-    "理论学习/Diffusion.md",
-    "Tricks/Some Scripts.md",
+    "理论学习/RL/Lec5 Monte Carlo Learning.md",
     "理论学习/RL/Lec2 Bellman Equation.md",
     "理论学习/RL/Lec1 Basic Concepts.md",
-    "templator/note.md",
-    "理论学习/🌟🌟🌟RL学习.md",
-    "理论学习/机器人学中的优化.md",
     "理论学习/🤖RL论文.md",
-    "理论学习/⛳动力学.md",
-    "理论学习/RL/Lec5 Monte Carlo Learning.md",
-    "templator",
-    "运动规划学习/L6-基于软约束和硬约束的轨迹优化⭐⭐.md",
-    "L6-基于软约束和硬约束的轨迹优化.md",
-    "FastPlanner⭐⭐.md",
-    "理论学习/RL/Untitled.md",
     "Excalidraw/Drawing 2025-03-24 14.51.45.excalidraw.md",
-    "理论学习/RL/未命名.canvas",
-    "理论学习/RL/未命名",
-    "人形机器人/功能开发/⭐零点标定.md",
     "理论学习/RL/Lec4 Value Iteration.md",
     "人形机器人/功能开发/attachments/gazebo仿真数据.jpg",
     "人形机器人/功能开发/attachments/Pasted image 20250402120206.png",
@@ -216,6 +231,8 @@
     "人形机器人/功能开发/attachments/0噪声-ipopt.png",
     "人形机器人/功能开发/attachments/0.003噪声-200数据量-小关节范围-mma.png",
     "理论学习/RL/Lec3 Bellman Optimality Equation.md",
+    "人形机器人/功能开发/⭐零点标定.md",
+    "理论学习/Diffusion.md",
     "人形机器人/功能开发/attachments",
     "理论学习/attachments",
     "理论学习/自动驾驶理论知识.md",
@@ -226,10 +243,19 @@
     "运动规划学习/optimal-control-lecture-notes/06control.md",
     "运动规划学习/optimal-control-lecture-notes/01dynamics.md",
     "运动规划学习/四足规控.md",
+    "人形机器人/源码阅读/状态估计.md",
+    "人形机器人/源码阅读/新库编写注意事项.md",
+    "人形机器人/源码阅读/🕴代码风格.md",
+    "人形机器人/源码阅读/⭐⭐⭐🏭OCS2库中MPC求解相关的代码结构.md",
+    "人形机器人/源码阅读/🌟OCS2源码阅读.md",
+    "人形机器人/源码阅读/🏂WBC.md",
+    "理论学习/机器人学中的优化.md",
+    "理论学习/优化.md",
     "理论学习/RL",
     "人形机器人/项目管理",
     "人形机器人/琐事",
     "人形机器人/源码阅读/mpc",
-    "工具技能学习"
+    "工具技能学习",
+    "人形机器人/功能开发"
   ]
 }
