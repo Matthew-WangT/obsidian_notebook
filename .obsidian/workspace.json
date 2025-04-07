@@ -49,8 +49,7 @@
               "title": "Lec6 Stochastic Approximation and Stochastic Gradient Descent"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -171,13 +170,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "理论学习/RL/Lec6 Stochastic Approximation and Stochastic Gradient Descent.md",
+                "file": "人形机器人/功能开发/⭐零点标定.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Lec6 Stochastic Approximation and Stochastic Gradient Descent 的大纲"
+              "title": "⭐零点标定 的大纲"
             }
           },
           {
@@ -199,6 +198,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "obsidian-excalidraw-plugin:新建绘图文件": false,
       "switcher:打开快速切换": false,
       "graph:查看关系图谱": false,
       "canvas:新建白板": false,
@@ -208,10 +208,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "9fb58ff96f642ed4",
+  "active": "91fdea45134e9806",
   "lastOpenFiles": [
-    "理论学习/🌟🌟🌟RL学习.md",
     "理论学习/RL/Lec6 Stochastic Approximation and Stochastic Gradient Descent.md",
+    "理论学习/🌟🌟🌟RL学习.md",
     "理论学习/RL/Lec5 Monte Carlo Learning.md",
     "理论学习/RL/Lec2 Bellman Equation.md",
     "理论学习/RL/Lec1 Basic Concepts.md",
