@@ -1,5 +1,6 @@
 ---
-tags: []
+tags:
+  - "#RL"
 doc_type: 
 aliases: 
 finished: false

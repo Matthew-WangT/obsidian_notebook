@@ -1,3 +1,11 @@
+---
+tags:
+  - RL
+doc_type: 
+aliases: 
+finished: true
+creation: 2025-03-23 21:56
+---
 # Target
 - 核心概念：状态值 state value
 - 基础工具：贝尔曼公式

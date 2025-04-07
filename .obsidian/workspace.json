@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "理论学习/🌟🌟🌟RL学习.md",
+                "file": "理论学习/RL/Lec6 Stochastic Approximation and Stochastic Gradient Descent.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "🌟🌟🌟RL学习"
+              "title": "Lec6 Stochastic Approximation and Stochastic Gradient Descent"
             }
           }
         ]
@@ -74,8 +74,7 @@
               "title": "书签"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -114,12 +113,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "人形机器人/文献阅读/A Unified MPC Framework.md",
+                "file": "理论学习/RL/Lec6 Stochastic Approximation and Stochastic Gradient Descent.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "A Unified MPC Framework 的出链列表"
+              "title": "Lec6 Stochastic Approximation and Stochastic Gradient Descent 的出链列表"
             }
           },
           {
@@ -143,13 +142,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "理论学习/🌟🌟🌟RL学习.md",
+                "file": "理论学习/RL/Lec6 Stochastic Approximation and Stochastic Gradient Descent.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "🌟🌟🌟RL学习 的大纲"
+              "title": "Lec6 Stochastic Approximation and Stochastic Gradient Descent 的大纲"
             }
           },
           {
@@ -182,12 +181,16 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "18a2952f279fa77d",
+  "active": "91fdea45134e9806",
   "lastOpenFiles": [
-    "理论学习/🤖RL论文.md",
-    "理论学习/⛳动力学.md",
+    "理论学习/RL/Lec2 Bellman Equation.md",
+    "理论学习/RL/Lec1 Basic Concepts.md",
     "理论学习/RL/Lec6 Stochastic Approximation and Stochastic Gradient Descent.md",
     "templator/note.md",
+    "理论学习/🌟🌟🌟RL学习.md",
+    "理论学习/机器人学中的优化.md",
+    "理论学习/🤖RL论文.md",
+    "理论学习/⛳动力学.md",
     "理论学习/RL/Lec5 Monte Carlo Learning.md",
     "templator",
     "运动规划学习/L6-基于软约束和硬约束的轨迹优化⭐⭐.md",
@@ -198,10 +201,7 @@
     "Excalidraw/Drawing 2025-03-24 14.51.45.excalidraw.md",
     "理论学习/RL/未命名.canvas",
     "理论学习/RL/未命名",
-    "理论学习/🌟🌟🌟RL学习.md",
     "人形机器人/功能开发/⭐零点标定.md",
-    "理论学习/RL/Lec2 Bellman Equation.md",
-    "理论学习/RL/Lec1 Basic Concepts.md",
     "理论学习/RL/Lec4 Value Iteration.md",
     "人形机器人/功能开发/attachments/gazebo仿真数据.jpg",
     "人形机器人/功能开发/attachments/Pasted image 20250402120206.png",
@@ -226,7 +226,6 @@
     "运动规划学习/四足规控.md",
     "人形机器人/源码阅读/状态估计.md",
     "人形机器人/源码阅读/新库编写注意事项.md",
-    "人形机器人/源码阅读/🕴代码风格.md",
     "理论学习/RL",
     "人形机器人/项目管理",
     "人形机器人/琐事",
