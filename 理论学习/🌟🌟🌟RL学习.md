@@ -1,3 +1,12 @@
+---
+tags:
+  - "#RL"
+doc_type: 
+aliases: 
+finished: false
+creation: 2025-04-07 10:39
+---
+
 # Paper
 [[🤖RL论文]]
 # Course

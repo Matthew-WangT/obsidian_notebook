@@ -1,3 +1,10 @@
+---
+tags: []
+doc_type: 
+aliases: 
+finished: false
+creation: 2025-04-07 10:39
+---
 # Robbins-Monro algorithm
 ## Algorithm description
 ## Illustrative examples
