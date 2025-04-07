@@ -180,3 +180,19 @@ adb start-server
 ```bash
 adb devices
 ```
+
+# 使用clangd替换c/c++插件
+- 背景：微软对c/c++插件的拓展许可收紧，导致cursor中的c/c++插件不可用，代码无法跳转。
+1. apt安装`clangd`.
+```bash
+sudo apt install clangd
+```
+2. vscode/cursor中安装`clangd`插件.
+3. 执行仓库主目录下的`generate_compile_commands.sh`脚本. 参考：[[Some Scripts#整合catkin生成的compile_commands.json文件]]
+4. `setting.json`中新增:
+```json
+"clangd.arguments": [
+	"--compile-commands-dir=${workspaceFolder}/build"
+]
+```
+5. 重启cursor/vscode，尝试跳转，需要短暂等待一会即可.

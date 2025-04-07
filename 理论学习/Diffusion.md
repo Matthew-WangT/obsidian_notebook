@@ -14,7 +14,7 @@ Denoise内部实际上做的事情：
 ### Framework
 文字->Text Encoder->生成模型
 
-[[../Excalidraw/Drawing 2025-03-24 14.51.45.excalidraw|Drawing 2025-03-24 14.51.45.excalidraw]]
+![[../Excalidraw/Drawing 2025-03-24 14.51.45.excalidraw|Drawing 2025-03-24 14.51.45.excalidraw]]
 
 - 文字的encoder的size非常重要
 - diffusion的size相对不那么重要

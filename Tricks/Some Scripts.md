@@ -120,7 +120,7 @@ catkin时，添加以下配置：
 ```bash
 catkin config -DCMAKE_EXPORT_COMPILE_COMMANDS=1
 ```
-接着在工作空间执行以下脚本：
+接着在工作空间执行以下`generate_compile_commands`脚本：
 ```bash
 #!/bin/sh
 
