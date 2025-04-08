@@ -187,7 +187,7 @@ adb devices
 ```bash
 sudo apt install clangd
 ```
-2. vscode/cursor中安装`clangd`插件.
+2. vscode/cursor中卸载c/c++插件，然后安装`clangd`插件.
 3. 执行仓库主目录下的`generate_compile_commands.sh`脚本. 参考：[[Some Scripts#整合catkin生成的compile_commands.json文件]]
 4. `setting.json`中新增:
 ```json
@@ -195,4 +195,5 @@ sudo apt install clangd
 	"--compile-commands-dir=${workspaceFolder}/build"
 ]
 ```
-5. 重启cursor/vscode，尝试跳转，需要短暂等待一会即可.
+5. 重启cursor/vscode，尝试跳转，短暂等待一会即可.
+6. 理论上每次编译后都需要执行`generate_compile_commands.sh`脚本.
