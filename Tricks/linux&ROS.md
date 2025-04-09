@@ -197,3 +197,11 @@ sudo apt install clangd
 ```
 5. 重启cursor/vscode，尝试跳转，短暂等待一会即可.
 6. 理论上每次编译后都需要执行`generate_compile_commands.sh`脚本.
+
+
+# openvino
+1. ref: https://docs.openvino.ai/2023.3/openvino_docs_install_guides_installing_openvino_from_archive_linux.html
+2. 
+```bash
+export OpenVINO_DIR=/opt/intel/openvino_2023.3.0/runtime/cmake
+```
