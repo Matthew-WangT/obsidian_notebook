@@ -1,0 +1,7 @@
+- 挑战
+	- 处理接触的通用理论
+	- 在模型控制和强化学习两者之间建立起桥梁
+	- 通过先验知识让强化学习的数据利用7效率更高
+	- 不确定非线性系统的安全性保证
+	- dealing with other (possibly adversarial) agents
+- 

@@ -1,0 +1,39 @@
+# 基础
+- 栈内存 vs 堆内存
+	- 栈内存特点：更好的局部性，对象**自动销毁**
+	- 堆内存特点：运行期动态拓展，需要显式释放
+![[栈内存与堆内存.png]]
+- 在C++中通常使用new与delete来构造、销毁对象
+- 对象的构造分成两步：分配内存与在所分配的内存上构造对象；对象的销毁与之类似
+- new的几种常见形式
+	- 构造单一对象/对象数组
+	- nothrow new
+	- placement new
+	- new auto
+- new与对象对齐
+- delete的常见用法
+	- 销毁单一对象、数组
+	- placement delete：只销毁内存上的对象，不销毁指针
+- 注意事项
+	- 根据是对象还是数组，选择相应的方式delete
+	- delete nullptr：**合法**
+	- 同一块内存不能delete多次
+	- 不能delete一个非new返回的内存
+- 调整系统自身的new/delete行为
+	- 不要轻易使用
+# 智能指针
+- 使用new和delete的问题：内存所有权不清晰，任意产生不销毁，多销毁的情况
+- C++解决方案：智能指针
+	- auto_ptr：C++17删除
+	- shared_ptr/unique_ptr/weak_ptr
+- shared_ptr——基于引用计数的共享内存解决方案
+	- 基本用法
+	- reset/get方法：
+		- get获取T*->与老代码兼容
+		- reset()->将对象中的指针指向null_ptr
+		- reset(p)->将对象中的指针指向p
+	- 指定内存回收逻辑
+	- std::make_shared
+		- 推荐使用make_shared构造shared_ptr而非new
+	- 支持数组（c++17支持shared_ptr<T[]>；c++20支持make_shared）
+- unique_ptr——

@@ -13,12 +13,24 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/功能开发/⭐零点标定.md",
+                "file": "基础知识/C++/C++11：代码优化与工程级应用.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "⭐零点标定"
+              "title": "C++11：代码优化与工程级应用"
+            }
+          },
+          {
+            "id": "06013cf5e2e3ed69",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "理论学习/attachments/S.png"
+              },
+              "icon": "lucide-image",
+              "title": "S"
             }
           },
           {
@@ -50,7 +62,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -171,13 +183,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "理论学习/RL/Lec6 Stochastic Approximation and Stochastic Gradient Descent.md",
+                "file": "理论学习/attachments/S.png",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Lec6 Stochastic Approximation and Stochastic Gradient Descent 的大纲"
+              "title": "S 的大纲"
             }
           },
           {
@@ -205,57 +217,57 @@
       "daily-notes:打开/创建今天的日记": false,
       "templates:插入模板": false,
       "command-palette:打开命令面板": false,
-      "obsidian-git:Open Git source control": false
+      "obsidian-git:Open Git source control": false,
+      "templater-obsidian:Templater": false
     }
   },
-  "active": "9fb58ff96f642ed4",
+  "active": "f916d0a759a2bda0",
   "lastOpenFiles": [
-    "Tricks/Some Scripts.md",
+    "理论学习/轨迹规划方法.md",
+    "理论学习/attachments/S.png",
+    "理论学习/attachments/轨迹规划方法.md",
+    "理论学习/机器人学中的优化.md",
+    "理论学习/CMU-优化控制与强化学习/Lecture 1（Intro）.md",
+    "理论学习/CMU-优化控制与强化学习/HW0.md",
+    "Tricks/docker相关.md",
     "Tricks/linux&ROS.md",
-    "理论学习/RL/Lec6 Stochastic Approximation and Stochastic Gradient Descent.md",
-    "templator/note.md",
+    "基础知识/C++/Chap10-序列与关联容器.md",
+    "其他/新员工入职流程.md",
+    "理论学习/CMU-优化控制与强化学习/Lecture 6.md",
+    "理论学习/CMU-优化控制与强化学习/Lecture 5（Optimization 3）.md",
+    "理论学习/CMU-优化控制与强化学习/Lecture 4（Optimization 2）.md",
+    "理论学习/CMU-优化控制与强化学习/Lecture 3（Optimization 1）.md",
+    "理论学习/CMU-优化控制与强化学习/Lecture 2（Dynamics discretization and stabilty）.md",
+    "理论学习/CMU-优化控制与强化学习",
+    "基础知识/C++/chap9-动态内存管理.md",
+    "基础知识/C++/chap4.md",
+    "基础知识/C++/chap2.md",
+    "基础知识/C++/chap1.md",
+    "基础知识/C++/chap7.md",
+    "基础知识/C++/pic/栈内存与堆内存.png",
+    "基础知识/C++/pic/function栈.png",
+    "基础知识/C++/pic/function帧.png",
+    "基础知识/C++/pic",
+    "基础知识/C++/chap6.md",
+    "基础知识/C++/chap5.md",
+    "基础知识/C++/chap3.md",
+    "基础知识/C++/C++11：代码优化与工程级应用.md",
+    "基础知识/编程.md",
+    "基础知识/C++/chap16-其它的工具与技术.md",
+    "基础知识/C++",
     "templator",
-    "理论学习/🌟🌟🌟RL学习.md",
-    "理论学习/RL/Lec5 Monte Carlo Learning.md",
-    "理论学习/RL/Lec2 Bellman Equation.md",
-    "理论学习/RL/Lec1 Basic Concepts.md",
-    "理论学习/🤖RL论文.md",
-    "Excalidraw/Drawing 2025-03-24 14.51.45.excalidraw.md",
-    "理论学习/RL/Lec4 Value Iteration.md",
     "人形机器人/功能开发/attachments/gazebo仿真数据.jpg",
     "人形机器人/功能开发/attachments/Pasted image 20250402120206.png",
     "人形机器人/功能开发/attachments/Pasted image 20250402120142.png",
     "人形机器人/功能开发/attachments/Pasted image 20250402113824.png",
     "人形机器人/功能开发/attachments/Pasted image 20250402113235.png",
     "人形机器人/功能开发/attachments/Pasted image 20250402113048.png",
-    "人形机器人/功能开发/attachments/Pasted image 20250402112529.png",
-    "人形机器人/功能开发/attachments/0噪声-nlopt-mma.png",
-    "人形机器人/功能开发/attachments/0噪声-ipopt.png",
-    "人形机器人/功能开发/attachments/0.003噪声-200数据量-小关节范围-mma.png",
-    "理论学习/RL/Lec3 Bellman Optimality Equation.md",
-    "人形机器人/功能开发/⭐零点标定.md",
-    "理论学习/Diffusion.md",
     "人形机器人/功能开发/attachments",
     "理论学习/attachments",
-    "理论学习/自动驾驶理论知识.md",
     "未命名.canvas",
-    "Excalidraw/Drawing 2025-03-24 15.11.36.excalidraw.md",
     "Excalidraw",
-    "运动规划学习/optimal-control-lecture-notes/07-08LQR.md",
-    "运动规划学习/optimal-control-lecture-notes/06control.md",
-    "运动规划学习/optimal-control-lecture-notes/01dynamics.md",
-    "运动规划学习/四足规控.md",
-    "人形机器人/源码阅读/状态估计.md",
-    "人形机器人/源码阅读/新库编写注意事项.md",
-    "人形机器人/源码阅读/🕴代码风格.md",
-    "人形机器人/源码阅读/⭐⭐⭐🏭OCS2库中MPC求解相关的代码结构.md",
-    "人形机器人/源码阅读/🌟OCS2源码阅读.md",
-    "人形机器人/源码阅读/🏂WBC.md",
     "理论学习/RL",
     "人形机器人/项目管理",
-    "人形机器人/琐事",
-    "人形机器人/源码阅读/mpc",
-    "工具技能学习",
-    "人形机器人/功能开发"
+    "人形机器人/琐事"
   ]
 }

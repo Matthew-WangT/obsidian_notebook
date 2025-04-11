@@ -1,0 +1,88 @@
+# 回顾
+- 离散时间仿真/动力学
+- 离散系统稳定性
+- Forward/Backward(explicit/implicit) Euler, RK4
+- Zero/First-order hold on controls
+# 内容：
+- 符号表示
+- Root Finding
+- Minimization
+# Some Notations
+- Given $f(x):\mathbb{R}^n\to \mathbb{R}$
+	- $\frac{\partial f}{\partial x}\in\mathbb{R}^{1\times n}$ 为行向量，因为
+		- $\frac{\partial f}{\partial x}$是将$\Delta x$映射到$\Delta f$的线性运算符：
+			- $f(x+\Delta x) \approx f(x)+\frac{\partial f}{\partial x}\Delta x$
+	- Similarly, given $g(y):\mathbb{R}^m\to \mathbb{R}^n$
+		- $\frac{\partial g}{\partial y}\in \mathbb{R}^{n \times m}$，因为
+			- $g(y+\Delta y) \approx g(y)+\frac{\partial g}{\partial y}\Delta y$
+- 上述转换使得链式法则生效：
+	- $f(g(y+\Delta y))\approx f(g(y))+\frac{\partial f}{\partial x}|_{g(y)}\frac{\partial g}{\partial y}|_y\Delta y$
+- 出于简便的原因，我们定义：
+	- $\nabla f(x)=(\frac{\partial f}{\partial x})^T\in \mathbb{R}^{n\times 1}$为列向量
+	- $\nabla^2 f(x)=\frac{\partial}{\partial x}(\nabla f(x))=\frac{\partial^2 f}{\partial x^2}\in \mathbb{R}^{n\times n}$
+# Root Finding
+- 给定$f(x)$,find $x^*$ such that $f(x^*)=0$
+	- 例子：equilibrium point of continuous-time dynamics.
+- closely related: fixed point such that $f(x^*)=x^*$
+	- 例子：equilibrium for discrete-time dynamics
+- Fixed point Iteration
+	- simplest solution method
+	- If fixed point is stable，just iterate the "dynamics" util you settle into the fixed point.
+		- $x\gets f(x)$
+	- Only works on stable fixed points and it has slow convergence.（收敛得很慢）
+- Newton's Method:
+	- Fit a linear  approximation to $f(x)$:
+		- $f(x+\Delta x) \approx f(x)+\frac{\partial f}{\partial x}\Delta x$
+	- Set approximation to zero and solve for $\Delta x$:
+		- $f(x)+\frac{\partial f}{\partial x}\Delta x=0 \implies \Delta x=-(\frac{\partial f}{\partial x})^{-1}f(x)$
+	- Apply correction:
+		- $x\gets x+\Delta x$
+	- Repeat until convergence
+- Example：反向（隐式）欧拉
+	- Very fast convergence Newton
+- **Take Away Messages：**
+	- Quadratic convergence
+	- Can achieve machine percision
+	- Most expensive: Solving linear system $O(n^3)$
+	- can improve complicity by taking advantage of problem structure （more later）
+# Minimization
+$$\min_{x}f(x), f:\mathbb{R}^n\to \mathbb{R}$$
+- 如果$f$是光滑的，那么在局部极小值处$\frac{\partial f}{\partial x}|_{x^*}$.
+- 于是，需要求解$\nabla f(x^*)=0$这样一个root-finding问题
+- Apply Newton root finding to $\nabla f(x)=0$
+	- $\nabla f(x+\Delta x)\approx \nabla f(x) +\frac{\partial}{\partial x}(\nabla f(x))\Delta x=\nabla^2f(x)\Delta x=0$
+	- $\implies \Delta x=-(\nabla^2f(x))^{-1}\nabla f(x)$
+	- $x\gets x+\Delta x$
+	- Repeat until convergence
+- Intuition
+	- Fit a quadratic approximation to $f(x)$
+	- Exactly minimize quadratic approximation
+- Example:
+	- $\min f(x)=x^4+x^3-x^2-x$
+	- start at : 1.0-1.5,0.03 maximizes!
+- Take Away Message
+	- Newton is a local root-finding method will converge to the closet fixed point  to the initial guess(min, max, or saddle)
+- Sufficient Conditions
+	- $\nabla f(x)=0$是最小化问题的一阶必要条件，而非充分条件
+	- Let's think about the scalar case:
+		- $\Delta x=-(\nabla^2f(x))^{-1}\nabla f(x)$：在这里，以机器学习的视角看，“$-$”代表梯度下降，$(\nabla^2f(x))^{-1}$代表学习率，$\nabla f(x)$代表梯度。
+			- $\Delta^2 f>0\implies descent(minimization)$
+			- $\Delta^2 f<0\implies ascent(maximization)$
+	- In $\mathbb{R}^n,\nabla^2f>0,\nabla^2f\in\mathbb{S}^n_N(positive definition)\implies descent$
+	- If $\nabla^2f>0$ eveywhere $\iff f(x)$ is astrongly convex function.
+		- Can always solve with Newton.
+	- Usually not fine for hard/nonlinear problems.
+- Regularization
+	- Practical solution to make sure we're always minimizing
+	- 伪代码：
+		- $H\gets \nabla^2 f$
+		- while $H \le 0$(非正定):
+			- $H \gets H+\beta I$。其中，$\beta$ is scalar hyper parameter（Notes：本质上是将H正则化，那么也可以将负的特征值变为正，但是计算十分昂贵，使用这种方式，是对效率的妥协）
+		- end
+		- $\Delta x=-H^{-1}\nabla f$
+		- $x\gets x+\Delta x$
+	- 也被称为阻尼牛顿法
+	- Guarantees descent + shrink step
+- Example:
+	- Now we always minimize
+	- What about overshoot?
