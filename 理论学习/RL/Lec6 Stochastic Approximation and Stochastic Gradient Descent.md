@@ -25,6 +25,12 @@ where $w=\mathbb{R}$ is the variable to be solved and $g:\mathbb{R}\to \mathbb{R
 
 ## Illustrative examples
 ## Convergence analysis
+在RM算法中，如果：
+1. $0<c_{1}\le \nabla_{w}g(w) \le c_{2}$ for all $w$;
+2. $\sum_{k=1}^{\infty}a_{k}=\infty$ and $\sum_{k=1}^{\infty}a_{k}^2<\infty$.
+3. $\mathbb{E}[n_{k}|H_{k}]=0$ and $\mathbb{E}[n_{k}^2|H_{k}]<\infty$.
+where $H_{k}=\{w_{k},w_{k-1},\dots\}$, then $w_{k}$ 依概率1收敛(w.p.1)到根$w^*$，满足$g(w^*)=0$.
+
 
 ## Application to mean estimation
 
