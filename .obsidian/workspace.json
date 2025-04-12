@@ -53,7 +53,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "tag:#梯度下降",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
