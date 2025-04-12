@@ -34,7 +34,7 @@ where $H_{k}=\{w_{k},w_{k-1},\dots\}$, then $w_{k}$ 依概率1收敛(w.p.1)到�
 
 ## Application to mean estimation
 
-# Stochastic Gradient Descent(SGD)
+## Stochastic Gradient Descent(SGD)
 - SGD在机器学习（以及RL）领域广泛应用
 - SGD是一种特殊的RM算法
 - The mean estimation algorithm is a special SGD algorithm.
@@ -95,3 +95,15 @@ $$
 # BGD, MBGD, and SGD
 
 # Summary
+- Mean estimation: compute $\mathbb{E}[X]$ using $\{x_{k}\}$
+$$
+w_{k+1}=w_{k}-\frac{1}{k}(w_{k}-x_{k})
+$$
+- RM 算法：使用$\{\tilde{g}(w_{k},x_{k})\}$求解$g(w)=0$ 
+$$
+w_{k+1}=w_{k}-\alpha_{k}\tilde{g}(w_{k},\eta_{k})
+$$
+- SGD算法：使用$\{\nabla_{w}f(w_{k},x_{k})\}$最小化$J(w)=\mathbb{E}[f(w,X)]$
+$$
+w_{k+1}=w_{k}-\alpha_{k}\nabla_{w}f(w_{k},x_{k})
+$$

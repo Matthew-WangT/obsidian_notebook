@@ -95,7 +95,7 @@
               "type": "backlink",
               "state": {
                 "file": "理论学习/RL/Lec6 Stochastic Approximation and Stochastic Gradient Descent.md",
-                "collapseAll": false,
+                "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
                 "showSearch": false,
@@ -151,12 +151,12 @@
               "title": "Lec6 Stochastic Approximation and Stochastic Gradient Descent 的大纲"
             }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -170,11 +170,12 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "1a91aa2922b1313a",
+  "active": "e9c1051a6043b46a",
   "lastOpenFiles": [
+    "理论学习/🌟🌟🌟RL学习.md",
+    "理论学习/RL/Lec6 Stochastic Approximation and Stochastic Gradient Descent.md",
     "理论学习/RL/Lec1 Basic Concepts.md",
     "理论学习/RL/Lec2 Bellman Equation.md",
-    "理论学习/RL/Lec6 Stochastic Approximation and Stochastic Gradient Descent.md",
     "conflict-files-obsidian-git.md",
     "理论学习/RL/Lec5 Monte Carlo Learning.md",
     "理论学习/RL/Lec4 Value Iteration.md"
