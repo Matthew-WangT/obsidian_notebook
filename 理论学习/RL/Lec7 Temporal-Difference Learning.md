@@ -123,3 +123,30 @@ $$
 这是一种使用行为值表达的贝尔曼公式。
 ## n-step Sarsa
 统一了Sarsa和MC算法
+
+# Q-learning
+
+$$
+q_{t+1}(s_{t},a_{t})=q_{t}(s_{t},a_{t})-\alpha_{t}(s_{t},a_{t})[q_{t}(s_{t},a_{t})-[r_{t+1}+\gamma \max_{a\in \mathcal{A}} q_{t}(s_{t+1},a)]]
+$$
+$$
+q_{t+1}(s,a)=q_{t}(s,a), \forall(s,a)\ne (s_{t},a_{t})
+$$
+where $t=0,1,2,\dots$
+Q-learning和Sarsa的区别只在于TD target项：
+- Q-learning的TD target是$r_{k+1}+\gamma \max_{a\in\mathcal{A}}q_{t}(s_{t+1},a)$
+- Sarsa的是$r_{k+1}+\gamma q_{t}(s_{t+1},a_{t+1})$
+Q-learning在数学上解决的是什么？
+它是为了解决：
+$$
+q(s,a)=E[R_{t+1}+\gamma \max_{a}q(S_{t+1},a)|S_{t}=s,A_{t}=a],\forall s,a
+$$
+这是在求解贝尔曼最优方程。
+
+## on-policy learning and off-policy learning
+在TD学习任务中存在两类策略
+- The `behavior policy` is used to generate experience samples
+- The `target policy` is cosntantly updated toward an optimal policy, such kind of learning is called on-policy.
+On-policy vs Off-policy
+- 当 `behavior policy` 与 `target policy` 相同时，就是on-policy的learning
+- 否则是off-policy
