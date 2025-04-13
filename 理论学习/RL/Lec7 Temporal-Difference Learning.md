@@ -98,4 +98,28 @@ where $v_{k}(s)$ is the estimate of $v_{\pi}(s)$ at the $k$-th step. $r_{k}$ and
 - 我们假设对于任意$s'$，$v_{\pi}(s')$都是已知的。
 为了消除这两个假设，我们需要修改：
 - 把$\{s,r,s'\}$转换为$\{s_{t},r_{t+1},s_{t+1}\}$，这样就能实现在一个episode里进行序列采样。
-- 
+- 另一个调整是$v_{\pi}(s')$替换为该值的估计，因为我们无法事先知道他的值.
+# TD learning of action value: Sarsa
+- TD只能估计状态值
+- Sarsa能够估计action value
+目标：估计给定策略$\pi$下的action value.
+假设我们有一些经验$\{(s_{t},a_{t},r_{t+1},s_{t+1},a_{t+1})\}_{t}$.
+我们可以使用下列的Sarsa算法估计action value：
+$$
+q_{t+1}(s_{t},a_{t})=q_{t}(s_{t},a_{t})-\alpha_{t}(s_{t},a_{t})[q_{t}(s_{t},a_{t})-[r_{t+1}+\gamma q_{t}(s_{t+1},a_{t+1})]]
+$$
+$$
+q_{t+1}(s,a)=q_{t}(s,a), \forall(s,a)\ne (s_{t},a_{t})
+$$
+where $t=0,1,2,\dots$
+- $q_{t}(s_{t},a_{t})$是对$q_{\pi}(s_{t},a_{t})$的估计
+- $\alpha(a_{t},s_{t})$是关于$(s_{t},a_{t})$的学习率
+Q&A
+Sarsa和TD算法的联系：是action-value版本的TD算法
+Sarsa数学上在做什么？：Sarsa是求解下列问题的随机近似算法：
+$$
+q_{\pi}(s,a)=E[R+\gamma q_{\pi}(S',A')|s,a], \forall s,a.
+$$
+这是一种使用行为值表达的贝尔曼公式。
+## n-step Sarsa
+统一了Sarsa和MC算法
