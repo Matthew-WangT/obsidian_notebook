@@ -1,3 +1,12 @@
+---
+tags:
+  - "#RL"
+doc_type: 
+aliases: 
+finished: false
+creation: 2025-04-12 20:46
+---
+
 # motivating example
 ## Ex1
 考虑简单的平均估计问题：计算
