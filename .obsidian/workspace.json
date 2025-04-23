@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "理论学习/RL/Lec8 Value Function Approximation.md",
+                "file": "Tricks/linux&ROS.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Lec8 Value Function Approximation"
+              "title": "linux&ROS"
             }
           }
         ]
@@ -53,7 +53,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "gazeb",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -74,7 +74,8 @@
               "title": "书签"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -172,5 +173,7 @@
     }
   },
   "active": "79e8a8e5c77051ca",
-  "lastOpenFiles": []
+  "lastOpenFiles": [
+    "理论学习/RL/Lec8 Value Function Approximation.md"
+  ]
 }
