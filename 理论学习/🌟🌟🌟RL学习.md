@@ -16,3 +16,4 @@ creation: 2025-04-07 10:39
 [[RL/Lec5 Monte Carlo Learning|Lec5 Monte Carlo Learning]]
 [[RL/Lec6 Stochastic Approximation and Stochastic Gradient Descent|Lec6 Stochastic Approximation and Stochastic Gradient Descent]]
 [[RL/Lec7 Temporal-Difference Learning|Lec7 Temporal-Difference Learning]]
+[[RL/Lec8 Value Function Approximation|Lec8 Value Function Approximation]]
