@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/文献阅读&调研/ReKep.md",
+                "file": "人形机器人/文献阅读&调研/Sequence-of-Constraints MPC：Reactive Timing-Optimal Control of Sequential Manipulation.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ReKep"
+              "title": "Sequence-of-Constraints MPC：Reactive Timing-Optimal Control of Sequential Manipulation"
             }
           },
           {
@@ -156,13 +156,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/文献阅读&调研/ReKep.md",
+                "file": "人形机器人/文献阅读&调研/Sequence-of-Constraints MPC：Reactive Timing-Optimal Control of Sequential Manipulation.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "ReKep 的大纲"
+              "title": "Sequence-of-Constraints MPC：Reactive Timing-Optimal Control of Sequential Manipulation 的大纲"
             }
           }
         ],
@@ -187,8 +187,9 @@
   },
   "active": "79e8a8e5c77051ca",
   "lastOpenFiles": [
-    "人形机器人/文献阅读&调研/未命名 1.md",
     "人形机器人/文献阅读&调研/ReKep.md",
+    "人形机器人/文献阅读&调研/Sequence-of-Constraints MPC：Reactive Timing-Optimal Control of Sequential Manipulation.md",
+    "人形机器人/文献阅读&调研/未命名 1.md",
     "Tricks/docker相关.md",
     "理论学习/RL/Lec4 Value Iteration.md",
     "理论学习/RL/Lec7 Temporal-Difference Learning.md",
