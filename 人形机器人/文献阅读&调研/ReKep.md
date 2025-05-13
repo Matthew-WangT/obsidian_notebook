@@ -13,7 +13,7 @@ creation: 2025-02-12 17:11
 - Dinov2的使用参考了这个[实现](https://arxiv.org/html/2402.13181?_immersive_translate_auto_translate=1),带有寄存器机制.
 - 实现的点跟踪器是中的简化版本，用于实时跟踪
 - Nvblox：20Hz
-- 将操作任务作为带约束的优化问题
+- 将操作任务作为带约束的优化问题，参考了这篇工作：[[Sequence-of-Constraints MPC：Reactive Timing-Optimal Control of Sequential Manipulation]]
 
 存在的问题：
 - 复杂场景：点追踪器无法持续、稳定地追踪所有所需关键点
