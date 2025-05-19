@@ -1,3 +1,11 @@
+---
+tags:
+  - "#RL"
+doc_type: 
+aliases: 
+finished: false
+creation: 2025-03-21 09:52
+---
 # Revisiting Reward Design and Evaluation for Robust Humanoid Standing and Walking
 ## 1.概要
 文章提出了一种低成本、定量的基准测试方法，重新审视奖励函数设计并构建了一个约束最小化的奖励函数，推动了类人机器人站立和行走控制学习的可测量进展。
@@ -36,3 +44,20 @@
     - 动作差异：将各时间步之间的动作变化降至最低。
     - 扭矩限制：最小化扭矩使用
  - 非时钟框架
+
+
+# Sim-to-Real Transfer of Robotic Control with Dynamics Randomization
+## 1.概要
+目标：解决sim2real.
+手段：randomizing the dynamics of the simulator during training.
+随机化的参数有95个，包括：
+- 机器人身体每个连杆的质量
+- 每个关节的阻尼
+- puck的质量、摩擦和阻尼
+- Height of the table
+- 位置控制器的增益
+- 动作之间的时间步长
+- 观测噪声
+> 质量、阻尼等参数在整个回合过程中是恒定的，动作时间步长和观测噪声在每个时间步长中都是随机变化的。
+
+SysID可以通过使用循环模型$\pi​(a_t|s_{t},z_{t},g)$隐式地嵌入到策略中，其中内部记忆$z_t=z​(h_t)$充当过去状态和动作的摘要，从而为策略提供一个机制来推断系统的动力学。然后，该模型可以进行端到端的训练，内部记忆的表示可以被学习，而无需在运行时手动识别一组要推断的动力学参数。
