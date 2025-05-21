@@ -95,3 +95,18 @@ DINOv2特征提取时间: 165.70 ms (8.6%)
 	- 2.由于存在多个物体，我们的点追踪器无法始终追踪场景中所有所需的关键点。
 	- 应对手段：转而采用*手动标注*的关键点和约束，以及在*每个阶段开始时进行关键点检测*，而不是持续追踪关键点.
 # 后续相关工作
+##  A Real-to-Sim-to-Real Approach to Robotic Manipulation with VLM-Generated Iterative Keypoint Rewards
+![[attachments/IKER_PIPELINE.png]]
+- 把规划部分换成了RL训练，但action是任务空间，最后套ik
+- 每个任务训练5min
+## UAD: Unsupervised Affordance Distillation for Generalization in Robotic Manipulation
+> 最佳论文奖入围
+
+![[attachments/UAD.png]]
+
+使用3D物体的渲染图，对DINOv2提取的特征进行多视图融合和聚类，以获得物体的细粒度语义区域，然后将其输入VLM以提出相关任务和相应区域。然后，通过在冻结的DINOv2特征上训练语言条件 #FiLM 来提炼提取出的可供性。学习到的任务条件affordance模型为各种细粒度区域提供实际场景预测，这些区域可用作操作策略的观测空间.
+- 视频：https://unsup-affordance.github.io/
+
+>关于 #FiLM ：FiLM（Feature-wise Linear Modulation）是一种用于神经网络的技术，通常用于结合视觉和语言信息。它通过在特征层面上对神经网络的激活进行线性调制，来实现条件化的特征表示。在这里，FiLM 被用于在冻结的DINOv2特征之上进行语言条件化训练。这意味着，FiLM模块会根据语言输入（例如任务描述）来调整视觉特征的表示，从而使模型能够更好地理解和处理与特定任务相关的视觉信息。这种方法有助于在多模态任务中实现更好的性能，特别是在需要结合视觉和语言信息的场景中。
+
+从人类的视觉演示中学习机器人操作的论文
