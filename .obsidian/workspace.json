@@ -11,14 +11,12 @@
             "id": "79e8a8e5c77051ca",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "理论学习/🤖RL论文.md",
-                "mode": "source",
-                "source": false
+                "file": "人形机器人/文献阅读&调研/attachments/Pasted image 20250522134033.png"
               },
-              "icon": "lucide-file",
-              "title": "🤖RL论文"
+              "icon": "lucide-image",
+              "title": "Pasted image 20250522134033"
             }
           },
           {
@@ -170,13 +168,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "理论学习/🤖RL论文.md",
+                "file": "人形机器人/文献阅读&调研/attachments/Pasted image 20250522134033.png",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "🤖RL论文 的大纲"
+              "title": "Pasted image 20250522134033 的大纲"
             }
           }
         ],
@@ -194,21 +192,17 @@
       "daily-notes:打开/创建今天的日记": false,
       "templates:插入模板": false,
       "command-palette:打开命令面板": false,
-      "obsidian-git:Open Git source control": false
+      "obsidian-git:Open Git source control": false,
+      "obsidian-excalidraw-plugin:新建绘图文件": false,
+      "templater-obsidian:Templater": false
     }
   },
   "active": "79e8a8e5c77051ca",
   "lastOpenFiles": [
-    "人形机器人/工具/drake课程学习.md",
-    "人形机器人/工具/动作捕捉设备.md",
-    "理论学习/机器人学中的优化.md",
-    "理论学习/优化.md",
-    "人形机器人/文献阅读&调研/🐕‍🦺【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation.md",
-    "人形机器人/源码阅读/🌟OCS2源码阅读.md",
-    "理论学习/轨迹规划方法.md",
-    "理论学习/🤖RL论文.md",
-    "理论学习/⛳动力学.md",
     "人形机器人/文献阅读&调研/ReKep.md",
+    "人形机器人/文献阅读&调研/attachments/Pasted image 20250522134033.png",
+    "人形机器人/文献阅读&调研/attachments/rgbd_3d.png",
+    "人形机器人/文献阅读&调研/attachments/sam+connect.png",
     "人形机器人/文献阅读&调研/机器人结构.md",
     "人形机器人/文献阅读&调研/attachments/MobileSam_compare.png",
     "人形机器人/文献阅读&调研/attachments/UAD.png",
@@ -216,12 +210,14 @@
     "人形机器人/文献阅读&调研/attachments/keypoint_generate.png",
     "人形机器人/文献阅读&调研/attachments/ReKep_pipline.png",
     "人形机器人/文献阅读&调研/attachments",
+    "理论学习/🤖RL论文.md",
     "基础知识/矩阵计算/矩阵分解.md",
     "理论学习/🌟🌟🌟RL学习.md",
     "基础知识/📓定理、算法推导与证明.md",
     "基础知识/编程.md",
     "工作总结/周报/5-3.md",
     "人形机器人/文献阅读&调研/Sequence-of-Constraints MPC：Reactive Timing-Optimal Control of Sequential Manipulation.md",
+    "人形机器人/源码阅读/🌟OCS2源码阅读.md",
     "未命名.canvas",
     "工作总结/周报",
     "工作总结",
@@ -230,10 +226,13 @@
     "Tricks/docker相关.md",
     "理论学习/RL/Lec4 Value Iteration.md",
     "理论学习/RL/Lec7 Temporal-Difference Learning.md",
+    "理论学习/轨迹规划方法.md",
     "理论学习/RL/Lec3 Bellman Optimality Equation.md",
     "理论学习/RL/Lec2 Bellman Equation.md",
     "理论学习/RL/Lec8 Value Function Approximation.md",
     "基础知识/Math",
-    "理论学习/RL/Lec1 Basic Concepts.md"
+    "理论学习/RL/Lec1 Basic Concepts.md",
+    "基础知识/矩阵计算/😼矩阵求导.md",
+    "理论学习/⛳动力学.md"
   ]
 }
