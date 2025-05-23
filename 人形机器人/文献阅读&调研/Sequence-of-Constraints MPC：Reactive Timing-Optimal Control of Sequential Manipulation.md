@@ -73,3 +73,159 @@ s.t. \xi(0)=x,\dot{\xi}(0)=\dot{x}, \\
 $$
 ## Sequence-of-Constraints MPC
 ![[attachments/secMPC_cycle.png]]
+
+
+
+下面我将详细给出WaypointMPC的完整数学表达式，包括优化变量、目标函数和约束条件。
+## 优化变量
+
+设机器人有 $n$ 个自由度，轨迹被离散为 $T+1$ 个时间点，则优化变量为：
+$$\mathbf{q} = \{q_0, q_1, \ldots, q_T\}$$
+其中 $q_t \in \mathbb{R}^n$ 表示时间点 $t$ 的关节角度向量。
+## 目标函数
+WaypointMPC的目标函数是多个子目标的加权和：
+$$J(\mathbf{q}) = \sum_{i=1}^{m} w_i \cdot J_i(\mathbf{q})$$
+其中 $w_i$ 是权重系数，$J_i$ 是各个子目标函数。主要的子目标函数包括：
+### 1. 任务目标
+
+#### 末端位置目标
+
+$$J_{\text{pos}}(\mathbf{q}) = \sum_{t \in \mathcal{T}{\text{pos}}} \| \text{FK}{\text{pos}}(q_t) - p_{\text{des}}(t) \|^2$$
+
+其中 $\text{FK}{\text{pos}}$ 是计算末端位置的正向运动学函数，$p{\text{des}}(t)$ 是时间 $t$ 的期望位置，$\mathcal{T}{\text{pos}}$ 是需要考虑位置约束的时间点集合。
+
+#### 末端姿态目标
+
+$$J_{\text{ori}}(\mathbf{q}) = \sum_{t \in \mathcal{T}{\text{ori}}} \| \text{FK}{\text{ori}}(q_t) - R_{\text{des}}(t) \|^2$$
+
+其中 $\text{FK}{\text{ori}}$ 是计算末端姿态的正向运动学函数，$R{\text{des}}(t)$ 是时间 $t$ 的期望姿态。
+
+### 2. 平滑性目标
+
+#### 加速度最小化
+
+$$J_{\text{acc}}(\mathbf{q}) = \sum_{t=0}^{T-2} \| q_{t+2} - 2q_{t+1} + q_t \|^2$$
+
+#### 速度最小化
+
+$$J_{\text{vel}}(\mathbf{q}) = \sum_{t=0}^{T-1} \| q_{t+1} - q_t \|^2$$
+
+### 3. 能量/效率目标
+
+$$J_{\text{energy}}(\mathbf{q}) = \sum_{t=0}^{T-1} \| \tau(q_t, q_{t+1}) \|^2$$
+
+其中 $\tau$ 是计算关节力矩的函数。
+
+### 4. 回归到安全位置的目标
+
+$$J_{\text{home}}(\mathbf{q}) = \sum_{t=0}^{T} \| q_t - q_{\text{home}} \|^2_W$$
+
+其中 $q_{\text{home}}$ 是安全位置，$W$ 是权重矩阵。
+
+## 约束条件
+
+### 1. 等式约束
+
+#### 初始位置约束
+
+$$q_0 = q_{\text{start}}$$
+
+#### 特定时间点的末端位置约束
+
+$$\text{FK}{\text{pos}}(q_t) = p{\text{des}}(t), \quad t \in \mathcal{T}{\text{eq}}$$
+
+#### 特定时间点的末端姿态约束
+
+$$\text{FK}{\text{ori}}(q_t) = R{\text{des}}(t), \quad t \in \mathcal{T}{\text{eq}}$$
+
+### 2. 不等式约束
+
+#### 关节限位约束
+
+$$q_{\min} \leq q_t \leq q_{\max}, \quad \forall t \in \{0, 1, \ldots, T\}$$
+
+#### 速度限制约束
+
+$$\| q_{t+1} - q_t \| \leq v_{\max} \cdot \Delta t, \quad \forall t \in \{0, 1, \ldots, T-1\}$$
+
+#### 加速度限制约束
+
+$$\| q_{t+2} - 2q_{t+1} + q_t \| \leq a_{\max} \cdot \Delta t^2, \quad \forall t \in \{0, 1, \ldots, T-2\}$$
+
+#### 避障约束
+
+$$d(q_t, \mathcal{O}) \geq d_{\min}, \quad \forall t \in \{0, 1, \ldots, T\}$$
+
+其中 $d(q_t, \mathcal{O})$ 是机器人在构型 $q_t$ 时与障碍物集合 $\mathcal{O}$ 之间的最小距离，$d_{\min}$ 是安全距离阈值。
+
+#### 自碰撞避免约束
+
+$$d_{\text{self}}(q_t) \geq d_{\text{self,min}}, \quad \forall t \in \{0, 1, \ldots, T\}$$
+
+其中 $d_{\text{self}}(q_t)$ 是机器人在构型 $q_t$ 时各部件之间的最小距离。
+
+## 完整优化问题
+
+综合上述目标函数和约束条件，WaypointMPC的完整优化问题可以表示为：
+
+$$
+
+\begin{aligned}
+
+\min_{\mathbf{q}} \quad & \sum_{i=1}^{m} w_i \cdot J_i(\mathbf{q}) \\
+
+\text{s.t.} \quad & q_0 = q_{\text{start}} \\
+
+& \text{FK}{\text{pos}}(q_t) = p{\text{des}}(t), \quad t \in \mathcal{T}{\text{eq}} \\
+
+& \text{FK}{\text{ori}}(q_t) = R{\text{des}}(t), \quad t \in \mathcal{T}{\text{eq}} \\
+
+& q_{\min} \leq q_t \leq q_{\max}, \quad \forall t \in \{0, 1, \ldots, T\} \\
+
+& \| q_{t+1} - q_t \| \leq v_{\max} \cdot \Delta t, \quad \forall t \in \{0, 1, \ldots, T-1\} \\
+
+& \| q_{t+2} - 2q_{t+1} + q_t \| \leq a_{\max} \cdot \Delta t^2, \quad \forall t \in \{0, 1, \ldots, T-2\} \\
+
+& d(q_t, \mathcal{O}) \geq d_{\min}, \quad \forall t \in \{0, 1, \ldots, T\} \\
+
+& d_{\text{self}}(q_t) \geq d_{\text{self,min}}, \quad \forall t \in \{0, 1, \ldots, T\}
+
+\end{aligned}
+
+$$
+
+## 实际实现中的处理
+
+在实际实现中，KOMO框架通常将等式约束和不等式约束转化为惩罚项，加入到目标函数中：
+
+$$J_{\text{total}}(\mathbf{q}) = \sum_{i=1}^{m} w_i \cdot J_i(\mathbf{q}) + \sum_{j=1}^{p} \lambda_j \cdot \phi_j(g_j(\mathbf{q})) + \sum_{k=1}^{q} \mu_k \cdot \psi_k(h_k(\mathbf{q}))$$
+
+其中：
+
+- $g_j(\mathbf{q})$ 是不等式约束函数
+
+- $h_k(\mathbf{q})$ 是等式约束函数
+
+- $\phi_j$ 和 $\psi_k$ 是惩罚函数
+
+- $\lambda_j$ 和 $\mu_k$ 是拉格朗日乘子或惩罚系数
+
+这种方法将约束优化问题转化为无约束优化问题，可以使用标准的非线性优化算法求解。
+
+## 可行性判断
+
+优化完成后，WaypointMPC通过以下条件判断解的可行性：
+
+$$
+
+\begin{aligned}
+
+\text{feasible} = \left( \sum_{i=1}^{m} w_i \cdot J_i(\mathbf{q}^) < \epsilon{\text{sos}} \right) \land \left( \max_j g_j(\mathbf{q}^) < \epsilon{\text{ineq}} \right) \land \left( \max_k |h_k(\mathbf{q}^)| < \epsilon{\text{eq}} \right)
+
+\end{aligned}
+
+$$
+
+其中 $\mathbf{q}^$ 是优化得到的解，$\epsilon{\text{sos}}$、$\epsilon_{\text{ineq}}$ 和 $\epsilon_{\text{eq}}$ 是相应的容差阈值。
+
+这个数学表达式完整地描述了WaypointMPC的优化问题，包括变量、目标函数、约束条件和可行性判断标准。
