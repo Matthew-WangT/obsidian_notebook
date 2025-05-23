@@ -48,7 +48,7 @@ DINOv2首先在场景中提出关键点，这些关键点（带有数字标签�
 能完成较为复杂的操作任务。
 - bilibili:
 <iframe src="https://player.bilibili.com/player.html?isOutside=true&aid=113083989166710&bvid=BV1UmpMepETy&cid=25620978670&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true" width="80%" height="300"></iframe>
-
+- youtube：
 ![](https://www.youtube.com/watch?v=2S8YhBdLdww)
 ## 细节实现
 ### 关键点生成
@@ -73,7 +73,7 @@ DINOv2特征提取时间: 165.70 ms (8.6%)
 	- SAM非常关键，其提供的物体性先验能保证生成的关键点在物体上而不是背景上.
 	- DINOv2产生的特征更清晰，可以更好地区分物体的关键区域.
 	- (事实上，无法保证关键点是可操作的)
-## 测试关键点生成pipeline
+#### 测试关键点生成pipeline
 - RGBD相机获取图像与三维点云映射
 ![[attachments/rgbd_3d.png]]
 - 使用SAM对RGB分割+使用openCV对SAM结果进行连通性分析
@@ -88,6 +88,7 @@ DINOv2特征提取时间: 165.70 ms (8.6%)
 追踪阶段（20Hz）：在全部相机中获取像素级特征（及其三维世界坐标），计算所有像素特征与参考特征之间的余弦相似度。每个关键点根据相似度排序，取前100个最佳匹配，然后通过统计学方法（中位数偏差）来提出异常值，最后使用一个窗口大小为10的均值滤波器。
 
 ### 子目标优化
+参考：[[Sequence-of-Constraints MPC：Reactive Timing-Optimal Control of Sequential Manipulation]]
 #### 决策变量
 单臂机器人的单个末端执行器姿态（位置和欧拉角）.
 #### 求解算法

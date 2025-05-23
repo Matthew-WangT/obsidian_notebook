@@ -39,7 +39,7 @@ $$
 三个决策变量：
 1. the timing:$t_{1:K}$
 2. 路径点：$x_{1:K}=\xi(t_{1}),\dots,\xi(t_{k})$
-3. the short receding horizon path$\xi:[0,H]\to X$, in fine time discretization.
+3. the short receding horizon path $\xi:[0,H]\to X$, in fine time discretization.
 对于每个变量，假设其他变量固定，定义一个子问题。每个周期仅对三个子问题迭代一次，但当在后续的 MPC 周期中最优解变得稳定时，我们得到一个联合且一致的解。然而，这个联合解仍然是完整问题的近似解，因为航点仅粗略地表示完整路径。
 ### The waypoints problem
 $$
@@ -71,4 +71,5 @@ s.t. \xi(0)=x,\dot{\xi}(0)=\dot{x}, \\
 \forall_{t\in [0,H]}:\bar{\phi}_{k(t)}(\xi(t))\leq 0
 \end{array}
 $$
--
+## Sequence-of-Constraints MPC
+![[attachments/secMPC_cycle.png]]
