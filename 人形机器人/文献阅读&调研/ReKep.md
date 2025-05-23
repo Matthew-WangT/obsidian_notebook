@@ -46,7 +46,10 @@ DINOv2首先在场景中提出关键点，这些关键点（带有数字标签�
 
 ## 效果
 能完成较为复杂的操作任务。
-- [视频](https://www.bilibili.com/video/BV1UmpMepETy/?vd_source=55ed9b6e76751bb0c93d46da418ac6fa)
+- bilibili:
+<iframe src="https://player.bilibili.com/player.html?isOutside=true&aid=113083989166710&bvid=BV1UmpMepETy&cid=25620978670&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true" width="80%" height="300"></iframe>
+
+![](https://www.youtube.com/watch?v=2S8YhBdLdww)
 ## 细节实现
 ### 关键点生成
 - 流程：
@@ -111,13 +114,14 @@ DINOv2特征提取时间: 165.70 ms (8.6%)
 ### UAD: Unsupervised Affordance Distillation for Generalization in Robotic Manipulation
 > 最佳论文奖入围
 
+![[attachments/teaser_placeholder.mp4]]
+
 ![[attachments/UAD.png]]
 
 使用3D物体的渲染图，对DINOv2提取的特征进行多视图融合和聚类，以获得物体的细粒度语义区域，然后将其输入VLM以提出相关任务和相应区域。然后，通过在冻结的DINOv2特征上训练语言条件 #FiLM 来提炼提取出的可供性。学习到的任务条件affordance模型为各种细粒度区域提供实际场景预测，这些区域可用作操作策略的观测空间.
 - 视频：https://unsup-affordance.github.io/
 
 >关于 #FiLM ：FiLM（Feature-wise Linear Modulation）是一种用于神经网络的技术，通常用于结合视觉和语言信息。它通过在特征层面上对神经网络的激活进行线性调制，来实现条件化的特征表示。在这里，FiLM 被用于在冻结的DINOv2特征之上进行语言条件化训练。这意味着，FiLM模块会根据语言输入（例如任务描述）来调整视觉特征的表示，从而使模型能够更好地理解和处理与特定任务相关的视觉信息。这种方法有助于在多模态任务中实现更好的性能，特别是在需要结合视觉和语言信息的场景中。
-
 ## 其他
 ### SAM v.s MobileSAM
 ![[attachments/MobileSam_compare.png]]

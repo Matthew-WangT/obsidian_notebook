@@ -7,6 +7,11 @@ aliases:
 finished: false
 creation: 2025-05-13 10:04
 ---
+# 效果
+- push with stick
+![](https://www.youtube.com/watch?v=K2nx6fk__Rg)
+- Pick-and-Place with the experimeter interfering
+![](https://www.youtube.com/watch?v=XsrvFeRJIhs)
 # 摘要
 提出了一种MPC方法，该方法专门用于稳健地执行单个约束序列，这对应于TAMP计划的一个离散决策序列。我们将整体控制问题分解为三个子问题（求解顺序航路点、它们的时序以及一个短推后边界路径），每个子问题都是一个非线性程序，在每个MPC周期中在线求解。
 
@@ -18,7 +23,7 @@ creation: 2025-05-13 10:04
 $$
 (\hat{\phi}_{1:K},\bar{\phi}_{1:K})
 $$
-该元组是一个K路径点约束函数$\hat{\phi}_k:X\to \mathbb{R}^{\hat{d}^k}$的序列，以及 K 运行约束函数$\bar{\phi}_k:X\times \mathbb{R}^n\to \mathbb{R}^{\bar{d}^k}$。每个约束函数$\phi$可能有不同的输出维度（约束数量），并假设是光滑可微分的。目标是找到一个轨迹$\xi$及其时间$t_{1:K},t\in R_{+}$，以最小化:
+该元组是一个K路径点约束函数$\hat{\phi}_k:X\to \mathbb{R}^{\hat{d}^k}$的序列，以及K运行约束函数$\bar{\phi}_k:X\times \mathbb{R}^n\to \mathbb{R}^{\bar{d}^k}$。每个约束函数$\phi$可能有不同的输出维度（约束数量），并假设是光滑可微分的。目标是找到一个轨迹$\xi$及其时间$t_{1:K},t\in R_{+}$，以最小化:
 $$
 \begin{array}{\ll}
 \min_{\xi,t_{1};\bar{\kappa}}\;t_{K}+\alpha\int_{0}^{t_{K}}c(\xi(t),\dot{\xi}(t),\ddot{\xi}(t))\;\;dt \\
@@ -58,3 +63,11 @@ $$
 最小化总时间$t_{K}$，但简化控制成本为平滑度$\ddot{\xi}(t)^{2}$，并将非线性约束替换为假设用于解决非线性约束的航点约束。
 控制成本为平方加速度，给定特定时间步长的边界条件，求解两个相邻waypoint之间的最优路径事实上是一个三次多项式。所以上述问题最优解为一个分段三次样条函数。
 ### The short receding horizon problem
+设$\xi^*$是基于先前waypoint解的时序解得到的立方样条。这个$\xi^*$包含了约束的ful-horizon信息。MPC问题表述为追踪这个路径：
+$$
+\begin{array}{ll}
+\min_{\xi}\; \int_{0}^H \, \alpha \ddot{\xi}(t)^{2}+\left\|\xi(t)-\xi^{*}(t)\right\|^{2}\!d t \\
+s.t. \xi(0)=x,\dot{\xi}(0)=\dot{x}, \\
+\forall_{t\in [0,H]}:\bar{\phi}_{k(t)}(\xi(t))\leq 0
+\end{array}
+$$
