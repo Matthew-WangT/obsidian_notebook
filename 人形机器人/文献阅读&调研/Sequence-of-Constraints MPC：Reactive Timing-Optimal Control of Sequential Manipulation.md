@@ -71,3 +71,4 @@ s.t. \xi(0)=x,\dot{\xi}(0)=\dot{x}, \\
 \forall_{t\in [0,H]}:\bar{\phi}_{k(t)}(\xi(t))\leq 0
 \end{array}
 $$
+-
