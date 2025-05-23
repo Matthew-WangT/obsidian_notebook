@@ -76,7 +76,8 @@ DINOv2特征提取时间: 165.70 ms (8.6%)
 #### 测试关键点生成pipeline
 - RGBD相机获取图像与三维点云映射
 ![[attachments/rgbd_3d.png]]
-- 使用SAM对RGB分割+使用openCV对SAM结果进行连通性分析
+- 使用SAM对RGB分割，但SAM的原始结果无法直接使用，因为不是实例分割
+- 一个可行的方案是使用openCV对SAM结果进行连通性分析
 ![[attachments/sam+connect.png]]
 - DINOv2生成特征->对特征进行双线性插值以将其上采样到原始图像大小
 ![[attachments/DINOv2_feature.png]]
