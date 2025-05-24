@@ -46,8 +46,6 @@ DINOv2首先在场景中提出关键点，这些关键点（带有数字标签�
 
 ## 效果
 能完成较为复杂的操作任务。
-- bilibili:
-<iframe src="https://player.bilibili.com/player.html?isOutside=true&aid=113083989166710&bvid=BV1UmpMepETy&cid=25620978670&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true" width="80%" height="300"></iframe>
 - youtube：
 ![](https://www.youtube.com/watch?v=2S8YhBdLdww)
 ## 细节实现
