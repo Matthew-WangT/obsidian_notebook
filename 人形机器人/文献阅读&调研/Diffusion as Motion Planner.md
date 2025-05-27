@@ -30,3 +30,4 @@ refer: https://kiwi-sherbet.github.io/PRESTO/
 ![[attachments/PRESTO.png]]
 
 使用先前数据中的关键配置来近似这些C-space，并根据此表示生成轨迹。使用运动规划损失训练的条件扩散模型提供了初始解决方案，随后通过轨迹优化对其进行了改进。
+![[attachments/presto_pipeline.png]]
