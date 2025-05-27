@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/文献阅读&调研/Diffusion as Motion Planner.md",
+                "file": "Tricks/docker相关.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Diffusion as Motion Planner"
+              "title": "docker相关"
             }
           },
           {
@@ -67,7 +67,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#FiLM",
+                "query": "gpu",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -88,7 +88,8 @@
               "title": "书签"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -156,13 +157,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/文献阅读&调研/Diffusion as Motion Planner.md",
+                "file": "Tricks/docker相关.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Diffusion as Motion Planner 的大纲"
+              "title": "docker相关 的大纲"
             }
           }
         ],
@@ -187,8 +188,8 @@
   },
   "active": "79e8a8e5c77051ca",
   "lastOpenFiles": [
-    "人形机器人/文献阅读&调研/attachments/presto_pipeline.png",
     "人形机器人/文献阅读&调研/Diffusion as Motion Planner.md",
+    "人形机器人/文献阅读&调研/attachments/presto_pipeline.png",
     "人形机器人/文献阅读&调研/attachments/PRESTO.png",
     "人形机器人/文献阅读&调研/Sequence-of-Constraints MPC：Reactive Timing-Optimal Control of Sequential Manipulation.md",
     "运动规划学习/Diffusion in planing.md",
