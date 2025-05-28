@@ -13,7 +13,7 @@ creation: 2025-05-27 14:11
 
 # paper
 ## Motion Planning Diffusion: Learning and Planning of Robot Motions with Diffusion Models
-ref: 
+ref: https://arxiv.org/abs/2308.01557
 ### Abstract
 提出了一种基于扩散模型的机器人运动规划方法，旨在通过学习轨迹分布的先验信息来加速运动规划优化。该方法利用扩散模型的逆去噪过程，直接从条件于任务目标的后验轨迹分布中采样，从而生成符合任务需求的运动轨迹。
 
