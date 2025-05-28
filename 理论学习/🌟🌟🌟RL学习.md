@@ -17,3 +17,6 @@ creation: 2025-04-07 10:39
 [[RL/Lec6 Stochastic Approximation and Stochastic Gradient Descent|Lec6 Stochastic Approximation and Stochastic Gradient Descent]]
 [[RL/Lec7 Temporal-Difference Learning|Lec7 Temporal-Difference Learning]]
 [[RL/Lec8 Value Function Approximation|Lec8 Value Function Approximation]]
+
+# Practice
+[[../人形机器人/源码阅读/Kuavo-RL学习|Kuavo-RL学习]]

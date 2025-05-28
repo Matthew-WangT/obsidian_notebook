@@ -4,7 +4,7 @@ tags:
 doc_type: 
 aliases: 
 finished: false
-creation: 2025-03-21 09:52
+creation: 2025-04-07 10:39
 ---
 # Revisiting Reward Design and Evaluation for Robust Humanoid Standing and Walking
 ## 1.概要
