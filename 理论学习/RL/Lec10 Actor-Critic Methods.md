@@ -28,3 +28,15 @@ $$
 ![[attachments/QAC.png]]
 
 # A2C
+优势函数：
+$$
+\delta_{\pi}(S,A)\doteq q_{\pi}(S,A)-v_{\pi}(S)
+$$
+随机梯度上升：
+$$
+\theta_{t+1}=\theta_{t}+\alpha \nabla_{\theta}\ln \pi(a_{t}|s_{t},\theta_{t})\delta_{t}(s_{t},a_{t})
+$$
+其中：
+$$
+q_{t}(s_{t},a_{t})-v_{t}(s_{t})\approx r_{t+1}+\gamma v_{t}(s_{t+1})-v_{t}()
+$$

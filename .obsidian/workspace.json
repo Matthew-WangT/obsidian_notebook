@@ -173,15 +173,19 @@
   },
   "active": "79e8a8e5c77051ca",
   "lastOpenFiles": [
-    "理论学习/RL/attachments/QAC.png",
+    "理论学习/RL/Lec8 Value Function Approximation.md",
+    "理论学习/RL/Lec7 Temporal-Difference Learning.md",
+    "理论学习/RL/Lec6 Stochastic Approximation and Stochastic Gradient Descent.md",
+    "理论学习/RL/Lec5 Monte Carlo Learning.md",
+    "理论学习/RL/Lec4 Value Iteration.md",
+    "理论学习/RL/Lec3 Bellman Optimality Equation.md",
+    "理论学习/RL/Lec2 Bellman Equation.md",
     "理论学习/RL/Lec10 Actor-Critic Methods.md",
+    "理论学习/RL/attachments/QAC.png",
     "理论学习/RL/attachments",
     "理论学习/🌟🌟🌟RL学习.md",
     "理论学习/🤖RL论文.md",
     "人形机器人/源码阅读/Kuavo-RL学习.md",
-    "理论学习/RL/Lec8 Value Function Approximation.md",
-    "理论学习/RL/Lec7 Temporal-Difference Learning.md",
-    "理论学习/RL/Lec6 Stochastic Approximation and Stochastic Gradient Descent.md",
     "理论学习/RL/Lec1 Basic Concepts.md",
     "人形机器人/文献阅读&调研/Diffusion as Motion Planner.md",
     "人形机器人/文献阅读&调研/attachments/presto_pipeline.png",
@@ -211,9 +215,6 @@
     "工作总结/周报",
     "工作总结",
     "Tricks/linux&ROS.md",
-    "人形机器人/文献阅读&调研/未命名 1.md",
-    "理论学习/RL/Lec4 Value Iteration.md",
-    "理论学习/轨迹规划方法.md",
     "基础知识/Math"
   ]
 }
