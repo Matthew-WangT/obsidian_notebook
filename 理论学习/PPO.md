@@ -9,3 +9,13 @@ Proximal Policy Optimization （PPO） 的理念是，我们希望通过限制�
 Reinforce中优化目标是：
 ![[attachments/policyObjectFunction.png]]
 这个想法是，通过在这个函数上采取梯度上升步骤（相当于对这个函数的负数进行梯度下降），我们将**推动我们的代理采取导致更高奖励的行动，并避免有害的行动。**
+
+## Clipped Surrogate
+使用Clipped Surrogate函数将策略更新限制在一个小范围内：
+$$
+L^{CLIP}(\theta)=\hat{\mathbb{E}}_{t}[min(r_{t}(\theta)\hat{A}_{t}, clip(r_{t}(\theta),1-\epsilon,1+\epsilon))\hat{A}_t]
+$$
+其中：
+$$
+r_{t}(\theta)=\frac{\pi_{\theta}(a_{t}|s_{t})}{\pi_{\theta_{old}}(a_t|s_{t})}
+$$
