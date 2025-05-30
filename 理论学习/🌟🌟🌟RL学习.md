@@ -19,5 +19,6 @@ creation: 2025-04-07 10:39
 [[RL/Lec8 Value Function Approximation|Lec8 Value Function Approximation]]
 
 [[RL/Lec10 Actor-Critic Methods|Lec10 Actor-Critic Methods]]
+[[PPO]]
 # Practice
 [[../人形机器人/源码阅读/Kuavo-RL学习|Kuavo-RL学习]]
