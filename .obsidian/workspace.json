@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/项目管理/学习规划.md",
+                "file": "理论学习/RL/Lec10 Actor-Critic Methods.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "学习规划"
+              "title": "Lec10 Actor-Critic Methods"
             }
           }
         ]
@@ -142,13 +142,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/项目管理/学习规划.md",
+                "file": "理论学习/RL/Lec10 Actor-Critic Methods.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "学习规划 的大纲"
+              "title": "Lec10 Actor-Critic Methods 的大纲"
             }
           }
         ],
@@ -173,11 +173,11 @@
   },
   "active": "79e8a8e5c77051ca",
   "lastOpenFiles": [
+    "人形机器人/项目管理/学习规划.md",
     "理论学习/PPO.md",
     "理论学习/🌟🌟🌟RL学习.md",
     "人形机器人/源码阅读/Kuavo-RL学习.md",
     "理论学习/🤖RL论文.md",
-    "人形机器人/项目管理/学习规划.md",
     "人形机器人/项目管理/上半年规划.md",
     "理论学习/attachments/policyObjectFunction.png",
     "理论学习/RL/Lec10 Actor-Critic Methods.md",
