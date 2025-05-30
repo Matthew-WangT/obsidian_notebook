@@ -19,3 +19,8 @@ $$
 $$
 r_{t}(\theta)=\frac{\pi_{\theta}(a_{t}|s_{t})}{\pi_{\theta_{old}}(a_t|s_{t})}
 $$
+
+改动：
+- 红旗搬箱子分支合入3处修改
+- 学习RL
+- 
