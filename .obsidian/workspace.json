@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "理论学习/RL/Lec10 Actor-Critic Methods.md",
+                "file": "人形机器人/工具/ROS2底层控制器.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Lec10 Actor-Critic Methods"
+              "title": "ROS2底层控制器"
             }
           }
         ]
@@ -53,7 +53,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "gpu",
+                "query": "fishros",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -142,13 +142,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "理论学习/RL/Lec10 Actor-Critic Methods.md",
+                "file": "人形机器人/工具/ROS2底层控制器.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Lec10 Actor-Critic Methods 的大纲"
+              "title": "ROS2底层控制器 的大纲"
             }
           }
         ],
@@ -166,16 +166,17 @@
       "daily-notes:打开/创建今天的日记": false,
       "templates:插入模板": false,
       "command-palette:打开命令面板": false,
-      "obsidian-git:Open Git source control": false,
-      "obsidian-excalidraw-plugin:新建绘图文件": false,
-      "templater-obsidian:Templater": false
+      "obsidian-git:Open Git source control": false
     }
   },
   "active": "79e8a8e5c77051ca",
   "lastOpenFiles": [
-    "人形机器人/项目管理/学习规划.md",
-    "理论学习/PPO.md",
     "理论学习/🌟🌟🌟RL学习.md",
+    "人形机器人/项目管理/学习规划.md",
+    "人形机器人/工具/ROS2底层控制器.md",
+    "Tricks/Some Scripts.md",
+    "Tricks/linux&ROS.md",
+    "理论学习/PPO.md",
     "人形机器人/源码阅读/Kuavo-RL学习.md",
     "理论学习/🤖RL论文.md",
     "人形机器人/项目管理/上半年规划.md",
@@ -207,11 +208,9 @@
     "人形机器人/文献阅读&调研/attachments/secMPC_cycle.png",
     "人形机器人/文献阅读&调研/机器人结构.md",
     "基础知识/矩阵计算/矩阵分解.md",
-    "人形机器人/文献阅读&调研/ocs2_Crocoddyl原理调研.md",
     "人形机器人/文献阅读&调研/attachments/teaser_placeholder.mp4",
     "人形机器人/文献阅读&调研/attachments/DINOv2_feature.png",
     "人形机器人/文献阅读&调研/attachments",
-    "基础知识/📓定理、算法推导与证明.md",
     "工作总结/周报",
     "工作总结",
     "基础知识/Math"
