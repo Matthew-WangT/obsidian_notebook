@@ -4,14 +4,20 @@
 3. 应存在debug模式，自检模式，从单个硬件，整个硬件组成部分到完整机器人不同层级的测试。
 4. 应记录计算单元的硬件物理信息，包括cpu频率，温度，硬件占用
 5. 尽可能复用现有ros2方案，如ros2-control[^1]
-6. 支持配置控制模式
+6. 支持配置控制模式：
+7. 增加延时测试：放在硬件抽象层，做校验，比如IMU
 
 ## 其余考虑事项：
 1. 实时内核（应做检测）
 2. arm架构（cpu耗电，成本）
-3. CI/CD设计
-4. 硬件在环
-5. 共享内存机制
+3. CI/CD设计：静态分析->code review->编译->单元测试->压力测试（how？）
+4. 硬件在环：各个电机单独接入做长时间的硬件测试；
+5. 共享内存机制：操作系统来完成的共享内存。
+6. 录ros包（包含ros话题）隔核：分布式录制、实时传、视频录制与机器人时间戳对齐
+7. 时间同步：linux之间
+8. 群控：分布式通信方式、如何协调各个机器人之间不要发生控制
+	1. 机器人的单步耗时是理论上稳定的
+	2. 群体的观测：外部对各个机器人的观测
 
 # 设计思路
 ## 整体框架
@@ -180,6 +186,7 @@ graph LR
 ![[attachments/ros2_control_graph.png]]
 ![[attachments/ros2_control_vs_1.png]]
 ![[attachments/how_to_use_ros2_control.png]]
+![[attachments/HW_err_handling.png]]
 ## 参考
 
 [^1]: https://control.ros.org/master/_downloads/0b00f75da64653f9afcc75e6668c11fd/2022-10_ROSCon2022_A_practitioners_guide_to_ros2_control.pdf

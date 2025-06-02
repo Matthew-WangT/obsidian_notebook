@@ -157,7 +157,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -172,9 +173,10 @@
   },
   "active": "79e8a8e5c77051ca",
   "lastOpenFiles": [
+    "人形机器人/工具/attachments/HW_err_handling.png",
+    "人形机器人/工具/ROS2底层控制器.md",
     "人形机器人/工具/attachments/ros2_control_vs_1.png",
     "人形机器人/工具/attachments/ros2_control_graph.png",
-    "人形机器人/工具/ROS2底层控制器.md",
     "人形机器人/工具/attachments/how_to_use_ros2_control.png",
     "人形机器人/工具/attachments",
     "理论学习/🌟🌟🌟RL学习.md",
@@ -202,9 +204,7 @@
     "人形机器人/文献阅读&调研/attachments/keypoint_generate.png",
     "人形机器人/文献阅读&调研/attachments/IKER_PIPELINE.png",
     "人形机器人/文献阅读&调研/attachments/keypoint_extract_result.png",
-    "人形机器人/文献阅读&调研/attachments/MobileSam_compare.png",
     "Tricks/docker相关.md",
-    "人形机器人/文献阅读&调研/attachments/PRESTO.png",
     "人形机器人/文献阅读&调研/Sequence-of-Constraints MPC：Reactive Timing-Optimal Control of Sequential Manipulation.md",
     "运动规划学习/Diffusion in planing.md",
     "未命名.canvas",
