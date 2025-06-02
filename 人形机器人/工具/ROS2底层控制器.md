@@ -9,12 +9,162 @@
 ## 其余考虑事项：
 1. 实时内核（应做检测）
 2. arm架构（cpu耗电，成本）
-3. CI设计
+3. CI/CD设计
 4. 硬件在环
 5. 共享内存机制
 
 # 设计思路
+## 整体框架
+```mermaid
+graph TD
+    A[ROS2 Interface Layer] --> B[Control Layer]
+    B --> C[Hardware Abstraction Layer]
+    C --> D[Protocol Drivers]
+    D --> E[Physical Hardware]
+    
+    subgraph HAL[Hardware Abstraction Layer]
+        C --> C1[Device Interfaces]
+        C --> C2[Hardware Profiles]
+        C --> C3[Protocol Adapters]
+    end
+    
+    subgraph Monitoring
+        M[System Monitor Node] --> C
+        M --> O[OS Metrics]
+    end
+    
+    subgraph Debugging
+        DB[Debug/Test Node]
+    end
+```
+## 详细设计
 
+### 1. ROS2接口层 (ROS2 Interface Layer)
+
+- ​**控制器管理器**​：集成`ros2_control`框架的`controller_manager`
+- ​**控制接口**​：
+    - `Command Interfaces`：位置、速度、扭矩、电流控制
+    - `State Interfaces`：位置、速度、扭矩反馈、温度读数
+- ​**话题与服务**​：
+    - 订阅控制命令 (`/joint_trajectory`, `/cmd_vel`等)
+    - 发布传感器数据 (`/joint_states`, `/sensor_data`等)
+    - 提供动态重配置服务 (`/controller_manager/load_controller`等)
+
+### 2. 控制层 (Control Layer)
+- ​**控制器插件**​：
+    - `JointTrajectoryController`：轨迹跟踪
+    - `VelocityController`：速度控制
+    - `EffortController`：力矩控制
+- ​**模式管理**​：
+    - 位置/速度/力混合控制
+    - 安全状态机：正常运行、暂停、急停
+- ​**外部控制接口**​：通过`hardware_interface::SystemInterface`连接硬件抽象层
+
+### 3. 硬件抽象层 (Hardware Abstraction Layer)
+
+​**核心组件**​：
+```cpp
+class HardwareInterface {
+public:
+    virtual void init(const HardwareConfig& config) = 0;
+    virtual bool read(std::vector<DeviceState>& states) = 0;
+    virtual bool write(const std::vector<DeviceCommand>& commands) = 0;
+    virtual void shutdown() = 0;
+};
+```
+
+​**功能模块**​：
+1. ​**设备工厂模式**​
+    - 支持多种设备类型：电机(刷式/无刷)、编码器、IMU、力传感器等
+    - 配置文件驱动：
+```yaml
+        devices:
+          motor1:
+            type: maxon_ec_flat
+            protocol: canopen
+            node_id: 1
+            mode: position
+          encoder1:
+            type: ams_as5048
+            protocol: spi
+            bus: 0
+            chip_select: 0
+```
+
+2. ​**协议适配器**​
+    - 统一接口：`can_bus::CanDriver`, `uart::SerialDriver`, `ethercat::EcatMaster`
+    - 协议实现：
+        - CANOpen (DS402)
+        - Modbus-RTU
+        - EtherCAT
+        - SPI/I2C总线设备
+    - 动态加载：通过插件架构加载特定协议库
+3. ​**硬件配置文件**​
+    - YAML格式的机器人硬件描述
+    - 复用URDF描述的关节/传感器关系
+    - 预定义机器人硬件配置模板
+### 4. 调试与自检系统
+- ​**分层测试框架**​：
+    1. 单元测试：单个硬件设备通信
+    2. 子系统测试：执行器+传感器组合
+    3. 整机测试：完整功能验证
+- ​**调试模式**​：
+    - 原始数据直通：绕过控制器输出原始指令
+    - 仿真模式：使用虚拟硬件接口
+    - 诊断话题：`/diagnostics` (包含设备状态、错误代码)
+- ​**自检服务**​：
+```bash
+ros2 service call /hardware/self_test hardware_msgs/srv/SelfTest
+```
+### 5. 系统监控模块
+- ​**资源监控节点**​：
+    - 使用`libgtop`或`/proc`文件系统采集：
+        - CPU使用率、频率缩放状态
+        - 内存占用
+        - 各CPU核心温度
+        - 磁盘I/O
+    - 发布到`/system_monitor`话题
+- ​**实时性监控**​：
+    - 使用`rt-tests`工具包检测内核实时性
+    - 报告最坏情况延迟
+- ​**电源管理**​：监控电池状态，动态调整CPU频率
+
+### 6. 实时性保障
+- ​**内核配置**​：
+    ```bash
+    # 检查实时性
+    ros2 param set /controller_manager use_rt_thread true
+    ./cyclictest -t -n -p 99
+    ```
+    
+- ​**线程管理**​：
+    - 控制循环使用实时线程 (SCHED_FIFO)
+    - CAN/EtherCAT使用独立高优先级线程
+    - 使用ROS2 Real-Time Executor
+
+### 7. 硬件在环(HIL)支持
+- ​**仿真接口**​：
+    ```cpp
+    class SimulatedHardware : public HardwareInterface {
+      // 实现与Gazebo或其他仿真器对接
+    };
+    ```
+    
+- ​**协议模拟**​：
+    - CAN分析仪虚拟接口 (PCAN-View等)
+    - Modbus模拟器
+- ​**测试自动化**​：
+    - ROS2 launch文件集成测试
+    - CI流水线中的HIL测试流程
+
+### 8. 跨平台支持
+- ​**ARM优化**​：
+    - NEON指令集加速控制算法
+    - 电源感知调度策略
+    - 针对Jetson/RPi优化的构建标志
+- ​**二进制分发**​：
+    - 使用cross-compile生成ARMv7/v8二进制
+    - 容器化部署：ARM Docker镜像
 ## CI/CD
 ```mermaid
 graph LR
@@ -27,6 +177,8 @@ graph LR
     G --> H[OTA更新]
 ```
 ## ros2_control
+![[attachments/ros2_control_graph.png]]
+![[attachments/ros2_control_vs_1.png]]
 ![[attachments/how_to_use_ros2_control.png]]
 ## 参考
 

@@ -78,7 +78,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "fa8efaeb2480ccca",
@@ -171,8 +172,10 @@
   },
   "active": "79e8a8e5c77051ca",
   "lastOpenFiles": [
-    "人形机器人/工具/attachments/how_to_use_ros2_control.png",
+    "人形机器人/工具/attachments/ros2_control_vs_1.png",
+    "人形机器人/工具/attachments/ros2_control_graph.png",
     "人形机器人/工具/ROS2底层控制器.md",
+    "人形机器人/工具/attachments/how_to_use_ros2_control.png",
     "人形机器人/工具/attachments",
     "理论学习/🌟🌟🌟RL学习.md",
     "人形机器人/项目管理/学习规划.md",
@@ -207,7 +210,6 @@
     "未命名.canvas",
     "人形机器人/文献阅读&调研/ReKep.md",
     "理论学习/Diffusion.md",
-    "人形机器人/文献阅读&调研/attachments/secMPC_cycle.png",
     "人形机器人/文献阅读&调研/机器人结构.md",
     "人形机器人/文献阅读&调研/attachments/teaser_placeholder.mp4",
     "人形机器人/文献阅读&调研/attachments",
