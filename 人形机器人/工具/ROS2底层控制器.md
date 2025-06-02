@@ -26,7 +26,8 @@ graph LR
     F --> G[生成部署包]
     G --> H[OTA更新]
 ```
-
+## ros2_control
+![[attachments/how_to_use_ros2_control.png]]
 ## 参考
 
 [^1]: https://control.ros.org/master/_downloads/0b00f75da64653f9afcc75e6668c11fd/2022-10_ROSCon2022_A_practitioners_guide_to_ros2_control.pdf
