@@ -40,3 +40,4 @@ $$
 $$
 q_{t}(s_{t},a_{t})-v_{t}(s_{t})\approx r_{t+1}+\gamma v_{t}(s_{t+1})-v_{t}(s_{t})
 $$
+事实上，这就是 #GAE
