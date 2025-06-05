@@ -20,5 +20,8 @@ creation: 2025-04-07 10:39
 
 [[RL/Lec10 Actor-Critic Methods|Lec10 Actor-Critic Methods]]
 [[PPO]]
+# Blog
+LSTM： https://colah.github.io/posts/2015-08-Understanding-LSTMs/
+
 # Practice
 [[../人形机器人/源码阅读/Kuavo-RL学习|Kuavo-RL学习]]
