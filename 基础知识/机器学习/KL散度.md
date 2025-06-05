@@ -41,11 +41,13 @@ $$
 KL(q,p)=\sum_{x}q(x)\log \frac{q(x)}{p(x)}=E_{X \sim q}\left[ \log \frac{q(x)}{p(x)} \right]
 $$
 # 近似KL散度
-http://joschu.net/blog/kl-approx.html
-将$KL(q,p)$近似为:
-- $\frac{1}{2}(\log q(x)-\log p(x))^2=\frac{1}{2}\left( \log \frac{1(x)}{p(x)} \right)^2=-\frac{1}{2}(\log r)^2$, where $r=\frac{p(x)}{q(x)}$.
+
+将$KL(q,p)$近似为[^2]:
+- $\frac{1}{2}(\log p(x)-\log q(x))^2=\frac{1}{2}\left( \log \frac{p(x)}{q(x)} \right)^2=\frac{1}{2}(\log r)^2$, where $r=\frac{p(x)}{q(x)}$.
 - $(r-1)-\log r$.
 
 
 [^1]: 一篇文章讲清楚交叉熵和KL散度 - 康斯坦丁的文章 - 知乎
 https://zhuanlan.zhihu.com/p/573385147
+
+[^2]: http://joschu.net/blog/kl-approx.html
