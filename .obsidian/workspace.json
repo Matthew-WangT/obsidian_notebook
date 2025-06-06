@@ -67,7 +67,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#GAE",
+                "query": "rbf",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -187,12 +187,13 @@
   },
   "active": "79e8a8e5c77051ca",
   "lastOpenFiles": [
-    "理论学习/🌟🌟🌟RL学习.md",
+    "理论学习/RL/Lec10 Actor-Critic Methods.md",
+    "人形机器人/仿真&调试/RBF box约束分析.md",
     "人形机器人/项目管理/⭐学习规划.md",
+    "理论学习/🌟🌟🌟RL学习.md",
     "基础知识/机器学习/KL散度.md",
     "理论学习/PPO.md",
     "理论学习/RL/Lec3 Bellman Optimality Equation.md",
-    "理论学习/RL/Lec10 Actor-Critic Methods.md",
     "理论学习/RL/Lec8 Value Function Approximation.md",
     "理论学习/RL/Lec7 Temporal-Difference Learning.md",
     "理论学习/RL/Lec4 Value Iteration.md",
@@ -225,7 +226,6 @@
     "人形机器人/文献阅读&调研/attachments/keypoint_extract_result.png",
     "Tricks/docker相关.md",
     "人形机器人/文献阅读&调研/Sequence-of-Constraints MPC：Reactive Timing-Optimal Control of Sequential Manipulation.md",
-    "运动规划学习/Diffusion in planing.md",
     "未命名.canvas",
     "人形机器人/文献阅读&调研/attachments/teaser_placeholder.mp4",
     "人形机器人/文献阅读&调研/attachments",
