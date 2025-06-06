@@ -66,7 +66,7 @@ $$
 - 都可以使用RM算法求解
 - 事实上，TD算法也会有类似的表达式
 # TD learning of state value
-TD算法在数学上是在求解给定策略$\pi$下的贝尔曼公式。
+#TD 算法在数学上是在求解给定策略$\pi$下的贝尔曼公式。
 贝尔曼公式的新表达：
 $\pi$的状态值定义为：
 $$
@@ -110,7 +110,7 @@ where $v_{k}(s)$ is the estimate of $v_{\pi}(s)$ at the $k$-th step. $r_{k}$ and
 - 把$\{s,r,s'\}$转换为$\{s_{t},r_{t+1},s_{t+1}\}$，这样就能实现在一个episode里进行序列采样。
 - 另一个调整是$v_{\pi}(s')$替换为该值的估计，因为我们无法事先知道他的值.
 # TD learning of action value: Sarsa
-- TD只能估计状态值
+- #TD 只能估计状态值
 - Sarsa能够估计action value
 目标：估计给定策略$\pi$下的action value.
 假设我们有一些经验$\{(s_{t},a_{t},r_{t+1},s_{t+1},a_{t+1})\}_{t}$.

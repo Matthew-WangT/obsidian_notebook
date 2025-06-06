@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "理论学习/RL/Lec7 Temporal-Difference Learning.md",
+                "file": "人形机器人/项目管理/⭐学习规划.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Lec7 Temporal-Difference Learning"
+              "title": "⭐学习规划"
             }
           }
         ],
@@ -157,13 +157,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "理论学习/RL/Lec7 Temporal-Difference Learning.md",
+                "file": "人形机器人/项目管理/⭐学习规划.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Lec7 Temporal-Difference Learning 的大纲"
+              "title": "⭐学习规划 的大纲"
             }
           }
         ],
@@ -188,13 +188,18 @@
   },
   "active": "e9a481e689743c1b",
   "lastOpenFiles": [
-    "理论学习/RL/Lec3 Bellman Optimality Equation.md",
-    "理论学习/RL/Lec2 Bellman Equation.md",
-    "理论学习/RL/Lec10 Actor-Critic Methods.md",
+    "理论学习/PPO.md",
     "人形机器人/项目管理/⭐学习规划.md",
+    "理论学习/RL/Lec3 Bellman Optimality Equation.md",
+    "理论学习/RL/Lec10 Actor-Critic Methods.md",
+    "理论学习/RL/Lec8 Value Function Approximation.md",
+    "理论学习/RL/Lec7 Temporal-Difference Learning.md",
+    "理论学习/RL/Lec4 Value Iteration.md",
+    "理论学习/RL/Lec5 Monte Carlo Learning.md",
+    "理论学习/RL/Lec6 Stochastic Approximation and Stochastic Gradient Descent.md",
+    "理论学习/RL/Lec2 Bellman Equation.md",
     "工作总结/周报/RL组会.md",
     "理论学习/🌟🌟🌟RL学习.md",
-    "理论学习/PPO.md",
     "基础知识/机器学习/KL散度.md",
     "基础知识/机器学习",
     "工具技能学习/PyTorch.md",
@@ -211,11 +216,6 @@
     "人形机器人/源码阅读/Kuavo-RL学习.md",
     "人形机器人/项目管理/上半年规划.md",
     "理论学习/attachments/policyObjectFunction.png",
-    "理论学习/RL/Lec8 Value Function Approximation.md",
-    "理论学习/RL/Lec7 Temporal-Difference Learning.md",
-    "理论学习/RL/Lec6 Stochastic Approximation and Stochastic Gradient Descent.md",
-    "理论学习/RL/Lec5 Monte Carlo Learning.md",
-    "理论学习/RL/Lec4 Value Iteration.md",
     "理论学习/RL/attachments/QAC.png",
     "理论学习/RL/attachments",
     "理论学习/RL/Lec1 Basic Concepts.md",
