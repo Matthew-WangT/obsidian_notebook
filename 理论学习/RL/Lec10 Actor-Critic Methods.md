@@ -24,7 +24,7 @@ $$
 > 这个算法实际上就是actor，因为它在更新策略。其中$q_{t}(s_{t},a_{t})$是critic.
 
 - 如果$q_{t}$是通过蒙特卡洛方法得到的，那么这个算法就是REINFORCE
-- 如果$q_{t}$是通过TD方法得到的，那么这个算法就是actor-critic
+- 如果$q_{t}$是通过 #TD 方法得到的，那么这个算法就是actor-critic
 ![[attachments/QAC.png]]
 
 # A2C
