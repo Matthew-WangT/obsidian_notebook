@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "理论学习/🌟🌟🌟RL学习.md",
+                "file": "人形机器人/项目管理/⭐学习规划.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "🌟🌟🌟RL学习"
+              "title": "⭐学习规划"
             }
           },
           {
@@ -27,16 +27,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/项目管理/⭐学习规划.md",
+                "file": "基础知识/机器学习/KL散度.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "⭐学习规划"
+              "title": "KL散度"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -186,10 +185,12 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "e9a481e689743c1b",
+  "active": "79e8a8e5c77051ca",
   "lastOpenFiles": [
-    "理论学习/PPO.md",
+    "理论学习/🌟🌟🌟RL学习.md",
     "人形机器人/项目管理/⭐学习规划.md",
+    "基础知识/机器学习/KL散度.md",
+    "理论学习/PPO.md",
     "理论学习/RL/Lec3 Bellman Optimality Equation.md",
     "理论学习/RL/Lec10 Actor-Critic Methods.md",
     "理论学习/RL/Lec8 Value Function Approximation.md",
@@ -199,8 +200,6 @@
     "理论学习/RL/Lec6 Stochastic Approximation and Stochastic Gradient Descent.md",
     "理论学习/RL/Lec2 Bellman Equation.md",
     "工作总结/周报/RL组会.md",
-    "理论学习/🌟🌟🌟RL学习.md",
-    "基础知识/机器学习/KL散度.md",
     "基础知识/机器学习",
     "工具技能学习/PyTorch.md",
     "理论学习/🤖RL论文.md",
