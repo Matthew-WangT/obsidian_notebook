@@ -53,7 +53,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "fishr",
+                "query": "fishros",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -171,10 +171,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "c32bcaab558d452d",
+  "active": "9a286b78d875958e",
   "lastOpenFiles": [
-    "工作总结/周报/RL组会.md",
+    "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
     "Tricks/Some Scripts.md",
+    "工作总结/周报/RL组会.md",
     "基础知识/机器学习/KL散度.md",
     "工作总结/周报/5-3.md",
     "人形机器人/项目管理/⭐学习规划.md",
@@ -207,7 +208,6 @@
     "理论学习/RL/attachments/QAC.png",
     "理论学习/RL/attachments",
     "理论学习/RL/Lec1 Basic Concepts.md",
-    "人形机器人/文献阅读&调研/Diffusion as Motion Planner.md",
     "人形机器人/文献阅读&调研/attachments/presto_pipeline.png",
     "人形机器人/文献阅读&调研/attachments/keypoint_generate.png",
     "人形机器人/文献阅读&调研/attachments/IKER_PIPELINE.png",
