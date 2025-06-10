@@ -210,3 +210,51 @@ export CXX="ccache g++"
 }
 ```
 
+# Docker容器脚本
+```bash
+#!/bin/zsh
+xhost +
+
+CONTAINER_NAME="kuavo_container"
+IMAGE_NAME="kuavo_mpc_wbc_img:0.5.3"
+
+if [[ $(docker ps -aq -f name=${CONTAINER_NAME}) ]]; then
+    echo "Container '${CONTAINER_NAME}' is already running."
+    if [[ $(docker ps -aq -f status=exited -f name=${CONTAINER_NAME}) ]]; then
+        echo "Restarting exited container '$CONTAINER_NAME' ..."
+        docker start $CONTAINER_NAME
+    fi
+    echo "Exec into container '$CONTAINER_NAME' ..."
+    docker exec -it $CONTAINER_NAME zsh
+else
+    docker run -it --rm --net host --gpus all \
+    --name ${CONTAINER_NAME} \
+    --privileged \
+	-v /dev:/dev \
+	-v /${HOME}/kuavo_ws/src/kuavo_ros1_workspace:/root/mc_ws \
+    -v /${HOME}/kuavo_ws/src/kuavo-RL:/root/rl \
+    -v /${HOME}/backup:/root/backup \
+    -v /${HOME}/kuavo_ws/src/kuavo:/root/mc_ws/src/kuavo \
+    -v /${HOME}/kuavo_ws/src/kuavo-ros-control:/root/kuavo_ws \
+    -v "${HOME}/.config/lejuconfig:/root/.config/lejuconfig" \
+    -v "${HOME}/.oh-my-zsh:/root/.oh-my-zsh" \
+    -v "${HOME}/.zsh_history:/root/.zsh_history" \
+    -v "${HOME}/.ssh:/root/.ssh" \
+	-v "${HOME}/.ocs2_dynamic_mopdels/tmp:/tmp/ocs2" \
+	-v "${HOME}/.ocs2_dynamic_mopdels/var:/var/ocs2" \
+    -v /${HOME}/log:/root/log \
+    -v /${HOME}/ml:/root/ml \
+    -v /${HOME}/.gitconfig:/root/.gitconfig \
+    -v /${HOME}/catkin_ws:/root/catkin_ws \
+    -v /opt/Groot2:/opt/Groot2 \
+    -v /opt/isaac-sim:/root/.local/share/ov/pkg/isaac-sim-4.5.0 \
+    -v /etc/localtime:/etc/localtime:ro \
+    --group-add=dialout \
+    --ulimit rtprio=99 \
+    --cap-add=sys_nice \
+    -e DISPLAY=$DISPLAY \
+    --volume="/tmp/.X11-unix:/tmp/.X11-unix:rw" \
+    ${IMAGE_NAME}  \
+    /bin/zsh
+fi
+```
