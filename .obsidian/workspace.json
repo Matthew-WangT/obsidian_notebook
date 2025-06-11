@@ -33,8 +33,7 @@
               "title": "Editor _ Mermaid Chart-2025-06-11-140112"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -155,13 +154,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/功能开发/attachments/Editor _ Mermaid Chart-2025-06-11-140112.svg",
+                "file": "人形机器人/功能开发/强化学习机器人控制系统 - 完整设计文档.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Editor _ Mermaid Chart-2025-06-11-140112 的大纲"
+              "title": "强化学习机器人控制系统 - 完整设计文档 的大纲"
             }
           }
         ],
@@ -182,10 +181,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "71ab9048d15a37f9",
+  "active": "c32bcaab558d452d",
   "lastOpenFiles": [
-    "人形机器人/功能开发/强化学习机器人控制系统 - 完整设计文档.md",
     "人形机器人/功能开发/attachments/Editor _ Mermaid Chart-2025-06-11-140112.svg",
+    "人形机器人/功能开发/强化学习机器人控制系统 - 完整设计文档.md",
     "理论学习/🌟🌟🌟RL学习.md",
     "理论学习/⛳动力学.md",
     "人形机器人/功能开发/attachments/Editor _ Mermaid Chart-2025-06-11-130219 1.svg",
