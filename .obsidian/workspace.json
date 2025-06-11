@@ -53,7 +53,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "appimage",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -74,8 +74,7 @@
               "title": "书签"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -170,7 +169,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "9a286b78d875958e",
+  "active": "6e0e675376df3e3c",
   "lastOpenFiles": [
     "Tricks/docker相关.md",
     "Tricks/Some Scripts.md",
