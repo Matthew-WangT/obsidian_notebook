@@ -26,3 +26,6 @@ KL散度：[[../基础知识/机器学习/KL散度|KL散度]]
 
 # Practice
 [[../人形机器人/源码阅读/Kuavo-RL学习|Kuavo-RL学习]]
+
+# 书籍
+深度学习： https://zh.d2l.ai/index.html
