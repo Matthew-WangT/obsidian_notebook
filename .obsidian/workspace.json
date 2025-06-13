@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Tricks/内网穿透.md",
+                "file": "Tricks/linux&ROS.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "内网穿透"
+              "title": "linux&ROS"
             }
           }
         ]
@@ -142,13 +142,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Tricks/内网穿透.md",
+                "file": "Tricks/linux&ROS.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of 内网穿透"
+              "title": "Outline of linux&ROS"
             }
           }
         ],
@@ -171,8 +171,8 @@
   },
   "active": "c32bcaab558d452d",
   "lastOpenFiles": [
-    "人形机器人/功能开发/attachments/Editor _ Mermaid Chart-2025-06-11-140112.svg",
     "Tricks/内网穿透.md",
+    "人形机器人/功能开发/attachments/Editor _ Mermaid Chart-2025-06-11-140112.svg",
     "人形机器人/功能开发/强化学习机器人控制系统 - 完整设计文档.md",
     "理论学习/🌟🌟🌟RL学习.md",
     "理论学习/⛳动力学.md",

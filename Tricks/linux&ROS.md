@@ -205,3 +205,14 @@ sudo apt install clangd
 ```bash
 export OpenVINO_DIR=/opt/intel/openvino_2023.3.0/runtime/cmake
 ```
+
+# Fcitx
+- ubuntu22.04上，fcitx5对中文的支持比较好。
+```bash
+sudo apt install fcitx5 fcitx5-chinese-addons fcitx5-pinyin
+```
+- 在chrome上无法使用中文输入法？
+```bash
+Exec=env GTK_IM_MODULE=fcitx QT_IM_MODULE=fcitx XMODIFIERS=@im=fcitx /usr/bin/g>
+
+```
