@@ -10,9 +10,40 @@ GPT：
 |Critic|输出层|无激活|输出为任意实数即可|
 ## 神经网络参数量的选择，是一种ART吗
 
-## Welford's online algorithm
+## 方差的增量更新
+大体上有two-pass，one-pass两种方法。
+- two-pass就是先遍历一遍计算均值，然后继续遍历一遍计算方差。
+- one-pass则基于方差的推导一次性计算方差
+### ✅ 增量更新方差（Welford 算法）
+假设当前有 $n$ 个数据点，记：
+- $x_n$：第 $n$ 个数据
+- $\mu_{n-1}$：前 $n-1$ 项的均值
+- $M_{n-1}$：前 $n-1$ 项的平方差累积量
+- $\mu_n$：更新后的均值
+- $M_n$：更新后的平方差累积量
+使用以下公式可以同时更新均值和方差：
+### 🧠 **Welford算法递推公式**：
+1. 设：
+$$
+\begin{aligned}
+\delta &= x_n - \mu_{n-1}
+\end{aligned}
+​
+$$
+2. 更新均值：
+ $$
+\mu_n = \mu_{n-1} + \frac{\delta}{n}
+$$
 
-
+3. 更新平方差累积（一个中间量）：
+$$
+M_n = M_{n-1} + \delta \cdot (x_n - \mu_n)
+$$
+4. 样本方差：
+$$
+s_n^2 = \frac{M_n}{n - 1}
+$$
+#Welford
 ## HER的研究结果表明，与领域无关的reward shaping效果并不好，如何理解？
 
 ---
