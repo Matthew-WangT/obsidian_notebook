@@ -1,4 +1,4 @@
-# Reinforcement  Learning
+# 1.Reinforcement  Learning
 ## RL中如何选择激活函数？
 GPT：
 
@@ -10,7 +10,13 @@ GPT：
 |Critic|输出层|无激活|输出为任意实数即可|
 ## 神经网络参数量的选择，是一种ART吗
 
-# Deep Learning
+## Welford's online algorithm
+
+
+## HER的研究结果表明，与领域无关的reward shaping效果并不好，如何理解？
+
+---
+# 2.Deep Learning
 ## 几种常见的激活函数有什么特点？
 ### 三种常见的激活函数
 [[DL#激活函数]]
@@ -30,4 +36,3 @@ GPT：
 - 这或许是一个解答：
 > AlexNet将sigmoid激活函数改为更简单的ReLU激活函数。 一方面，ReLU激活函数的计算更简单，它不需要如sigmoid激活函数那般复杂的求幂运算。 另一方面，当使用不同的参数初始化方法时，ReLU激活函数使训练模型更加容易。 当sigmoid激活函数的输出非常接近于0或1时，这些区域的梯度几乎为0，因此反向传播无法继续更新一些模型参数。 相反，ReLU激活函数在正区间的梯度总是1。 因此，如果模型参数没有正确初始化，sigmoid函数可能在正区间内得到几乎为0的梯度，从而使模型无法得到有效的训练。ref: https://zh.d2l.ai/chapter_convolutional-modern/alexnet.html#id13
 
-# HER的研究结果表明，与领域无关的reward shaping效果并不好，如何理解？
