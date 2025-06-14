@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "理论学习/📊Q&A about Learning.md",
+                "file": "人形机器人/文献阅读&调研/Diffusion as Motion Planner.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "📊Q&A about Learning"
+              "title": "Diffusion as Motion Planner"
             }
           }
         ]
@@ -53,7 +53,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "isaacgym",
+                "query": "diffusion",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -61,7 +61,7 @@
                 "sortOrder": "alphabetical"
               },
               "icon": "lucide-search",
-              "title": "搜索"
+              "title": "Search"
             }
           },
           {
@@ -74,7 +74,8 @@
               "title": "书签"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -142,13 +143,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "理论学习/📊Q&A about Learning.md",
+                "file": "人形机器人/文献阅读&调研/Diffusion as Motion Planner.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of 📊Q&A about Learning"
+              "title": "Outline of Diffusion as Motion Planner"
             }
           }
         ],
@@ -171,8 +172,9 @@
   },
   "active": "c32bcaab558d452d",
   "lastOpenFiles": [
-    "理论学习/🌟🌟🌟RL学习.md",
+    "理论学习/Diffusion.md",
     "理论学习/📊Q&A about Learning.md",
+    "理论学习/🌟🌟🌟RL学习.md",
     "理论学习/DL.md",
     "人形机器人/项目管理/⭐学习规划.md",
     "Tricks/Some Scripts.md",
