@@ -46,6 +46,9 @@ $$
 #Welford
 ## HER的研究结果表明，与领域无关的reward shaping效果并不好，如何理解？
 
+# 什么是Ornstein-Uhlenbeck(OU)噪声?
+#OU噪声 
+
 ---
 # 2.Deep Learning
 ## 几种常见的激活函数有什么特点？
