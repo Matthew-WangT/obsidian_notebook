@@ -43,11 +43,16 @@ $$
 $$
 s_n^2 = \frac{M_n}{n - 1}
 $$
-#Welford
+#Welford算法
 ## HER的研究结果表明，与领域无关的reward shaping效果并不好，如何理解？
 
 # 什么是Ornstein-Uhlenbeck(OU)噪声?
 #OU噪声 
+![[attachments/Pasted image 20250616150638.png]]
+# KP、KD的选择？
+
+
+# 为什么RL只输出期望位置，并且速度目标设为0，也不给前馈扭矩，这似乎会限制其控制性能上限
 
 ---
 # 2.Deep Learning
