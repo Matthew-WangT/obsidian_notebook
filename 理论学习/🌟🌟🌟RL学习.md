@@ -25,7 +25,7 @@ LSTM： https://colah.github.io/posts/2015-08-Understanding-LSTMs/
 KL散度：[[../基础知识/机器学习/KL散度|KL散度]]
 
 # Talks
-
+[[../人形机器人/文献阅读&调研/Talks|Talks]]
 # Practice
 [[../人形机器人/源码阅读/Kuavo-RL学习|Kuavo-RL学习]]
 

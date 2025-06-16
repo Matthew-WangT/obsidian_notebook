@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/文献阅读&调研/Talks.md",
+                "file": "理论学习/🤖RL论文.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Talks"
+              "title": "🤖RL论文"
             }
           }
         ]
@@ -142,13 +142,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/文献阅读&调研/Talks.md",
+                "file": "理论学习/🤖RL论文.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Talks"
+              "title": "Outline of 🤖RL论文"
             }
           }
         ],
@@ -172,9 +172,9 @@
   "active": "c32bcaab558d452d",
   "lastOpenFiles": [
     "理论学习/🌟🌟🌟RL学习.md",
+    "Tricks/内网穿透.md",
     "人形机器人/文献阅读&调研/Talks.md",
     "理论学习/🤖RL论文.md",
-    "Tricks/内网穿透.md",
     "理论学习/📊Q&A about Learning.md",
     "理论学习/RL/Lec7 Temporal-Difference Learning.md",
     "理论学习/RL/Lec5 Monte Carlo Learning.md",

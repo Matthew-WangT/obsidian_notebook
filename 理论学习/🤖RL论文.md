@@ -83,3 +83,11 @@ creation: 2025-04-07 10:39
 
 
 # HuB: Learning Extreme Humanoid Balance
+- IMU添加Ornstein-Uhlenbeck (OU) noise噪声
+- 视频中提取人体姿态，retargetting到人形参考运动上，PPO训练教师策略，DAgger学生策略。
+- 重定向：
+	- SMPL 初始化重定向：使用欧拉角初始化人形机器人关节
+	- 支撑脚应保持静止而不滑动
+	- 根据urdf计算COM，丢弃地面投影质心偏离支撑脚中心超过 0.2⁢m 的轨迹
+	- 延长平衡阶段前后的双支撑阶段。具体来说，我们将参考动作的第一个和最后一个帧进行复制，使它们的总持续时间等于平衡阶段
+- 松弛参考追踪：
