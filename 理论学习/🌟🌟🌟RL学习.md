@@ -24,6 +24,8 @@ creation: 2025-04-07 10:39
 LSTM： https://colah.github.io/posts/2015-08-Understanding-LSTMs/
 KL散度：[[../基础知识/机器学习/KL散度|KL散度]]
 
+# Talks
+
 # Practice
 [[../人形机器人/源码阅读/Kuavo-RL学习|Kuavo-RL学习]]
 
@@ -31,4 +33,4 @@ KL散度：[[../基础知识/机器学习/KL散度|KL散度]]
 深度学习： https://zh.d2l.ai/index.html
 
 # 问题
-![[📊Q&A about Learning#Reinforcement Learning]]
+[[📊Q&A about Learning#1.Reinforcement Learning]]

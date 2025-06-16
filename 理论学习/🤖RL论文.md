@@ -80,3 +80,6 @@ creation: 2025-04-07 10:39
 # What Matters for On-Policy Deep Actor-Critic Methods? A Large-Scale Study
 #GAE Generalized Advantage Estimation 
 结论：GAE比N步平均回报好得多。
+
+
+# HuB: Learning Extreme Humanoid Balance
