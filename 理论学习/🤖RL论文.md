@@ -79,9 +79,31 @@ creation: 2025-04-07 10:39
 
 > **关于PD控制器**： Unlike the standard benchmarks, which often operate directly on torques, our use of PD controllers abstracts away low-level control details such as local damping and local feedback. Compared to torques, PD controllers have been shown to improve performance and learning speed for certain motion control tasks. ref: [[🤖RL论文#🌟Learning Locomotion Skills Using DeepRL Does the Choice of Action Space Matter?]]
 ## 奖励设置
+每一步 t 的奖励 rt 包含两个部分，旨在鼓励角色匹配参考动作，同时满足额外的任务目标：
 $$
-r_{t}=w^Ir_{t}^I
+r_{t}=w^Ir_{t}^I+w^Gr_{t}^G
 $$
+模仿目标$r_{t}^I$鼓励角色遵循给定的参考动作 {$q^t$} 。它进一步分解为奖励角色匹配参考动作某些特征的项，例如关节方向和速度:
+$$
+\begin{array}{ll}
+r_{t}^I=w^pr_{t}^p+w^vr_{t}^v+w^er_{t}^e+w^cr_{t}^c
+\end{array}
+$$
+这些奖励都使用下面的形式：
+$$
+r=e^{-k(\hat{x}-x)}
+$$
+k值越大，曲线“非线性”程度就越强，越倾向于给误差更小的状态以更大的奖励。
+
+| 项目          | k值  | w值   |
+| ----------- | --- | ---- |
+| p（关节方向）     | 2   | 0.65 |
+| v（关节速度）     | 0.1 | 0.1  |
+| e（4个eef的位置） | 40  | 0.15 |
+| c（质心）       | 10  | 0.1  |
+## 训练
+
+
 
 # 🌟Learning Locomotion Skills Using DeepRL: Does the Choice of Action Space Matter?
 论文: https://ar5iv.labs.arxiv.org/html/1611.01055?_immersive_translate_auto_translate=1
