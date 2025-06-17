@@ -77,10 +77,23 @@ creation: 2025-04-07 10:39
 ## 1.摘要
 角色动画中的一个长期目标是结合数据驱动的行为规范与一个能够在物理模拟中执行相似行为的系统，从而实现对扰动和环境变化的逼真响应。我们展示了著名的强化学习（RL）方法可以适应学习能够模仿广泛示例运动片段的鲁棒控制策略，同时学习复杂的恢复过程、适应形态变化并实现用户指定的目标。我们的方法处理关键帧运动、高动态动作（如动作捕捉的翻转和旋转）和重定向运动。通过结合运动模仿目标和任务目标，我们可以训练角色在交互环境中智能地反应，例如，通过在期望的方向行走或在用户指定的目标处投掷球。这种方法因此结合了使用运动片段定义所需风格和外观的便利性和运动质量，以及强化学习方法带来的灵活性和通用性。 我们进一步探索了将多个片段整合到学习过程中的多种方法，以开发能够执行丰富多样的技能组合的多技能智能体。我们使用多个角色（人类、Atlas 机器人、双足恐龙、龙）和多种技能（包括移动、杂技和武术）展示了结果。
 
+> **关于PD控制器**： Unlike the standard benchmarks, which often operate directly on torques, our use of PD controllers abstracts away low-level control details such as local damping and local feedback. Compared to torques, PD controllers have been shown to improve performance and learning speed for certain motion control tasks. ref: [[🤖RL论文#🌟Learning Locomotion Skills Using DeepRL Does the Choice of Action Space Matter?]]
+## 奖励设置
+$$
+r_{t}=w^Ir_{t}^I
+$$
+
+# 🌟Learning Locomotion Skills Using DeepRL: Does the Choice of Action Space Matter?
+论文: https://ar5iv.labs.arxiv.org/html/1611.01055?_immersive_translate_auto_translate=1
+视频： 
+![](https://www.youtube.com/watch?v=L3vDo3nLI98)
+## 关键洞察：
+关节力矩可被视为驱动连杆机构运动的最基本和通用的表示形式，因为肌肉和其他驱动模型最终都会导致关节力矩。然而，这种方法**忽略了生物系统的内在具身特性**，特别是控制与生物力学的协同作用。被动动力学，如肌肉和肌腱的弹性和阻尼，在塑造运动中起着重要作用：它们提供了能量存储机制和机械阻抗，这种阻抗在不需任何显式计算的情况下产生瞬时反馈。Loeb（1995）创造了"预反射"（preflexes）这一术语来描述这些效应，并且它们对运动控制的影响被描述为通过力学提供智能（Blickhan 等人，2007）。
+## 结论：
+我们的实验表明，包含基本局部反馈的动作参数化方法，例如 PD 目标角度、MTU 激活或目标速度，可以在不同的运动和角色形态学中提高策略性能和学习速度。这些模型更准确地反映了生物力学系统中控制的本体性质，以及机械部件在塑造运动整体动力学及其控制中的作用。低级和高级行动参数化之间的差异随着角色复杂性的增加而增大，高级参数化方法能够更优雅地扩展到复杂角色。
 # What Matters for On-Policy Deep Actor-Critic Methods? A Large-Scale Study
 #GAE Generalized Advantage Estimation 
 结论：GAE比N步平均回报好得多。
-
 
 # HuB: Learning Extreme Humanoid Balance
 - IMU添加Ornstein-Uhlenbeck (OU) noise噪声 #OU噪声 
