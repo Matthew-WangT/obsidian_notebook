@@ -49,7 +49,8 @@
               "title": "🤖RL论文"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -170,13 +171,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/项目管理/学习日志/6月.md",
+                "file": "理论学习/🤖RL论文.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of 6月"
+              "title": "Outline of 🤖RL论文"
             }
           }
         ],
@@ -197,11 +198,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "c32bcaab558d452d",
+  "active": "12957c05cf8a789c",
   "lastOpenFiles": [
-    "理论学习/🤖RL论文.md",
-    "人形机器人/项目管理/学习日志/6月.md",
     "理论学习/📊Q&A about Learning.md",
+    "人形机器人/项目管理/学习日志/6月.md",
+    "理论学习/🤖RL论文.md",
     "人形机器人/项目管理/学习日志",
     "理论学习/Deep Leaning.md",
     "基础知识/C++/chap5.md",

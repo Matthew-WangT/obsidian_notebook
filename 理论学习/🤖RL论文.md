@@ -78,7 +78,7 @@ creation: 2025-04-07 10:39
 角色动画中的一个长期目标是结合数据驱动的行为规范与一个能够在物理模拟中执行相似行为的系统，从而实现对扰动和环境变化的逼真响应。我们展示了著名的强化学习（RL）方法可以适应学习能够模仿广泛示例运动片段的鲁棒控制策略，同时学习复杂的恢复过程、适应形态变化并实现用户指定的目标。我们的方法处理关键帧运动、高动态动作（如动作捕捉的翻转和旋转）和重定向运动。通过结合运动模仿目标和任务目标，我们可以训练角色在交互环境中智能地反应，例如，通过在期望的方向行走或在用户指定的目标处投掷球。这种方法因此结合了使用运动片段定义所需风格和外观的便利性和运动质量，以及强化学习方法带来的灵活性和通用性。 我们进一步探索了将多个片段整合到学习过程中的多种方法，以开发能够执行丰富多样的技能组合的多技能智能体。我们使用多个角色（人类、Atlas 机器人、双足恐龙、龙）和多种技能（包括移动、杂技和武术）展示了结果。
 
 > **关于PD控制器**： Unlike the standard benchmarks, which often operate directly on torques, our use of PD controllers abstracts away low-level control details such as local damping and local feedback. Compared to torques, PD controllers have been shown to improve performance and learning speed for certain motion control tasks. ref: [[🤖RL论文#🌟Learning Locomotion Skills Using DeepRL Does the Choice of Action Space Matter?]]
-## 奖励设置
+## 2.奖励设置
 每一步 t 的奖励 rt 包含两个部分，旨在鼓励角色匹配参考动作，同时满足额外的任务目标：
 $$
 r_{t}=w^Ir_{t}^I+w^Gr_{t}^G
@@ -101,9 +101,13 @@ k值越大，曲线“非线性”程度就越强，越倾向于给误差更小�
 | v（关节速度）     | 0.1 | 0.1  |
 | e（4个eef的位置） | 40  | 0.15 |
 | c（质心）       | 10  | 0.1  |
-## 训练
-
-
+## 3.训练
+### 初始状态分布的考量
+简单的初始状态策略是将agent初始化为动作序列的其开始状态，这会导致2个问题：
+1. 策略必须以顺序方式学习动作，首先学习动作的早期阶段，然后逐步向后期阶段推进。在掌握早期阶段之前，很难在后期阶段取得进展。这对于需要先学会落地才能从跳跃本身获得高回报的动作（如后空翻）可能存在问题。如果策略无法成功落地，跳跃实际上会导致更差的回报。
+2. 探索挑战。策略只有在访问过某个状态后才能获得奖励。因此，直到访问过一个高回报状态，策略才学习到这个状态是有利的。
+对于许多强化学习任务而言，固定的初始状态更为便捷，因为在其他状态（例如物理机器人）中初始化智能体或获取更丰富的初始状态分布可能具有挑战性。然而，在运动模仿任务中，参考运动提供了一个**丰富且信息量大的状态分布**，可被用于在训练过程中指导智能体。
+在每个回合开始时，可以从参考运动中采样一个状态，并将其用于初始化智能体的状态。我们将此策略称为**参考状态初始化（RSI）**。
 
 # 🌟Learning Locomotion Skills Using DeepRL: Does the Choice of Action Space Matter?
 论文: https://ar5iv.labs.arxiv.org/html/1611.01055?_immersive_translate_auto_translate=1
