@@ -175,3 +175,20 @@ $p_{t}^{\text{tar}}$指定目标位置， $p_{t}^e$表示用于击打目标的�
 - 使用了transformer：处理具有可变输入长度的指令输入
 - 多个评价器：由于运动指令奖励的离散特性，将正则化奖励项与运动（任务）奖励项混合会破坏策略学习。多个评价器能提高训练速度、收敛速度
 
+# HOMIE: Humanoid Loco-Manipulation with Isomorphic Exoskeleton Cockpit
+paper: https://arxiv.org/html/2502.13013?_immersive_translate_auto_translate=1
+## 训练设置
+单步观测定义为：
+$$
+O_t = [C_t, \omega_t, g_t, q_t, \dot{q}_t, a_{t-1}]
+$$
+其中：
+- $C_t$：指令  
+- $\omega_t$：身体角速度  
+- $g_t = \vec{g} = [0, 0, -1]$：机器人躯干坐标系中的重力投影  
+- $q_t$：机器人所有关节的角度  
+- $\dot{q}_t$：机器人所有关节的角速度  
+- $a_{t-1}$：上一时刻的动作
+然后通过连接 $O_{t-5:t}$，可以得到策略 $\pi_{\text{loco}}$ 的完整观测。
+策略的动作 $a_t$ 与机器人下肢的关节一一对应。
+神经网络基于 $O_{t-5:t}$ 计算 $a_t$。
