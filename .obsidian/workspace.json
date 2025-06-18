@@ -73,7 +73,7 @@
                 "autoReveal": false
               },
               "icon": "lucide-folder-closed",
-              "title": "Files"
+              "title": "文件列表"
             }
           },
           {
@@ -177,7 +177,7 @@
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of 🤖RL论文"
+              "title": "🤖RL论文 的大纲"
             }
           }
         ],
@@ -189,20 +189,22 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "switcher:Open quick switcher": false,
-      "graph:Open graph view": false,
-      "canvas:Create new canvas": false,
-      "daily-notes:Open today's daily note": false,
-      "templates:Insert template": false,
-      "command-palette:Open command palette": false,
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
       "obsidian-git:Open Git source control": false
     }
   },
   "active": "12957c05cf8a789c",
   "lastOpenFiles": [
+    "理论学习/RL/Lec6 Stochastic Approximation and Stochastic Gradient Descent.md",
+    "理论学习/RL/Lec3 Bellman Optimality Equation.md",
+    "理论学习/🤖RL论文.md",
     "理论学习/📊Q&A about Learning.md",
     "人形机器人/项目管理/学习日志/6月.md",
-    "理论学习/🤖RL论文.md",
     "人形机器人/项目管理/学习日志",
     "理论学习/Deep Leaning.md",
     "基础知识/C++/chap5.md",
@@ -235,8 +237,6 @@
     "人形机器人/功能开发/attachments/Editor _ Mermaid Chart-2025-06-11-130219.svg",
     "Tricks/docker相关.md",
     "人形机器人/工具/ROS2底层控制器.md",
-    "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
-    "工作总结/周报/RL组会.md",
     "基础知识/机器学习",
     "人形机器人/工具/attachments",
     "理论学习/RL/attachments",
