@@ -1,6 +1,7 @@
 ---
 tags:
   - "#RL"
+  - "#论文"
 doc_type: 
 aliases: 
 finished: false
@@ -151,6 +152,8 @@ $p_{t}^{\text{tar}}$指定目标位置， $p_{t}^e$表示用于击打目标的�
 结论：GAE比N步平均回报好得多。
 
 # HuB: Learning Extreme Humanoid Balance
+> paper: https://arxiv.org/html/2505.07294?_immersive_translate_auto_translate=1
+
 - IMU添加Ornstein-Uhlenbeck (OU) noise噪声 #OU噪声 
 - 视频中提取人体姿态，retargetting到人形参考运动上，PPO训练教师策略，DAgger学生策略。
 - 重定向：
@@ -163,3 +166,9 @@ $p_{t}^{\text{tar}}$指定目标位置， $p_{t}^e$表示用于击打目标的�
 	- COM奖励
 	- 脚接触不匹配惩罚：将每只脚的着陆状态分类为接触地面或不接触，并惩罚人形机器人与参考状态之间的接触状态差异
 	- 脚部靠近惩罚：防止脚部彼此靠得太近，减少脚部之间碰撞的风险，并鼓励更稳定的下肢姿态
+- 鲁棒性训练:
+	- 学生策略训练和部署过程中均舍弃里程计信息:避免了 VIO 噪声的负面影响
+	- 以 IMU 为中心的观测扰动：在学生训练期间对表示为欧拉角的观测根方向使用奥恩斯坦-乌伦贝克（OU）噪声。
+	- 高频推力干扰：基于跟踪的策略在单腿任务的实际部署中往往失败，因为微小的初始振荡会由于未建模的动力学而逐渐放大。为了更好地模拟这种失效模式，我们在教师策略训练期间通过向根部注入小的、高频的速度偏移来施加随机外部推力（每秒推一次，速度高达 0.5 m/s）。这种策略有效地将现实世界的不稳定性融入模拟中，显著提高了模拟到现实的迁移能力和干扰鲁棒性。
+- 
+# Embrace Collisions: Humanoid Shadowing for Deployable Contact-Agnostics Motions
