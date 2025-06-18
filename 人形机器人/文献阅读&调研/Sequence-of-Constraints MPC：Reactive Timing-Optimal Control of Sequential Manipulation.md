@@ -226,6 +226,6 @@ $$
 
 $$
 
-其中 $\mathbf{q}^$ 是优化得到的解，$\epsilon{\text{sos}}$、$\epsilon_{\text{ineq}}$ 和 $\epsilon_{\text{eq}}$ 是相应的容差阈值。
+其中 $\mathbf{q}$ 是优化得到的解，$\epsilon{\text{sos}}$、$\epsilon_{\text{ineq}}$ 和 $\epsilon_{\text{eq}}$ 是相应的容差阈值。
 
 这个数学表达式完整地描述了WaypointMPC的优化问题，包括变量、目标函数、约束条件和可行性判断标准。

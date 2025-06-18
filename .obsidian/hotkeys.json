@@ -2,8 +2,8 @@
   "editor:toggle-highlight": [
     {
       "modifiers": [
-        "Alt",
-        "Mod"
+        "Mod",
+        "Shift"
       ],
       "key": "H"
     }
