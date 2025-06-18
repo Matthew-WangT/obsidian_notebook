@@ -193,10 +193,12 @@ $$
 策略的动作 $a_t$ 与机器人下肢的关节一一对应。
 神经网络基于 $O_{t-5:t}$ 计算 $a_t$。
 ## 上半身姿态课程
+让agent从简单的上半身姿态开始学习，逐步适应更复杂的姿态。最终使得机器人在进行任何手臂操作时，下半身都能保持稳定行走。
 $$
 p(\rho_a' \mid \rho_a) = \frac{20(1 - \rho_a) e^{-20(1 - \rho_a)\rho_a'}}{1 - e^{-20(1 - \rho_a)}}, \quad \rho_a \in [0, 1]
 $$
 ## 高度跟踪奖励
+鼓励机器人通过屈膝下蹲来精确达到操作员想要的目标高度。
 $$
 r_{\text{knee}} = -\left\| (h_{r,t} - h_t) \times \left( \frac{q_{\text{knee},t} - q_{\text{knee},\min}}{q_{\text{knee},\max} - q_{\text{knee},\min}} - \frac{1}{2} \right) \right\|
 $$
@@ -210,5 +212,6 @@ $$
 相同的场景会在学习下蹲和学习行走之间切换，使策略能够平稳地在下蹲和行走任务之间转换。
 
 ## 对称性利用
-左右对称。
+在训练中，通过数据增强技术，让机器人能同样好地执行左侧和右侧的对称任务，提高了学习效率。
 
+# Hybrid Internal Model: Learning Agile Legged Locomotion with Simulated Robot Response
