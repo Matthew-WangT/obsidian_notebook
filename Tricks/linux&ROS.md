@@ -213,6 +213,6 @@ sudo apt install fcitx5 fcitx5-chinese-addons fcitx5-pinyin
 ```
 - 在chrome上无法使用中文输入法？
 ```bash
-Exec=env GTK_IM_MODULE=fcitx QT_IM_MODULE=fcitx XMODIFIERS=@im=fcitx /usr/bin/g>
+Exec=env GTK_IM_MODULE=fcitx QT_IM_MODULE=fcitx XMODIFIERS=@im=fcitx /usr/bin/google-chrome-stable
 
 ```

@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "理论学习/📊Q&A about Learning.md",
+                "file": "Tricks/linux&ROS.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "📊Q&A about Learning"
+              "title": "linux&ROS"
             }
           },
           {
@@ -63,8 +63,7 @@
               "title": "🤖RL论文"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -186,13 +185,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Tricks/linux&ROS.md",
+                "file": "人形机器人/项目管理/学习日志/6月.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "linux&ROS 的大纲"
+              "title": "6月 的大纲"
             }
           }
         ],
@@ -213,8 +212,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "97f3cb5a5f9cfa02",
+  "active": "c32bcaab558d452d",
   "lastOpenFiles": [
+    "Tricks/linux&ROS.md",
     "理论学习/📊Q&A about Learning.md",
     "理论学习/🤖RL论文.md",
     "人形机器人/项目管理/学习日志/6月.md",
@@ -250,7 +250,6 @@
     "人形机器人/文献阅读&调研/Diffusion as Motion Planner.md",
     "人形机器人/文献阅读&调研/ocs2_Crocoddyl 代码调研.md",
     "人形机器人/文献阅读&调研/ocs2_Crocoddyl原理调研.md",
-    "理论学习/RL/Lec6 Stochastic Approximation and Stochastic Gradient Descent.md",
     "人形机器人/项目管理/学习日志",
     "基础知识/机器学习",
     "人形机器人/工具/attachments",
