@@ -215,7 +215,32 @@ $$
 在训练中，通过数据增强技术，让机器人能同样好地执行左侧和右侧的对称任务，提高了学习效率。
 
 # 【复杂】Hybrid Internal Model: Learning Agile Legged Locomotion with Simulated Robot Response
+> paper: https://arxiv.org/html/2312.11460?_immersive_translate_auto_translate=1
 
+论文的目标是提出方法可以让机器人更好的应对外部的扰动。
+核心思想：
+- 想让算法对某个模块可以从历史数据$\mathbf{O}_{t-H: t}^a=\{\mathbf{o}^a_{t-H}, ..., \mathbf{o}^a_{t}\}$（其中a表示actor拿到的信息，用以与critic的信息区分）中提取部分信息，例如受到外力的情况、地面的崎岖情况等。并用这部分提取到的信息辅助策略的训练
+	- 常见方法是训练一个world model，即训练一个网络用过去几帧的信息$\mathbf{O}_{t-H: t}^a$$预测下一帧的信息$$\mathbf{o}_{t+1}^a$，这样理论上这个网络可以从历史数据中提取到有效信息
+	- 但是这样的方法存在问题：world model的训练是使用监督学习的，他的优化目标是让预测的下一帧本体感受$\hat{\mathbf{o}}_{t+1}^a$$和实际的下一帧本体感受$$\mathbf{o}_{t+1}^a$的MSE尽可能小，这可能导致world model过度执着于恢复出某些不重要的细节
+	- 实际上，我们对这个模块的期待是，只要提取出来的信息**足够有辨识度**，可以有效的提取出能区分当前历史和其他历史的差别的信息即可，而这些往往就是外部扰动和地形等信息。而这正是==对比学习==所擅长的
+- 文章尝试使用对比学习从历史数据中提取信息，鉴于传统的对比学习算法不适用于当前情况，这里选择了Swapping Assignments ( #SwAV ) 的对比学习框架
+- 首先需要定义一个所谓的“内部状态”空间，训练两个encoder，分别是source encoder和target encoder。source encoder的输入是$\mathbf{O}_{t-H: t}^a$输出是$\hat{I}_t^S$，target encoder的输入是$\mathbf{o}_{t+1}^a$输出是$\hat{I}_t^T$，$\hat{I}_t^S$和$\hat{I}_t^T$维度相同，都属于“内部状态”空间
+- 传统的对比学习算法往往需要构造一个正样本和多个负样本，例如让source encoder（输入是$\mathbf{O}_{t-H: t}^a$）的输出的结果$\hat{I}_t^S$与target encoder（输入是$\mathbf{o}_{t+1}^a$）的输出结果$\hat{I}_t^T$（作为正例）尽可能接近，与其他随机采样的$\mathbf{o}^a$经过target encoder的输出（作为反例，可以有多个）尽可能远离。这样通过对比的方式同时训练出了理想的source encoder和target encoder
+- 传统对比学习对负样本有很强的依赖性，因为如果只保留正样本的部分，source encoder和target encoder会发生表征坍塌，例如网络永远只输出0（而这却完全满足损失最小化的要求），因此必须使用负样本让表征可以包含足够的信息，且负样本数目越多理论上效果越好。但是引入大量负样本会产生巨大的计算开销
+- 为了解决这个问题，Swapping Assignments (SwAV)通过构造信息瓶颈避免了使用负样本，且不会发生表征坍塌，因此本文使用这个方法
+![[attachments/Hybrid Internal Model.png]]
+方法：
+文章提出Hybrid Internal Model，即将隐式的内部状态和显式的内部状态混合在一起，实现对环境的准确感知。其中隐式的内部状态使用上述的对比学习得到，显式的内部状态指的是baselink的线速度，可以直接从仿真器中拿到数据，用监督学习的方式训练。
+- Source network和target network使用监督学习训练（显式部分用MSE作为loss训练，隐式部分用SwAV的对比学习loss训练）
+- policy network的输入是包括**隐式**的内部状态$\hat{I}_t^S$和**显式**的内部状态$\hat{\mathbf{v}_t}$，以及最近的一帧观测$\mathbf{o}_{t}^a$，输出action $a_t$。critic network直接输入历史信息$\mathbf{O}_{t-H: t}^a$和额外的辅助信息（例如随机扰动的大小和方向、地形等高图等，这些在仿真中都可以拿到）
+- 本质上，算法希望用这种方式可以让source encoder从历史信息$\mathbf{O}_{t-H: t}^a$的提取到状态估计对应的线速度（显式内部状态），以及需要使用动力学方程才能计算出来的外力和地形信息（隐式内部状态）
+结论：
+- 方法摆脱了相机和激光雷达等外部传感器，依旧可以展现出较强的抗干扰能力
+- 由于只需要使用本体感受，可以用小规模网络，并部署在低成本硬件上
+- 使用对比学习而不是world model，降低了预测精度的要求从而加快训练，同时使用SwAV摆脱了大量负样本带来的计算开销
+- 大幅提升训练速度和样本利用率，比baseline样本效率提升6倍
+- 对比学习可以将不同的外部状态很好的区分，例如下图绘制了不同地形对应的隐式内部状态，可以看到本文方法提取到的内部状态的区分度很高，而其他方法几乎无法区分
+![[attachments/HIM Latent space visualizations.png]]
 # AMP: Adversarial Motion Priors for Stylized Physics-Based Character Control
 #AMP 
 【缺少前置知识，看不懂】
