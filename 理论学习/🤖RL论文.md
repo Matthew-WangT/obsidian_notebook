@@ -173,7 +173,7 @@ $p_{t}^{\text{tar}}$指定目标位置， $p_{t}^e$表示用于击打目标的�
 - 
 # Embrace Collisions: Humanoid Shadowing for Deployable Contact-Agnostics Motions
 - 使用了transformer：处理具有可变输入长度的指令输入
-- 多个评价器：由于运动指令奖励的离散特性，将正则化奖励项与运动（任务）奖励项混合会破坏策略学习。多个评价器能提高训练速度、收敛速度
+- 多个评价器：由于运动指令奖励的离散特性，将正则化奖励项与运动（任务）奖励项混合会破坏策略学习。多个评价器能提高训练速度、收敛速度。
 
 # HOMIE: Humanoid Loco-Manipulation with Isomorphic Exoskeleton Cockpit
 paper: https://arxiv.org/html/2502.13013?_immersive_translate_auto_translate=1
@@ -258,4 +258,8 @@ $$
 - eef的三维位置，在局部系下表示
 ### 梯度惩罚
 对数据集样本上的非零梯度应用梯度惩罚来避免*判别器可能在真实数据样本的流形上分配非零梯度*。梯度惩罚对于稳定的训练和有效的性能**至关重要**。
+
+## 模型表示
+### 状态与动作
+### 网络架构
 

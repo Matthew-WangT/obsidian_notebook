@@ -64,7 +64,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -212,8 +212,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "97f3cb5a5f9cfa02",
+  "active": "12957c05cf8a789c",
   "lastOpenFiles": [
+    "人形机器人/项目管理/学习日志/6月.md",
+    "理论学习/🤖RL论文.md",
     "理论学习/attachments/ou_process.png",
     "理论学习/attachments/sigmoid_grad.png",
     "理论学习/attachments/relu.png",
@@ -221,10 +223,8 @@
     "理论学习/attachments/tanh.png",
     "理论学习/attachments/tanh_grad.png",
     "理论学习/attachments/policyObjectFunction.png",
-    "理论学习/🤖RL论文.md",
     "理论学习/attachments/amp.png",
     "理论学习/📊Q&A about Learning.md",
-    "人形机器人/项目管理/学习日志/6月.md",
     "理论学习/🌟🌟🌟RL学习.md",
     "人形机器人/文献阅读&调研/机器人结构.md",
     "理论学习/Diffusion.md",
@@ -250,7 +250,6 @@
     "人形机器人/项目管理/学习日志",
     "理论学习/attachments/elu_function_analysis.png",
     "人形机器人/功能开发/attachments/Editor _ Mermaid Chart-2025-06-11-140112.svg",
-    "人形机器人/功能开发/attachments/Editor _ Mermaid Chart-2025-06-11-130219 1.svg",
     "基础知识/机器学习",
     "人形机器人/工具/attachments",
     "理论学习/RL/attachments",
