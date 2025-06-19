@@ -7,7 +7,7 @@ $$
 ReLU(x)=max(0,x).
 $$
 - 曲线：
-![[attachments/Pasted image 20250613142332.png]]
+![[attachments/relu.png]]
 ### 1.1 ELU
 公式：
 $$
@@ -34,13 +34,13 @@ $$
 \text{sigmoid}(x)=\frac{1}{1+e^{-x}}
 $$
 - 曲线
-![[attachments/Pasted image 20250613142559.png]]
+![[attachments/sigmoid.png]]
 - 导数
 $$
 f(x)'=f(x)(1-f(x))
 $$
 - 导数曲线
-![[attachments/Pasted image 20250613142702.png]]
+![[attachments/sigmoid_grad.png]]
 ## 3. tanh
 与sigmoid函数类似， tanh(双曲正切)函数也能将其输入压缩转换到区间(-1, 1)上.
 当输入在0附近时，tanh函数接近线性变换。 函数的形状类似于sigmoid函数， 不同的是tanh函数关于坐标系原点中心对称.
@@ -49,12 +49,12 @@ $$
 \text{tanh}(x)=\frac{1-e^{-2x}}{1+e^{-2x}}
 $$
 - 曲线
-![[attachments/Pasted image 20250613143049.png]]
+![[attachments/tanh.png]]
 - 导数
 $$
 f(x)'=1-f(x)^2
 $$
 - 导数曲线
-![[attachments/Pasted image 20250613143056.png]]
+![[attachments/tanh_grad.png]]
 
 ref: https://zh.d2l.ai/chapter_multilayer-perceptrons/mlp.html#subsec-activation-functions

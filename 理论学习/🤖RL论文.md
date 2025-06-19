@@ -214,4 +214,11 @@ $$
 ## 对称性利用
 在训练中，通过数据增强技术，让机器人能同样好地执行左侧和右侧的对称任务，提高了学习效率。
 
-# Hybrid Internal Model: Learning Agile Legged Locomotion with Simulated Robot Response
+# 【复杂】Hybrid Internal Model: Learning Agile Legged Locomotion with Simulated Robot Response
+
+# AMP: Adversarial Motion Priors for Stylized Physics-Based Character Control
+#AMP
+![[attachments/amp.png]]
+系统的示意图。给定一个定义角色期望运动风格的运动数据集，系统训练一个运动先验，该先验在训练期间为策略指定风格奖励$r_{t}^S$。这些风格奖励与任务奖励$r_{t}^G$相结合，用于训练一个策略，该策略使模拟角色能够满足特定任务目标$\mathbf{g}$，同时采用与数据集中参考运动相似的行为。
+- 生成对抗模仿学习
+生成对抗模仿学习（GAIL）将生成对抗网络（GAN）中开发的技术应用于模仿学习领域。GAIL通过学习一个衡量策略与演示之间相似度的目标函数，并随后通过强化学习更新$\pi$以优化学习到的目标，从而解决行为克隆的一些局限性。该目标被建模为一个判别器 D​(𝐬,𝐚) ，该判别器被训练以预测给定的状态 𝐬 和动作 𝐚 是从演示 ℳ 中采样还是通过运行策略 π 生成的。
