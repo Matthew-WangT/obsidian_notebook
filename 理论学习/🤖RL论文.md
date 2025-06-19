@@ -217,7 +217,8 @@ $$
 # 【复杂】Hybrid Internal Model: Learning Agile Legged Locomotion with Simulated Robot Response
 
 # AMP: Adversarial Motion Priors for Stylized Physics-Based Character Control
-#AMP
+#AMP 
+【缺少前置知识，看不懂】
 ## 系统框架
 ![[attachments/amp.png]]
 系统的示意图。给定一个定义角色期望运动风格的运动数据集，系统训练一个运动先验，该先验在训练期间为策略指定风格奖励$r_{t}^S$。这些风格奖励与任务奖励$r_{t}^G$相结合，用于训练一个策略，该策略使模拟角色能够满足特定任务目标$\mathbf{g}$，同时采用与数据集中参考运动相似的行为。

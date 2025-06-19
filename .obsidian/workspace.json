@@ -64,7 +64,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -212,7 +212,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "12957c05cf8a789c",
+  "active": "97f3cb5a5f9cfa02",
   "lastOpenFiles": [
     "人形机器人/项目管理/学习日志/6月.md",
     "理论学习/🤖RL论文.md",
