@@ -152,7 +152,8 @@ Environment="NO_PROXY=localhost,127.0.0.1,.example.com"
 请将 `http://127.0.0.1:7890` 为代理服务器地址 。    
 3. 应用配置更改并重启 Docker 服务：
 ```bash
-sudo systemctl daemon-reload sudo systemctl restart docker
+sudo systemctl daemon-reload
+sudo systemctl restart docker
 ```
 ## build时默认不会使用梯子，需要配置使用梯子以提速：
 ```bash
