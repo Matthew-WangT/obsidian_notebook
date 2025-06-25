@@ -216,3 +216,6 @@ sudo apt install fcitx5 fcitx5-chinese-addons fcitx5-pinyin
 Exec=env GTK_IM_MODULE=fcitx QT_IM_MODULE=fcitx XMODIFIERS=@im=fcitx /usr/bin/google-chrome-stable
 
 ```
+
+# 隔核
+ref: https://www.lejuhub.com/highlydynamic/kuavo-ros-control/-/merge_requests/994/diffs#note_1222560
