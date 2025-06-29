@@ -36,7 +36,7 @@ gantt
 7. 训练小机器人：2-4周
 ## blogs
 - https://lilianweng.github.io/
-- https://rpradeepmenon.medium.com/
+- https://rpraldeepmenon.medium.com/
 - 
 # Prompt
 我目前已经学习了RL的基础知识（学完了策略迭代、价值迭代、QAC等），未来2个月计划使用强化学习训练人形机器人完成走路任务，我机器人学、优化理论知识扎实，也具备MPC控制实物人形机器人走路、货物搬运的经验，我期望能在深入了解底层理论知识的基础上（比如PPO）进行软件开发与实物调试，实物为小人形机器人，请为我指定详细计划，包括深入的RL理论学习，掌握主流的足式机器人RL代码框架（如legged gym），计划具体到每一周，最后给出每周的简要计划总结。
