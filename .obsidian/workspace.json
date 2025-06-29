@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/源码阅读/状态估计.md",
+                "file": "理论学习/🌟🌟🌟RL学习.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "状态估计"
+              "title": "🌟🌟🌟RL学习"
             }
           }
         ],
@@ -171,13 +171,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/源码阅读/状态估计.md",
+                "file": "理论学习/🌟🌟🌟RL学习.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "状态估计 的大纲"
+              "title": "🌟🌟🌟RL学习 的大纲"
             }
           }
         ],
@@ -200,6 +200,10 @@
   },
   "active": "12957c05cf8a789c",
   "lastOpenFiles": [
+    "理论学习/Deep Leaning.md",
+    "理论学习/📊Q&A about Learning.md",
+    "理论学习/🌟🌟🌟RL学习.md",
+    "人形机器人/源码阅读/状态估计.md",
     "人形机器人/源码阅读/新库编写注意事项.md",
     "人形机器人/源码阅读/🤖plantIK.md",
     "人形机器人/源码阅读/⭐⭐⭐🏭OCS2库中MPC求解相关的代码结构.md",
@@ -208,9 +212,7 @@
     "理论学习/机器人学中的优化.md",
     "理论学习/轨迹规划方法.md",
     "理论学习/🤖RL论文.md",
-    "理论学习/📊Q&A about Learning.md",
     "理论学习/RL/Lec5 Monte Carlo Learning.md",
-    "理论学习/🌟🌟🌟RL学习.md",
     "人形机器人/项目管理/⭐RL学习规划.md",
     "人形机器人/项目管理/学习日志/6月.md",
     "Tricks/linux&ROS.md",
@@ -223,11 +225,9 @@
     "理论学习/RL/Lec8 Value Function Approximation.md",
     "理论学习/RL/Lec3 Bellman Optimality Equation.md",
     "理论学习/RL/Lec1 Basic Concepts.md",
-    "理论学习/Deep Leaning.md",
     "Tricks/docker相关.md",
     "Tricks/git相关.md",
     "Tricks/Some Scripts.md",
-    "人形机器人/文献阅读&调研/Constraint Handling in Continuous-Time DDP-Based Model Predictive Control (ICRA 2021 Presentation).md",
     "理论学习/attachments/HIM Latent space visualizations.png",
     "理论学习/attachments/Pasted image 20250619180345.png",
     "理论学习/attachments/Hybrid Internal Model.png",
