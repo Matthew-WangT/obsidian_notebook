@@ -23,7 +23,7 @@ creation: 2025-04-07 10:39
 # Blog
 LSTM： https://colah.github.io/posts/2015-08-Understanding-LSTMs/
 KL散度：[[../基础知识/机器学习/KL散度|KL散度]]
-
+Flow Matching: http://mlg.eng.cam.ac.uk/blog/2024/01/20/flow-matching.html
 # Talks
 [[../人形机器人/文献阅读&调研/Talks|Talks]]
 # Practice
