@@ -139,7 +139,7 @@ docker run -it --net host \
 1. 创建一个新的配置文件 `/etc/systemd/system/docker.service.d/http-proxy.conf`：
 ```bash
 sudo mkdir -p /etc/systemd/system/docker.service.d
-sudo touch /etc/systemd/system/docker.service.d/http-proxy.conf`
+sudo touch /etc/systemd/system/docker.service.d/http-proxy.conf
 ```
     
 2. 编辑 `http-proxy.conf` 文件，添加以下内容来设置 HTTP 和 HTTPS 代理：
