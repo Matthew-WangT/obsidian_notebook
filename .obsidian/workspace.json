@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Tricks/docker相关.md",
+                "file": "Tricks/linux&ROS.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "docker相关"
+              "title": "linux&ROS"
             }
           },
           {
@@ -171,13 +171,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Tricks/docker相关.md",
+                "file": "Tricks/linux&ROS.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "docker相关 的大纲"
+              "title": "linux&ROS 的大纲"
             }
           }
         ],
@@ -200,9 +200,9 @@
   },
   "active": "97f3cb5a5f9cfa02",
   "lastOpenFiles": [
+    "Tricks/docker相关.md",
     "Tricks/linux&ROS.md",
     "Tricks/git相关.md",
-    "Tricks/docker相关.md",
     "Tricks/CMake常用变量.md",
     "Tricks/内网穿透.md",
     "Tricks/Some Scripts.md",
