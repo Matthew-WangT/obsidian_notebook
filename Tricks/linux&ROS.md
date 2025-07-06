@@ -221,3 +221,6 @@ Exec=env GTK_IM_MODULE=fcitx QT_IM_MODULE=fcitx XMODIFIERS=@im=fcitx /usr/bin/go
 ref: https://www.lejuhub.com/highlydynamic/kuavo-ros-control/-/merge_requests/994/diffs#note_1222560
 
 # ros2 zsh命令行自动补全
+```bash
+eval "$(register-python-argcomplete3 ros2)"
+```
