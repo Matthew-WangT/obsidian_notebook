@@ -88,7 +88,8 @@
               "title": "书签"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -186,8 +187,10 @@
   "active": "97f3cb5a5f9cfa02",
   "lastOpenFiles": [
     "Tricks/linux&ROS.md",
-    "理论学习/🌟🌟🌟RL学习.md",
+    "Tricks/Some Scripts.md",
+    "Tricks/git相关.md",
     "人形机器人/项目管理/学习日志/7月.md",
+    "理论学习/🌟🌟🌟RL学习.md",
     "人形机器人/项目管理/学习日志/6月.md",
     "人形机器人/项目管理/⭐RL学习规划.md",
     "理论学习/⛳动力学.md",
@@ -213,10 +216,8 @@
     "理论学习/机器人学中的优化.md",
     "理论学习/轨迹规划方法.md",
     "理论学习/RL/Lec5 Monte Carlo Learning.md",
-    "理论学习/RL/Lec7 Temporal-Difference Learning.md",
     "人形机器人/项目管理/学习日志/attachments/isaaclab_prac.png",
     "人形机器人/项目管理/学习日志/attachments",
-    "工作总结/周报/5-3.md",
     "理论学习/attachments/HIM Latent space visualizations.png",
     "理论学习/attachments/Pasted image 20250619180345.png",
     "理论学习/attachments/Hybrid Internal Model.png",
