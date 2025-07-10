@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/文献阅读&调研/机器人结构.md",
+                "file": "Tricks/linux&ROS.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "机器人结构"
+              "title": "linux&ROS"
             }
           },
           {
@@ -82,7 +82,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "廖",
+                "query": "export Http",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -171,13 +171,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/文献阅读&调研/机器人结构.md",
+                "file": "Tricks/linux&ROS.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "机器人结构 的大纲"
+              "title": "linux&ROS 的大纲"
             }
           }
         ],
@@ -198,12 +198,14 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "6e0e675376df3e3c",
+  "active": "97f3cb5a5f9cfa02",
   "lastOpenFiles": [
+    "Tricks/Some Scripts.md",
     "Tricks/linux&ROS.md",
+    "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
+    "人形机器人/文献阅读&调研/机器人结构.md",
     "人形机器人/项目管理/学习日志/attachments/eef_position_comparison.png",
     "人形机器人/项目管理/学习日志/attachments/Pasted image 20250710191708.png",
-    "Tricks/Some Scripts.md",
     "Tricks/docker相关.md",
     "Tricks/git相关.md",
     "Tricks/CMake常用变量.md",
@@ -230,7 +232,6 @@
     "人形机器人/源码阅读/新库编写注意事项.md",
     "人形机器人/源码阅读/🤖plantIK.md",
     "人形机器人/源码阅读/⭐⭐⭐🏭OCS2库中MPC求解相关的代码结构.md",
-    "人形机器人/文献阅读&调研/🐕‍🦺【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation.md",
     "人形机器人/项目管理/学习日志/attachments/isaaclab_prac.png",
     "人形机器人/项目管理/学习日志/attachments",
     "理论学习/attachments/HIM Latent space visualizations.png",
