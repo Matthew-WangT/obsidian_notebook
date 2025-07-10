@@ -183,8 +183,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "6e0e675376df3e3c",
+  "active": "97f3cb5a5f9cfa02",
   "lastOpenFiles": [
+    "人形机器人/项目管理/学习日志/attachments/eef_position_comparison.png",
     "Tricks/linux&ROS.md",
     "人形机器人/项目管理/学习日志/7月.md",
     "Tricks/Some Scripts.md",
@@ -214,7 +215,6 @@
     "理论学习/PPO.md",
     "理论学习/机器人学中的优化.md",
     "理论学习/轨迹规划方法.md",
-    "理论学习/RL/Lec5 Monte Carlo Learning.md",
     "人形机器人/项目管理/学习日志/attachments/isaaclab_prac.png",
     "人形机器人/项目管理/学习日志/attachments",
     "理论学习/attachments/HIM Latent space visualizations.png",
