@@ -67,7 +67,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "vino",
+                "query": "pip",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -88,8 +88,7 @@
               "title": "书签"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -184,12 +183,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "97f3cb5a5f9cfa02",
+  "active": "6e0e675376df3e3c",
   "lastOpenFiles": [
     "Tricks/linux&ROS.md",
+    "人形机器人/项目管理/学习日志/7月.md",
     "Tricks/Some Scripts.md",
     "Tricks/git相关.md",
-    "人形机器人/项目管理/学习日志/7月.md",
     "理论学习/🌟🌟🌟RL学习.md",
     "人形机器人/项目管理/学习日志/6月.md",
     "人形机器人/项目管理/⭐RL学习规划.md",
