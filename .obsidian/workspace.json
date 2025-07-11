@@ -8,31 +8,17 @@
         "type": "tabs",
         "children": [
           {
-            "id": "c32bcaab558d452d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "理论学习/🌟🌟🌟RL学习.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "🌟🌟🌟RL学习"
-            }
-          },
-          {
             "id": "97f3cb5a5f9cfa02",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Tricks/linux&ROS.md",
+                "file": "人形机器人/项目管理/学习日志/7月.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "linux&ROS"
+              "title": "7月"
             }
           },
           {
@@ -49,8 +35,7 @@
               "title": "⛳动力学"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -82,7 +67,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "export Http",
+                "query": "pip",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -171,13 +156,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Tricks/linux&ROS.md",
+                "file": "人形机器人/项目管理/学习日志/7月.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "linux&ROS 的大纲"
+              "title": "7月 的大纲"
             }
           }
         ],
@@ -200,16 +185,16 @@
   },
   "active": "97f3cb5a5f9cfa02",
   "lastOpenFiles": [
-    "Tricks/Some Scripts.md",
-    "Tricks/linux&ROS.md",
-    "人形机器人/仿真&调试/📊OCS2 MPC移植.md",
-    "人形机器人/文献阅读&调研/机器人结构.md",
+    "人形机器人/项目管理/学习日志/attachments/kmpc_policy.png",
+    "人形机器人/项目管理/学习日志/attachments/simplified_robot_collision.png",
+    "人形机器人/项目管理/学习日志/7月.md",
     "人形机器人/项目管理/学习日志/attachments/eef_position_comparison.png",
-    "人形机器人/项目管理/学习日志/attachments/Pasted image 20250710191708.png",
-    "Tricks/docker相关.md",
+    "Tricks/linux&ROS.md",
+    "Tricks/Some Scripts.md",
     "Tricks/git相关.md",
-    "Tricks/CMake常用变量.md",
-    "Tricks/内网穿透.md",
+    "理论学习/🌟🌟🌟RL学习.md",
+    "人形机器人/项目管理/学习日志/6月.md",
+    "人形机器人/项目管理/⭐RL学习规划.md",
     "理论学习/⛳动力学.md",
     "基础知识/C++/chap5.md",
     "基础知识/C++/C++11：代码优化与工程级应用.md",
@@ -217,26 +202,25 @@
     "基础知识/C++/chap3.md",
     "基础知识/C++/chap2.md",
     "基础知识/C++/chap1.md",
-    "人形机器人/项目管理/学习日志/7月.md",
     "理论学习/🤖RL论文.md",
-    "人形机器人/项目管理/⭐RL学习规划.md",
     "理论学习/📊Q&A about Learning.md",
     "理论学习/Deep Leaning.md",
     "人形机器人/项目管理/学习日志/attachments/无课程学习-结果.png",
     "人形机器人/项目管理/学习日志/attachments/课程学习-结果.png",
     "人形机器人/项目管理/学习日志/attachments/无课程学习.png",
     "人形机器人/项目管理/学习日志/attachments/课程学习.png",
-    "人形机器人/项目管理/学习日志/6月.md",
-    "理论学习/🌟🌟🌟RL学习.md",
     "人形机器人/源码阅读/状态估计.md",
     "人形机器人/源码阅读/新库编写注意事项.md",
     "人形机器人/源码阅读/🤖plantIK.md",
     "人形机器人/源码阅读/⭐⭐⭐🏭OCS2库中MPC求解相关的代码结构.md",
+    "人形机器人/文献阅读&调研/🐕‍🦺【论文阅读】A Unified MPC Framework for Whole-Body Dynamic Locomotion and Manipulation.md",
+    "理论学习/PPO.md",
+    "理论学习/机器人学中的优化.md",
+    "理论学习/轨迹规划方法.md",
     "人形机器人/项目管理/学习日志/attachments/isaaclab_prac.png",
     "人形机器人/项目管理/学习日志/attachments",
     "理论学习/attachments/HIM Latent space visualizations.png",
     "理论学习/attachments/Pasted image 20250619180345.png",
-    "理论学习/attachments/Hybrid Internal Model.png",
     "人形机器人/项目管理/学习日志",
     "基础知识/机器学习",
     "人形机器人/工具/attachments",
