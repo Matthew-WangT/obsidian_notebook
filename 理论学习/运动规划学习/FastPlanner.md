@@ -139,5 +139,5 @@ Bspline轨迹位于bspline_opt文件夹，用于轨迹生成。将混合A\*的�
 另外，系统中还包含一条安全检查线程（safetyCallback），按照固定频率对输入目标点、生成的轨迹进行安全性检查，保证系统随着地图更新也能一直安全。
 - **Refer**：[使用FastPlanner进行轨迹优化 · amov-lab/Prometheus Wiki · GitHub](https://github.com/amov-lab/Prometheus/wiki/%E4%BD%BF%E7%94%A8FastPlanner%E8%BF%9B%E8%A1%8C%E8%BD%A8%E8%BF%B9%E4%BC%98%E5%8C%96)
 ## rqt_graph
-![[fastplanner_rqt_graph.png]]
+![[pic/fastplanner_rqt_graph.png]]
 

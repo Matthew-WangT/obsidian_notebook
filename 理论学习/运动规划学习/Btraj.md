@@ -2,7 +2,7 @@
 - **Tips**：先编译plan_utils，再编译Btraj。
 # 运行
 ## rqt_graph
-![[Btraj_rqt_graph.png]]
+![[pic/Btraj_rqt_graph.png]]
 # 源码
 ## b_traj_node.cpp
 ### 1. 订阅点云、里程计、waypoints话题
@@ -46,6 +46,6 @@ $$
 $$
 \begin{align*} \text{Given } d, \text{compute } vel &= \begin{cases} 2.0d^2, & \text{if } d \leq 0.25 \\ 1.5d - 0.25, & \text{if } 0.25 < d \leq 0.75 \\ -2.0(d - 1.0)^2 + 1, & \text{if } 0.75 < d \leq 1.0 \\ 1.0, & \text{otherwise} \end{cases} \\ \end{align*}
 $$
-![[flow_vel.png]]
+![[pic/flow_vel.png]]
 - 不使用状态机：
 - 

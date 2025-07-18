@@ -27,7 +27,7 @@ Flow Matching: http://mlg.eng.cam.ac.uk/blog/2024/01/20/flow-matching.html
 # Talks
 [[../人形机器人/文献阅读&调研/Talks|Talks]]
 # Practice
-[[../人形机器人/源码阅读/Kuavo-RL学习|Kuavo-RL学习]]
+[[../人形机器人/源码阅读/🌟Kuavo-RL学习|🌟Kuavo-RL学习]]
 
 # 书籍
 深度学习： https://zh.d2l.ai/index.html
