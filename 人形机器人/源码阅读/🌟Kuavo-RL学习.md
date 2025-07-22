@@ -61,7 +61,63 @@
 - 平衡随机化: 在不同行为模式间保持平衡分配
 
 # Actor-critic架构
+## 1. Actor网络（策略网络）
+输入维度： num_actor_obs = 1335 (15帧 × 89维)
+单帧观测 (89维)：
+command_input (5维): 步态相位sin/cos + 速度命令(vel_x, vel_y, ang_vel_yaw)
+command_stand (1维): 站立命令
+q (12维): 关节位置偏差 (相对于默认位置)
+dq (12维): 关节速度
+actions (12维): 上一帧动作
+base_ang_vel (3维): 基座角速度
+base_euler_xy (2维): 基座欧拉角(xy)
+帧堆叠： 15帧历史观测堆叠成1335维输入
+输出维度： num_actions = 26
+26个关节的目标位置/速度
+包括腿部关节(12个) + 手臂关节(14个)
+## 2. Critic网络（价值网络）
+输入维度： num_critic_obs = 753 (3帧 × 251维)
+单帧特权观测 (251维)：
+command_input (5维): 步态相位sin/cos + 速度命令
+command_stand (1维): 站立命令
+dof_pos (12维): 关节位置偏差
+dof_vel (12维): 关节速度
+actions (12维): 上一帧动作
+diff (12维): 关节位置与参考位置的差异
+base_lin_vel (3维): 基座线速度
+base_ang_vel (3维): 基座角速度
+base_euler_xyz (3维): 基座欧拉角
+rand_push_force (2维): 随机推力
+rand_push_torque (3维): 随机力矩
+disturbance (3维): 扰动力
+friction_coeffs (1维): 摩擦系数
+restitution_coeffs (1维): 恢复系数
+joint_friction_coeffs (10维): 关节摩擦系数
+joint_armature_coeffs (10维): 关节电枢系数
+Kp_factors (10维): PD控制器P增益因子
+Kd_factors (10维): PD控制器D增益因子
+payload (1维): 负载质量
+com_displacement (3维): 质心偏移
+hand_payload (2维): 手部负载质量
+hand_payload_position (6维): 手部负载位置
+hand_payload_density (2维): 手部负载密度
+stance_mask (2维): 步态相位掩码
+contact_mask (2维): 接触掩码
+帧堆叠： 3帧特权观测堆叠成753维输入
+输出维度： 1
+状态价值函数V(s)
+## 3. 网络架构
+Actor网络： MLP结构 [1335 → 256 → 256 → 256 → 26]
+Critic网络： MLP结构 [753 → 256 → 256 → 256 → 1]
+激活函数： ELU
+动作分布： 高斯分布，可学习标准差
+## 4. 关键特点
+观测分离： Actor使用基础观测，Critic使用特权观测（包含更多环境信息）
+帧堆叠： 使用历史观测提高策略的时序感知能力
+域随机化： 特权观测包含大量随机化参数，提高泛化能力
+手部负载： 新增手部负载相关观测，支持负载操作任务
 
+# 躯干负载随机化
 
 
 # QA
