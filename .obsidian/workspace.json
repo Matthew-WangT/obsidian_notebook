@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/功能开发/RL训练中添加手部随机负载.md",
+                "file": "工具技能学习/isaaclab.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "RL训练中添加手部随机负载"
+              "title": "isaaclab"
             }
           }
         ],
@@ -157,13 +157,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/功能开发/RL训练中添加手部随机负载.md",
+                "file": "工具技能学习/isaaclab.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "RL训练中添加手部随机负载 的大纲"
+              "title": "isaaclab 的大纲"
             }
           }
         ],
@@ -186,8 +186,9 @@
   },
   "active": "12957c05cf8a789c",
   "lastOpenFiles": [
-    "理论学习/⛳动力学.md",
     "人形机器人/功能开发/RL训练中添加手部随机负载.md",
+    "工具技能学习/isaaclab.md",
+    "理论学习/⛳动力学.md",
     "人形机器人/源码阅读/🌟Kuavo-RL学习.md",
     "理论学习/🤖RL论文.md",
     "理论学习/attachments/Pasted image 20250722102717.png",
@@ -213,7 +214,6 @@
     "Tricks/Some Scripts.md",
     "Tricks/内网穿透.md",
     "Tricks/CMake常用变量.md",
-    "Tricks/git相关.md",
     "人形机器人/项目管理/学习日志/attachments/simplified_robot_collision.png",
     "人形机器人/项目管理/学习日志/attachments/eef_position_comparison.png",
     "人形机器人/项目管理/学习日志/attachments/eskf_predict.png",
