@@ -35,7 +35,8 @@
               "title": "Flow matching"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -156,13 +157,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "基础知识/📓定理、算法推导与证明.md",
+                "file": "理论学习/Flow matching.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "📓定理、算法推导与证明 的大纲"
+              "title": "Flow matching 的大纲"
             }
           }
         ],
@@ -170,8 +171,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -184,17 +184,18 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "97f3cb5a5f9cfa02",
+  "active": "12957c05cf8a789c",
   "lastOpenFiles": [
+    "理论学习/attachments/Jacobian structure of different normalising flows..png",
+    "理论学习/attachments/Pasted image 20250722102656.png",
     "理论学习/Flow matching.md",
-    "理论学习/⛳动力学.md",
     "基础知识/📓定理、算法推导与证明.md",
+    "理论学习/⛳动力学.md",
     "人形机器人/源码阅读/🌟Kuavo-RL学习.md",
     "工具技能学习/isaaclab.md",
     "人形机器人/功能开发/RL训练中添加手部随机负载.md",
     "理论学习/🤖RL论文.md",
     "理论学习/attachments/Pasted image 20250722102717.png",
-    "理论学习/attachments/Pasted image 20250722102656.png",
     "理论学习/📊Q&A about Learning.md",
     "人形机器人/源码阅读/kuavo_opensource等源码阅读.md",
     "人形机器人/源码阅读/🌟OCS2源码阅读.md",
@@ -213,7 +214,6 @@
     "2024-12-19.md",
     "Tricks/linux&ROS.md",
     "Tricks/Some Scripts.md",
-    "Tricks/内网穿透.md",
     "人形机器人/项目管理/学习日志/attachments/simplified_robot_collision.png",
     "人形机器人/项目管理/学习日志/attachments/eef_position_comparison.png",
     "人形机器人/项目管理/学习日志/attachments/eskf_predict.png",
@@ -221,7 +221,6 @@
     "人形机器人/项目管理/学习日志/attachments/kmpc_policy.png",
     "人形机器人/项目管理/学习日志/attachments/无课程学习-结果.png",
     "人形机器人/项目管理/学习日志/attachments/课程学习-结果.png",
-    "人形机器人/项目管理/学习日志/attachments/无课程学习.png",
     "人形机器人/项目管理/学习日志/attachments",
     "人形机器人/项目管理/学习日志",
     "基础知识/机器学习",
