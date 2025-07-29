@@ -49,6 +49,36 @@ $$
 $$
 \frac{\phi(x)-x}{\delta}=u(x)
 $$
+$u$跟导数很像。$\phi_{t}$将初始条件$x_{0}$映射到时间$t$的常微分方程解：
+$$
+x_{t}:=\phi_{t}(x_{0})=x_{0}+\int_{0}^t \, u_{s}(x_{s})ds 
+$$
+### 1.3.3 连续变量变化
+现在仅定义了映射$\phi_{t}(x)$；要使它成为一个有用的归一化流，我们还需要计算雅可比行列式的对数绝对值！
+由$\phi_{t}$（或等效地由$u_{t}$）诱导的密度可以通过以下方程计算:
+$$
+\frac{\partial}{\partial_{t}}p_{t}(x_{t})=-(\nabla \cdot(u_{t}p_{t}))x_{t}
+$$
+关于$p_{t}$时间演化的这个陈述通常被称为传输方程。我们将$p_{t}$称为由$u_{t}$诱导的概率路径。
+在 log 空间计算全导数得到：
+$$
+\frac{d}{dt}\log p_{t}(x_{t})=-(\nabla \cdot u_{t})x_{t}
+$$
+得到 log 密度
+$$
+\log p_{t}(x)=\log p_{0}(x_{0})-\int_{0}^t \, (\nabla \cdot u_{s})x_{s}ds 
+$$
+因此，对一个向量场神经网络$u_{\theta}=\mathbb{R}_{+}\times \mathbb{R}^d \to \mathbb{R}^d$进行参数化会诱导一个参数化的log密度
+$$
+\log p_{\theta}(x):=\log p_{1}(x)=\log p_{0}(x_{0})-\int_{0}^1 \, (\nabla \cdot u_{\theta})x_{t}dt 
+$$
+在实践中，要计算$\log p_{t}$，可以联合求解$x_{t}$的时间演化和它的对数密度$\log p_{t}$
+$$
+
+\frac{d}{dt} \begin{pmatrix} x_{t}\\ \log p_t(x_t) \end{pmatrix} = \begin{pmatrix} u_\theta(t, x_t) \\ -\operatorname{div} u_\theta(t, x_t) \end{pmatrix}
+$$
+或者仅求解$x_{t}$，然后使用求积方法来估计$\log p_{t}(x_{t})$.
+
 
 
 
