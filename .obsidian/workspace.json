@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/文献阅读&调研/全身操作论文.md",
+                "file": "人形机器人/文献阅读&调研/近期案例搬箱子.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "全身操作论文"
+              "title": "近期案例搬箱子"
             }
           }
         ],
@@ -157,13 +157,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/文献阅读&调研/全身操作论文.md",
+                "file": "人形机器人/文献阅读&调研/近期案例搬箱子.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "全身操作论文 的大纲"
+              "title": "近期案例搬箱子 的大纲"
             }
           }
         ],
@@ -186,8 +186,8 @@
   },
   "active": "12957c05cf8a789c",
   "lastOpenFiles": [
-    "理论学习/🌟Flow Matching.md",
     "人形机器人/文献阅读&调研/全身操作论文.md",
+    "理论学习/🌟Flow Matching.md",
     "人形机器人/源码阅读/🌟Kuavo-RL学习.md",
     "工具技能学习/isaaclab.md",
     "理论学习/attachments/归一化流.png",
