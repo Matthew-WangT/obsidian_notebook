@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "理论学习/🤖RL论文.md",
+                "file": "理论学习/论文/RL/操作/Whole-Body End-Effector Pose Tracking.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "🤖RL论文"
+              "title": "Whole-Body End-Effector Pose Tracking"
             }
           }
         ],
@@ -157,13 +157,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "理论学习/🤖RL论文.md",
+                "file": "理论学习/论文/RL/操作/Whole-Body End-Effector Pose Tracking.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "🤖RL论文 的大纲"
+              "title": "Whole-Body End-Effector Pose Tracking 的大纲"
             }
           }
         ],
@@ -186,6 +186,15 @@
   },
   "active": "12957c05cf8a789c",
   "lastOpenFiles": [
+    "理论学习/论文/RL/操作/FALCON.md",
+    "理论学习/🤖RL论文.md",
+    "理论学习/论文/RL/操作/Whole-Body End-Effector Pose Tracking.md",
+    "理论学习/论文/RL/操作/attachments/Pasted image 20250807144649.png",
+    "理论学习/论文/RL/操作/attachments",
+    "理论学习/论文/RL/运动控制",
+    "理论学习/论文/RL/操作",
+    "理论学习/论文/RL",
+    "理论学习/论文",
     "人形机器人/项目管理/⭐RL学习规划.md",
     "工具技能学习/isaaclab.md",
     "人形机器人/文献阅读&调研/近期案例搬箱子.md",
@@ -197,7 +206,6 @@
     "理论学习/attachments/Jacobian structure of different normalising flows..png",
     "人形机器人/功能开发/RL训练中添加手部随机负载.md",
     "理论学习/⛳动力学.md",
-    "理论学习/🤖RL论文.md",
     "理论学习/attachments/Pasted image 20250722102717.png",
     "理论学习/attachments/Pasted image 20250722102656.png",
     "理论学习/📊Q&A about Learning.md",
@@ -214,24 +222,16 @@
     "人形机器人/功能开发/强化学习机器人控制系统 - 完整设计文档.md",
     "人形机器人/源码阅读/Kuavo机器人强化学习奖励函数总结.md",
     "基础知识/编程.md",
-    "基础知识/📓定理、算法推导与证明.md",
-    "2024-12-19.md",
     "人形机器人/项目管理/学习日志/attachments/simplified_robot_collision.png",
     "人形机器人/项目管理/学习日志/attachments/eef_position_comparison.png",
     "人形机器人/项目管理/学习日志/attachments/eskf_predict.png",
     "人形机器人/项目管理/学习日志/attachments/quaternion_eskf.png",
     "人形机器人/项目管理/学习日志/attachments/kmpc_policy.png",
-    "人形机器人/项目管理/学习日志/attachments/无课程学习-结果.png",
     "人形机器人/项目管理/学习日志/attachments",
     "人形机器人/项目管理/学习日志",
     "基础知识/机器学习",
     "人形机器人/工具/attachments",
     "理论学习/RL/attachments",
-    "未命名.canvas",
-    "人形机器人/文献阅读&调研/attachments/teaser_placeholder.mp4",
-    "人形机器人/文献阅读&调研/attachments",
-    "工作总结/周报",
-    "工作总结",
-    "基础知识/Math"
+    "未命名.canvas"
   ]
 }
