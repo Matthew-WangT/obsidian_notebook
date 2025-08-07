@@ -326,3 +326,5 @@ $$
 ## 实验结果
 FALCON 实现了最低的跟踪误差，但这个结果是显然的，显式估计一个重物质量给模型方法也能实现跟 FALCON 一样的效果
 ![[attachments/Pasted image 20250722102717.png]]
+
+# Whole-Body End-Effector Pose Tracking
