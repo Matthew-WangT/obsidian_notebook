@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "理论学习/论文/RL/操作/Whole-Body End-Effector Pose Tracking.md",
+                "file": "人形机器人/源码阅读/🌟Kuavo-RL学习.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Whole-Body End-Effector Pose Tracking"
+              "title": "🌟Kuavo-RL学习"
             }
           }
         ],
@@ -157,13 +157,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "理论学习/论文/RL/操作/Whole-Body End-Effector Pose Tracking.md",
+                "file": "人形机器人/源码阅读/🌟Kuavo-RL学习.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Whole-Body End-Effector Pose Tracking 的大纲"
+              "title": "🌟Kuavo-RL学习 的大纲"
             }
           }
         ],
@@ -186,10 +186,11 @@
   },
   "active": "12957c05cf8a789c",
   "lastOpenFiles": [
+    "理论学习/论文/RL/操作/Whole-Body End-Effector Pose Tracking.md",
+    "人形机器人/文献阅读&调研/A Unified MPC Framework wujiayang.md",
     "理论学习/论文/RL/操作/attachments/Pasted image 20250807151910.png",
     "理论学习/论文/RL/操作/FALCON.md",
     "理论学习/🤖RL论文.md",
-    "理论学习/论文/RL/操作/Whole-Body End-Effector Pose Tracking.md",
     "理论学习/论文/RL/操作/attachments/Pasted image 20250807144649.png",
     "理论学习/论文/RL/操作/attachments",
     "理论学习/论文/RL/运动控制",
@@ -226,7 +227,6 @@
     "人形机器人/项目管理/学习日志/attachments/eef_position_comparison.png",
     "人形机器人/项目管理/学习日志/attachments/eskf_predict.png",
     "人形机器人/项目管理/学习日志/attachments/quaternion_eskf.png",
-    "人形机器人/项目管理/学习日志/attachments/kmpc_policy.png",
     "人形机器人/项目管理/学习日志/attachments",
     "人形机器人/项目管理/学习日志",
     "基础知识/机器学习",
