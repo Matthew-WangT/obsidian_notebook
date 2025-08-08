@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "人形机器人/源码阅读/🌟Kuavo-RL学习.md",
+                "file": "理论学习/论文/RL/操作/Hierarchical Vision-Language Planningfor Multi-Step Humanoid Manipulation.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "🌟Kuavo-RL学习"
+              "title": "Hierarchical Vision-Language Planningfor Multi-Step Humanoid Manipulation"
             }
           }
         ]
@@ -185,11 +185,13 @@
   },
   "active": "97f3cb5a5f9cfa02",
   "lastOpenFiles": [
-    "人形机器人/源码阅读/🌟Kuavo-RL学习.md",
+    "理论学习/论文/RL/操作/Hierarchical Vision-Language Planningfor Multi-Step Humanoid Manipulation.md",
     "理论学习/论文/RL/操作/Whole-Body End-Effector Pose Tracking.md",
+    "理论学习/论文/RL/操作/FALCON.md",
+    "人形机器人/源码阅读/🌟Kuavo-RL学习.md",
+    "人形机器人/文献阅读&调研/近期案例搬箱子.md",
     "人形机器人/文献阅读&调研/A Unified MPC Framework wujiayang.md",
     "理论学习/论文/RL/操作/attachments/Pasted image 20250807151910.png",
-    "理论学习/论文/RL/操作/FALCON.md",
     "理论学习/🤖RL论文.md",
     "理论学习/论文/RL/操作/attachments/Pasted image 20250807144649.png",
     "理论学习/论文/RL/操作/attachments",
@@ -199,7 +201,6 @@
     "理论学习/论文",
     "人形机器人/项目管理/⭐RL学习规划.md",
     "工具技能学习/isaaclab.md",
-    "人形机器人/文献阅读&调研/近期案例搬箱子.md",
     "理论学习/🌟Flow Matching.md",
     "人形机器人/文献阅读&调研/全身操作论文.md",
     "人形机器人/文献阅读&调研/👣步态分析.md",
@@ -221,7 +222,6 @@
     "人形机器人/项目管理/学习日志/7月.md",
     "人形机器人/功能开发/2025年计划.md",
     "人形机器人/功能开发/强化学习机器人控制系统 - 完整设计文档.md",
-    "人形机器人/源码阅读/Kuavo机器人强化学习奖励函数总结.md",
     "人形机器人/项目管理/学习日志/attachments/simplified_robot_collision.png",
     "人形机器人/项目管理/学习日志/attachments/eef_position_comparison.png",
     "人形机器人/项目管理/学习日志/attachments/eskf_predict.png",
