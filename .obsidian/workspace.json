@@ -35,8 +35,7 @@
               "title": "🌟Kuavo-RL学习"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -157,13 +156,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "人形机器人/源码阅读/🌟Kuavo-RL学习.md",
+                "file": "人形机器人/文献阅读&调研/近期案例搬箱子.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "🌟Kuavo-RL学习 的大纲"
+              "title": "近期案例搬箱子 的大纲"
             }
           }
         ],
@@ -184,8 +183,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "12957c05cf8a789c",
+  "active": "97f3cb5a5f9cfa02",
   "lastOpenFiles": [
+    "人形机器人/源码阅读/🌟Kuavo-RL学习.md",
     "理论学习/论文/RL/操作/Whole-Body End-Effector Pose Tracking.md",
     "人形机器人/文献阅读&调研/A Unified MPC Framework wujiayang.md",
     "理论学习/论文/RL/操作/attachments/Pasted image 20250807151910.png",
@@ -200,7 +200,6 @@
     "人形机器人/项目管理/⭐RL学习规划.md",
     "工具技能学习/isaaclab.md",
     "人形机器人/文献阅读&调研/近期案例搬箱子.md",
-    "人形机器人/源码阅读/🌟Kuavo-RL学习.md",
     "理论学习/🌟Flow Matching.md",
     "人形机器人/文献阅读&调研/全身操作论文.md",
     "人形机器人/文献阅读&调研/👣步态分析.md",
