@@ -35,8 +35,7 @@
               "title": "2025-08-18"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -185,10 +184,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "12957c05cf8a789c",
+  "active": "97f3cb5a5f9cfa02",
   "lastOpenFiles": [
-    "理论学习/轨迹规划方法.md",
     "工作总结/日记/2025-08-18.md",
+    "理论学习/轨迹规划方法.md",
     "工作总结/日记",
     "2025-08-18.md",
     "理论学习/📊Q&A about Learning.md",
