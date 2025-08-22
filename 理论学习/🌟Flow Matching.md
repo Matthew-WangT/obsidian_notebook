@@ -120,12 +120,11 @@ $$
 
 
 
-
+---
 
 > ref: 
 > https://arxiv.org/abs/2412.06264
 > https://mlg.eng.cam.ac.uk/blog/2024/01/20/flow-matching.html
 > https://lilianweng.github.io/posts/2018-10-13-flow-models/
-
-
+> https://blog.evjang.com/2018/01/nf1.html
 
