@@ -41,7 +41,7 @@ KL(Q\mid\mid P)=\log p(x)+\sum_{z}q_{\phi}(z|x)\log \frac{q_{\phi}(z|x)}{p(z,x)}
 $$
 因为 logp(x) 相对于 ϕ 是固定的，所以
 $$
-\arg_{\phi} \min KL(Q\mid\mid P)= \arg_{\phi} \min \sum_{z}q_{\phi}(z|x)\log \frac{q_{\phi}(z|x)}{p(z,x)}
+\arg \min_{\phi} KL(Q\mid\mid P)= \arg \min_{\phi} \sum_{z}q_{\phi}(z|x)\log \frac{q_{\phi}(z|x)}{p(z,x)}
 $$
 我们定义
 $$
@@ -49,7 +49,7 @@ $$
 $$
 那么：
 $$
-\arg_{\phi} \min KL(Q\mid\mid P) = \arg_{\phi} \max \mathcal{L}=\mathbb{E}_{Q}\left[ \log p(x|z)+\log \frac{p(z)}{q_{\phi}(z|x)} \right]
+\arg \min_{\phi} KL(Q\mid\mid P) = \arg \max_{\phi} \mathcal{L}=\mathbb{E}_{Q}\left[ \log p(x|z)+\log \frac{p(z)}{q_{\phi}(z|x)} \right]
 $$
 在文献中， $\mathcal{L}$ 被称为变分下界，如果我们能够计算 $p(x|z),p(z),q(z|x)$，它是计算上可行的。我们可以进一步重新排列项，得到一个直观的公式：
 $$
@@ -72,8 +72,31 @@ $$
 
 请注意， $\mathcal{L}$ 本身包含近似后验分布与先验分布之间的 KL 散度项，因此 $logp(x)$ 中总共有两个 KL 项。
 ## 正向 KL 与反向 KL
-参见：[[KL散度#正向 KL 与反向 KL]]
+![[KL散度#正向 KL 与反向 KL]]
 # VAE
+我们希望将输入映射到一个分布，而不是一个固定向量。让我们将这个分布标记为  ，它由 $\theta$ 参数化。数据输入 $x$ 与潜在编码向量 $z$ 之间的关系可以完全由以下公式定义：
+- 先验：$p(Z)$
+- 似然：$p(X|Z)$
+- 后验：$p(Z|X)$
+
+假设我们知道这个分布的真实参数 $\theta^*$ 。为了生成一个看起来像真实数据点 $x^{(i)}$ 的样本，我们按照以下步骤进行：
+- 首先，从先验分布 $p_{\theta^*}(Z)$ 中采样一个 $z^{(i)}$ 。
+- 然后，从一个条件分布 $p_{\theta^*}(X|Z=z^{(i)})$ 中生成一个 $x^{(i)}$ 值。
+
+最优参数 $\theta^*$ 是最大化生成真实数据样本概率的那个参数：
+$$
+\theta^*=\arg \max_{\theta} \prod_{i=1}^np_{\theta}(x^{(i)})
+$$
+通常我们使用对数概率将右侧的乘积转换为和：
+$$
+\theta^*=\arg \max_{\theta} \sum_{i=1}^n \log p_{\theta}(x^{(i)})
+$$
+现在让我们更新方程式，以便更好地展示数据生成过程，并涉及编码向量：
+$$
+p_{\theta}(x^i)=\int p_{\theta}(x^i|z)p(z) \, dz 
+$$
+不幸的是，以这种方式计算 $p_{\theta}(x^i)$ 并不容易，因为检查所有可能的 $z$ 值并将它们相加非常昂贵。为了缩小值域以促进更快的搜索，我们希望引入一个新的近似函数，以输出给定输入 $x$ 、$q_{\phi}(z|x)$  时可能的代码，该函数由参数 $\phi$ 参数化。
+
 
 # Ref 
 - VAE: https://mfaulk.github.io/2024/09/08/vae.html
