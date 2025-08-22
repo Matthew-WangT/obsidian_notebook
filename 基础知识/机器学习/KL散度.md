@@ -45,6 +45,7 @@ $$
 将$KL(q,p)$近似为[^2]:
 - $\frac{1}{2}(\log p(x)-\log q(x))^2=\frac{1}{2}\left( \log \frac{p(x)}{q(x)} \right)^2=\frac{1}{2}(\log r)^2$, where $r=\frac{p(x)}{q(x)}$.
 - $(r-1)-\log r$.
+# 正向 KL 与反向 KL
 
 
 [^1]: 一篇文章讲清楚交叉熵和KL散度 - 康斯坦丁的文章 - 知乎
