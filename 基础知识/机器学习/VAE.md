@@ -110,6 +110,10 @@ $$
 ## 损失函数：ELBO
 参考 [[VAE#均值场近似的后变分下界]]
 
+## 重参数技巧
+
+![[Pasted image 20250825165144.png]]
+
 # Ref 
 - VAE: https://mfaulk.github.io/2024/09/08/vae.html
 - AE: https://mfaulk.github.io/2024/07/26/pytorch-ae.html
