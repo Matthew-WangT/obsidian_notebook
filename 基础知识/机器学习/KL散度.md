@@ -1,9 +1,9 @@
 ---
 tags:
   - "#KL散度"
-doc_type: 
-aliases: 
-finished: false
+doc_type:
+aliases:
+finished: true
 creation: 2025-06-05 15:15
 ---
 # KL散度
