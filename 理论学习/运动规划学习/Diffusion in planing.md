@@ -1,2 +1,2 @@
 # Theory
-[[../Diffusion|Diffusion]]
+[[Diffusion|Diffusion]]

@@ -1,11 +1,9 @@
-# 🌳 机器学习（Machine Learning）
-
 - 监督学习（Supervised Learning）
   - 回归（Regression）
   - 分类（Classification）
   - 序列预测（Sequence Prediction）
 
-- 强化学习（Reinforcement Learning）
+- 强化学习（Reinforcement Learning）[[🌟🌟🌟RL学习]]
   - 值函数方法（Value-based, e.g. Q-learning, DQN）
   - 策略梯度方法（Policy Gradient, e.g. REINFORCE, PPO）
   - 模型预测控制（Model-based RL, e.g. MPC + RL）
@@ -20,7 +18,7 @@
     - PCA（主成分分析）
     - t-SNE
     - UMAP
-    - Autoencoder
+    - Autoencoder [[VAE#自编码器 Auto Encoder]]
   - 生成模型（Generative Models）
     - 概率图模型（Probabilistic Graphical Models）
       - HMM（Hidden Markov Models）
@@ -33,9 +31,9 @@
       - RBM（Restricted Boltzmann Machine）
       - Deep Energy Models
     - 变分方法（Variational Methods）
-      - VAE（Variational Autoencoder）📍
+      - VAE（Variational Autoencoder）：[[VAE#VAE]]
       - β-VAE / VQ-VAE
-    - 流模型（Normalizing Flows）
+    - 流模型（Normalizing Flows）[[🌟Flow Matching]]
       - RealNVP
       - Glow
       - NICE
@@ -44,7 +42,7 @@
       - DCGAN
       - WGAN / WGAN-GP
       - StyleGAN / StyleGAN2
-    - 扩散模型（Diffusion Models）
+    - 扩散模型（Diffusion Models）[[Diffusion]]
       - DDPM（Denoising Diffusion Probabilistic Model）
       - Score-based Generative Models
       - Stable Diffusion
