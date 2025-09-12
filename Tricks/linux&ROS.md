@@ -224,3 +224,8 @@ ref: https://www.lejuhub.com/highlydynamic/kuavo-ros-control/-/merge_requests/99
 ```bash
 eval "$(register-python-argcomplete3 ros2)"
 ```
+# 安装miniforge
+```bash
+wget https://mirrors.tuna.tsinghua.edu.cn/github-release/conda-forge/miniforge/LatestRelease/Miniforge3-Linux-x86_64.sh
+bash Miniforge3-Linux-x86_64.sh
+```
