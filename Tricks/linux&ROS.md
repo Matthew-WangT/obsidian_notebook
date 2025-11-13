@@ -278,3 +278,13 @@ echo "Processed file saved as: $OUTPUT_FILE"
  
 ros2 bag reindex  $INPUT_DIR
 ```
+
+# 安装输入法
+ibus-rime + 雾凇输入法
+```bash
+sudo apt install ruby -y
+git clone --depth=1 https://github.com/Mark24Code/rime-auto-deploy.git --branch latest
+cd rime-auto-deploy && ./installer.rb
+```
+在菜单中选择`ibus-rime`这一选项，然后选择自动模式。
+参考: https://github.com/Mark24Code/rime-auto-deploy
