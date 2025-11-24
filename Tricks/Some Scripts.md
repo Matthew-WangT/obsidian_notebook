@@ -88,8 +88,16 @@ sudo apt-get install wget git zsh -y
 wget https://gitee.com/matthew1757405148/my_scripts/raw/master/install_zsh/install.sh && bash ./install.sh
 
 # 进入zsh
-wget https://gitee.com/matthew1757405148/my_scripts/raw/master/install_zsh/config_zsh.sh && bash ./config_zsh.sh
-source ~/.zshrc
+export ZSH_CUSTOM=$ZSH_CUSTOM
+
+git clone https://gitee.com/hailin_cool/zsh-autosuggestions.git $ZSH_CUSTOM/plugins/zsh-autosuggestions
+
+git clone https://gitee.com/Annihilater/zsh-syntax-highlighting.git $ZSH_CUSTOM/plugins/zsh-syntax-highlighting
+
+# 修改zsh配置
+sed -i 's/plugins=(git)/plugins=(git zsh-syntax-highlighting zsh-autosuggestions)/g' ~/.zshrc
+
+sed -i 's/ZSH_THEME="[^"]*"/ZSH_THEME="ys"/g' ~/.zshrc
 ```
 # 根据进程名杀掉进程
 ```bash
