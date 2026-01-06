@@ -16,3 +16,34 @@ git checkout feature/B -- utils.js # 复制文件
 ```
 ref:[Git Checkout——如何从另一个分支获取文件](https://www.freecodecamp.org/chinese/news/git-checkout-file-from-another-branch/)
 # cherry-pick
+
+# 一台主机上设置多个ssh密钥
+- 分别生成两个ssh密钥
+- 如下所示，在~/.ssh/config里配置两个host（顺便配置代理）
+```bash
+Host github.com-A
+    HostName ssh.github.com
+    Port 443
+    User git
+    IdentityFile ~/.ssh/id_ed25519
+    ProxyCommand nc -x 192.168.1.98:7897 %h %p
+    ConnectTimeout 10
+    ServerAliveInterval 60
+    ServerAliveCountMax 3
+
+Host github.com-B
+    HostName ssh.github.com
+    Port 443
+    User git
+    IdentityFile ~/.ssh/id_ed25519_B
+    ProxyCommand nc -x 192.168.1.98:7897 %h %p
+    ConnectTimeout 10
+    ServerAliveInterval 60
+    ServerAliveCountMax 3
+
+```
+- 对于A用户拥有的仓库，设置远程仓库时：
+```bash
+git remote set-url origin git@github.com-A:User-A/package-name.git
+```
+- 设置别的用户的仓库的方法也别无二致。
